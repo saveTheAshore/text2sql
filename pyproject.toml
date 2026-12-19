@@ -1,0 +1,32 @@
+[project]
+name = "text2sql"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "rank-bm25==0.2.2",
+    "sqlglot==27.0.0",
+    "torch==2.7.1",
+    "transformers==4.53.3",
+]
+
+[dependency-groups]
+training = [
+    "accelerate==1.8.1",
+    "bitsandbytes==0.46.1; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "datasets==3.6.0",
+    "peft==0.16.0",
+    "swanlab==0.10.7",
+    "trl==0.20.0",
+]
+
+[tool.uv]
+package = false
+# 优先使用阿里云镜像；阿里云缺少的版本由华为云镜像补足
+index-strategy = "unsafe-best-match"
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+
+[[tool.uv.index]]
+url = "https://repo.huaweicloud.com/repository/pypi/simple/"
+default = true

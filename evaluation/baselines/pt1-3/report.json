@@ -1,0 +1,402 @@
+{
+  "by_database": {
+    "spider/battle_death": {
+      "correct": 9,
+      "ex": 0.5625,
+      "executable": 14,
+      "status": {
+        "correct": 9,
+        "different_result": 5,
+        "validation_error": 2
+      },
+      "total": 16,
+      "valid_sql_rate": 0.875
+    },
+    "spider/car_1": {
+      "correct": 25,
+      "ex": 0.2717391304347826,
+      "executable": 45,
+      "status": {
+        "correct": 25,
+        "different_result": 20,
+        "validation_error": 47
+      },
+      "total": 92,
+      "valid_sql_rate": 0.4891304347826087
+    },
+    "spider/concert_singer": {
+      "correct": 22,
+      "ex": 0.4888888888888889,
+      "executable": 25,
+      "status": {
+        "correct": 22,
+        "different_result": 3,
+        "validation_error": 20
+      },
+      "total": 45,
+      "valid_sql_rate": 0.5555555555555556
+    },
+    "spider/course_teach": {
+      "correct": 14,
+      "ex": 0.4666666666666667,
+      "executable": 17,
+      "status": {
+        "correct": 14,
+        "different_result": 3,
+        "validation_error": 13
+      },
+      "total": 30,
+      "valid_sql_rate": 0.5666666666666667
+    },
+    "spider/cre_Doc_Template_Mgt": {
+      "correct": 37,
+      "ex": 0.44047619047619047,
+      "executable": 43,
+      "status": {
+        "correct": 37,
+        "different_result": 6,
+        "validation_error": 41
+      },
+      "total": 84,
+      "valid_sql_rate": 0.5119047619047619
+    },
+    "spider/dog_kennels": {
+      "correct": 30,
+      "ex": 0.36585365853658536,
+      "executable": 38,
+      "status": {
+        "correct": 30,
+        "different_result": 8,
+        "validation_error": 44
+      },
+      "total": 82,
+      "valid_sql_rate": 0.4634146341463415
+    },
+    "spider/employee_hire_evaluation": {
+      "correct": 25,
+      "ex": 0.6578947368421053,
+      "executable": 26,
+      "status": {
+        "correct": 25,
+        "different_result": 1,
+        "validation_error": 12
+      },
+      "total": 38,
+      "valid_sql_rate": 0.6842105263157895
+    },
+    "spider/flight_2": {
+      "correct": 60,
+      "ex": 0.75,
+      "executable": 75,
+      "status": {
+        "correct": 60,
+        "different_result": 15,
+        "execution_error": 1,
+        "validation_error": 4
+      },
+      "total": 80,
+      "valid_sql_rate": 0.9375
+    },
+    "spider/museum_visit": {
+      "correct": 8,
+      "ex": 0.4444444444444444,
+      "executable": 12,
+      "status": {
+        "correct": 8,
+        "different_result": 4,
+        "validation_error": 6
+      },
+      "total": 18,
+      "valid_sql_rate": 0.6666666666666666
+    },
+    "spider/network_1": {
+      "correct": 29,
+      "ex": 0.5178571428571429,
+      "executable": 38,
+      "status": {
+        "correct": 29,
+        "different_result": 9,
+        "validation_error": 18
+      },
+      "total": 56,
+      "valid_sql_rate": 0.6785714285714286
+    },
+    "spider/orchestra": {
+      "correct": 30,
+      "ex": 0.75,
+      "executable": 31,
+      "status": {
+        "correct": 30,
+        "different_result": 1,
+        "validation_error": 9
+      },
+      "total": 40,
+      "valid_sql_rate": 0.775
+    },
+    "spider/pets_1": {
+      "correct": 16,
+      "ex": 0.38095238095238093,
+      "executable": 24,
+      "status": {
+        "correct": 16,
+        "different_result": 8,
+        "validation_error": 18
+      },
+      "total": 42,
+      "valid_sql_rate": 0.5714285714285714
+    },
+    "spider/poker_player": {
+      "correct": 38,
+      "ex": 0.95,
+      "executable": 38,
+      "status": {
+        "correct": 38,
+        "validation_error": 2
+      },
+      "total": 40,
+      "valid_sql_rate": 0.95
+    },
+    "spider/real_estate_properties": {
+      "correct": 2,
+      "ex": 0.5,
+      "executable": 3,
+      "status": {
+        "correct": 2,
+        "different_result": 1,
+        "validation_error": 1
+      },
+      "total": 4,
+      "valid_sql_rate": 0.75
+    },
+    "spider/singer": {
+      "correct": 22,
+      "ex": 0.7333333333333333,
+      "executable": 23,
+      "status": {
+        "correct": 22,
+        "different_result": 1,
+        "validation_error": 7
+      },
+      "total": 30,
+      "valid_sql_rate": 0.7666666666666667
+    },
+    "spider/student_transcripts_tracking": {
+      "correct": 36,
+      "ex": 0.46153846153846156,
+      "executable": 54,
+      "status": {
+        "correct": 36,
+        "different_result": 18,
+        "validation_error": 24
+      },
+      "total": 78,
+      "valid_sql_rate": 0.6923076923076923
+    },
+    "spider/tvshow": {
+      "correct": 41,
+      "ex": 0.6612903225806451,
+      "executable": 51,
+      "status": {
+        "correct": 41,
+        "different_result": 10,
+        "validation_error": 11
+      },
+      "total": 62,
+      "valid_sql_rate": 0.8225806451612904
+    },
+    "spider/voter_1": {
+      "correct": 7,
+      "ex": 0.4666666666666667,
+      "executable": 11,
+      "status": {
+        "correct": 7,
+        "different_result": 4,
+        "validation_error": 4
+      },
+      "total": 15,
+      "valid_sql_rate": 0.7333333333333333
+    },
+    "spider/world_1": {
+      "correct": 52,
+      "ex": 0.43333333333333335,
+      "executable": 102,
+      "status": {
+        "correct": 52,
+        "different_result": 50,
+        "validation_error": 18
+      },
+      "total": 120,
+      "valid_sql_rate": 0.85
+    },
+    "spider/wta_1": {
+      "correct": 31,
+      "ex": 0.5166666666666667,
+      "executable": 40,
+      "status": {
+        "correct": 31,
+        "different_result": 8,
+        "truncated": 1,
+        "validation_error": 20
+      },
+      "total": 60,
+      "valid_sql_rate": 0.6666666666666666
+    }
+  },
+  "by_feature": {
+    "aggregate": {
+      "correct": 279,
+      "ex": 0.5063520871143375,
+      "executable": 365,
+      "status": {
+        "correct": 279,
+        "different_result": 86,
+        "execution_error": 1,
+        "validation_error": 185
+      },
+      "total": 551,
+      "valid_sql_rate": 0.662431941923775
+    },
+    "empty_reference": {
+      "correct": 36,
+      "ex": 0.7346938775510204,
+      "executable": 39,
+      "status": {
+        "correct": 36,
+        "different_result": 3,
+        "execution_error": 1,
+        "validation_error": 9
+      },
+      "total": 49,
+      "valid_sql_rate": 0.7959183673469388
+    },
+    "group_by": {
+      "correct": 92,
+      "ex": 0.33212996389891697,
+      "executable": 134,
+      "status": {
+        "correct": 92,
+        "different_result": 42,
+        "execution_error": 1,
+        "validation_error": 142
+      },
+      "total": 277,
+      "valid_sql_rate": 0.48375451263537905
+    },
+    "join": {
+      "correct": 156,
+      "ex": 0.38235294117647056,
+      "executable": 243,
+      "status": {
+        "correct": 156,
+        "different_result": 87,
+        "execution_error": 1,
+        "validation_error": 164
+      },
+      "total": 408,
+      "valid_sql_rate": 0.5955882352941176
+    },
+    "markdown_fence": {
+      "correct": 0,
+      "ex": 0.0,
+      "executable": 0,
+      "status": {
+        "validation_error": 224
+      },
+      "total": 224,
+      "valid_sql_rate": 0.0
+    },
+    "no_fence": {
+      "correct": 534,
+      "ex": 0.6608910891089109,
+      "executable": 710,
+      "status": {
+        "correct": 534,
+        "different_result": 175,
+        "execution_error": 1,
+        "truncated": 1,
+        "validation_error": 97
+      },
+      "total": 808,
+      "valid_sql_rate": 0.8787128712871287
+    },
+    "nonempty_reference": {
+      "correct": 498,
+      "ex": 0.5066124109867752,
+      "executable": 671,
+      "status": {
+        "correct": 498,
+        "different_result": 172,
+        "truncated": 1,
+        "validation_error": 312
+      },
+      "total": 983,
+      "valid_sql_rate": 0.6826042726347915
+    },
+    "order_by": {
+      "correct": 117,
+      "ex": 0.4978723404255319,
+      "executable": 155,
+      "status": {
+        "correct": 117,
+        "different_result": 37,
+        "execution_error": 1,
+        "truncated": 1,
+        "validation_error": 79
+      },
+      "total": 235,
+      "valid_sql_rate": 0.6595744680851063
+    },
+    "set_operation": {
+      "correct": 18,
+      "ex": 0.225,
+      "executable": 48,
+      "status": {
+        "correct": 18,
+        "different_result": 30,
+        "validation_error": 32
+      },
+      "total": 80,
+      "valid_sql_rate": 0.6
+    },
+    "subquery": {
+      "correct": 27,
+      "ex": 0.3253012048192771,
+      "executable": 54,
+      "status": {
+        "correct": 27,
+        "different_result": 27,
+        "validation_error": 29
+      },
+      "total": 83,
+      "valid_sql_rate": 0.6506024096385542
+    }
+  },
+  "cost": {
+    "generated_tokens_including_eos": 35927,
+    "generated_tokens_max": 150,
+    "generated_tokens_median": 32.5,
+    "generated_tokens_p95": 71,
+    "generation_seconds": 368.7534213339968,
+    "input_tokens": 406288,
+    "output_tokens_per_second": 97.42824858419219,
+    "peak_mlx_bytes": 9243844964,
+    "samples_per_second": 2.7986181016752396
+  },
+  "macro_ex": 0.5410051012109147,
+  "overall": {
+    "correct": 534,
+    "ex": 0.5174418604651163,
+    "executable": 710,
+    "status": {
+      "correct": 534,
+      "different_result": 175,
+      "execution_error": 1,
+      "truncated": 1,
+      "validation_error": 321
+    },
+    "total": 1032,
+    "valid_sql_rate": 0.687984496124031
+  },
+  "predictions_sha256": "e7a3a2de51a03bd9e81d6a26350c1c84ae0d3a51dc04b1c75ab877c75922b10f",
+  "run_sha256": "35c5828ab961f7a05b26c3788a215d07ac6cf7ea8cd0a63b2d4eb806e253e789"
+}

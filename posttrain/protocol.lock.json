@@ -1,0 +1,97 @@
+{
+  "dev_replay": {
+    "correct": 1032,
+    "databases": 20,
+    "empty": 49,
+    "max_rows": 2217,
+    "over_1000": 10,
+    "self_comparison_ci95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "prompts": {
+    "dev": {
+      "modes": {
+        "full": 1032
+      },
+      "omitted_fk_declarations": 0,
+      "ordered_sha256": "f9e84aa8ed752ca7f96762352c83c3c25194d274d6f17c6b48987f9cc99eef01",
+      "rows_with_omitted_fk": 0,
+      "tokens_max": 981,
+      "tokens_median": 336.5,
+      "tokens_min": 176
+    },
+    "feedback": {
+      "modes": {
+        "full": 1550
+      },
+      "omitted_fk_declarations": 0,
+      "ordered_sha256": "cd686f816c0a6bf0035487d23567363d500ba01c448840c91126b4de2f429ec1",
+      "rows_with_omitted_fk": 0,
+      "tokens_max": 1156,
+      "tokens_median": 438.0,
+      "tokens_min": 163
+    },
+    "sft": {
+      "modes": {
+        "full": 5370
+      },
+      "omitted_fk_declarations": 1,
+      "ordered_sha256": "2846ab94e931239169dec26dfc9338478c4fd01071d2e2a6d7b487ac69629c31",
+      "rows_with_omitted_fk": 78,
+      "tokens_max": 2927,
+      "tokens_median": 330.0,
+      "tokens_min": 136
+    }
+  },
+  "settings": {
+    "bootstrap": {
+      "draws": 10000,
+      "seed": 42
+    },
+    "code_sha256": {
+      "evaluation/paired.py": "1f780c280c2e408a6142c79ff43d7b048a5ce01e914995d647cc81b6ffbe07f4",
+      "evaluation/result_comparison.py": "026eda2226894a4ec80a24f8b1826bd1d73f950f1d9ca1620d0b3d2cece5101c",
+      "posttrain/protocol.py": "2494a5458e213bd9ac364ba628553920deedc32aa140e2918928896134a72288",
+      "runtime/schema_retrieval.py": "8246bddc6a5f1ea88861d4e6d1276ccfed01ae03b6628b25fc4c74f28fbede89",
+      "runtime/sql_execution.py": "bff4b57a6416d723d4378a21b50a7f8c3bca38085f7cbc1a627921c708dd8481",
+      "runtime/sql_validation.py": "32fa88b39e9fc3227b8fecfdef42d32fdff76ccf868616a73419fdd067cd2490"
+    },
+    "decode": {
+      "do_sample": false,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "max_new_tokens": 256,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "pad_token_id": 151643,
+      "repetition_penalty": 1.0
+    },
+    "execution": {
+      "max_rows": 10000,
+      "sqlite_quoted_values": true,
+      "timeout_seconds": 2.0
+    },
+    "inference_dtype": "bfloat16",
+    "max_input_tokens": 3840,
+    "model": "Qwen2.5-Coder-3B-Instruct",
+    "revision": "488639f",
+    "spider_lock_sha256": "f1a32284341bd197f425bcda7c1301647ea4c8c43322cafbe20b697f4e3b390d",
+    "system": "Write one read-only SQLite SELECT query that answers the question using only the given schema. Return only SQL, without Markdown or explanation. Use single quotes for string literals.",
+    "tokenizer_sha256": {
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "959e7f1d9a1b7641a6d6ce05ca97b75c7894fcb66cbe5a040406458fb1128ee4",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "versions": {
+      "rank-bm25": "0.2.2",
+      "sqlglot": "27.0.0",
+      "tokenizers": "0.21.4",
+      "transformers": "4.53.3"
+    }
+  }
+}

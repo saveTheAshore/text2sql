@@ -1,0 +1,16 @@
+/.uv-cache/
+/.venv/
+/AGENTS.md
+
+# Local model, dataset and run artifacts
+/models/
+/data/raw/
+/data/processed/
+/training/runs/
+/evaluation/results/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store

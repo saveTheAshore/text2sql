@@ -1,0 +1,144 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Text-to-SQL sample v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format_version", "sample_id", "source", "question", "language", "database", "schema", "context", "reference_sql", "reference_result", "difficulty"],
+  "properties": {
+    "format_version": {"const": "1.0"},
+    "sample_id": {"$ref": "#/definitions/text"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dataset", "revision", "split", "record_id"],
+      "properties": {
+        "dataset": {"$ref": "#/definitions/text"},
+        "revision": {"$ref": "#/definitions/text"},
+        "split": {"enum": ["train", "dev", "test"]},
+        "record_id": {"$ref": "#/definitions/text"}
+      }
+    },
+    "question": {"$ref": "#/definitions/text"},
+    "language": {"$ref": "#/definitions/text"},
+    "database": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["db_id", "path", "sha256", "dialect"],
+      "properties": {
+        "db_id": {"$ref": "#/definitions/text"},
+        "path": {"type": ["string", "null"], "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[^\\\\]+$"},
+        "sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+        "dialect": {"const": "sqlite"}
+      }
+    },
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tables"],
+      "properties": {
+        "tables": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/table"}}
+      }
+    },
+    "context": {"type": "string"},
+    "reference_sql": {"$ref": "#/definitions/text"},
+    "reference_result": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "columns", "rows"],
+          "properties": {
+            "status": {"const": "ok"},
+            "columns": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+            "rows": {"type": "array", "items": {"type": "array", "items": {"$ref": "#/definitions/cell"}}}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "reason"],
+          "properties": {
+            "status": {"enum": ["not_executed", "error"]},
+            "reason": {"$ref": "#/definitions/text"}
+          }
+        }
+      ]
+    },
+    "difficulty": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["scheme", "label"],
+          "properties": {
+            "scheme": {"$ref": "#/definitions/text"},
+            "label": {"$ref": "#/definitions/text"}
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"reference_result": {"properties": {"status": {"const": "ok"}}}}},
+      "then": {"properties": {"database": {"properties": {"path": {"type": "string"}, "sha256": {"type": "string"}}}}}
+    }
+  ],
+  "definitions": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "names": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/definitions/text"}},
+    "column": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "data_type", "description", "nullable"],
+      "properties": {
+        "name": {"$ref": "#/definitions/text"},
+        "data_type": {"type": "string"},
+        "description": {"type": "string"},
+        "nullable": {"type": ["boolean", "null"]}
+      }
+    },
+    "table": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "description", "columns", "primary_key", "foreign_keys"],
+      "properties": {
+        "name": {"$ref": "#/definitions/text"},
+        "description": {"type": "string"},
+        "columns": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/column"}},
+        "primary_key": {"$ref": "#/definitions/names"},
+        "foreign_keys": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["columns", "referenced_table", "referenced_columns"],
+            "properties": {
+              "columns": {"$ref": "#/definitions/names", "minItems": 1},
+              "referenced_table": {"$ref": "#/definitions/text"},
+              "referenced_columns": {"$ref": "#/definitions/names", "minItems": 1}
+            }
+          }
+        }
+      }
+    },
+    "cell": {
+      "oneOf": [
+        {"type": ["null", "string", "integer", "number"]},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "hex"],
+          "properties": {"type": {"const": "blob"}, "hex": {"type": "string", "pattern": "^(?:[0-9a-f]{2})*$"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "value"],
+          "properties": {"type": {"const": "nonfinite"}, "value": {"enum": ["nan", "+inf", "-inf"]}}
+        }
+      ]
+    }
+  }
+}

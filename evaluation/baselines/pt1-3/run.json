@@ -1,0 +1,33 @@
+{
+  "model": "Qwen2.5-Coder-3B-Instruct",
+  "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "weights_sha256": {
+    "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+    "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+    "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+  },
+  "dtype": "bfloat16",
+  "batch": {
+    "completion_batch_size": 48,
+    "prefill_batch_size": 8,
+    "prefill_step_size": 1024
+  },
+  "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b",
+  "inputs_sha256": "213009e952dd6cef85773196d035011a7e14c12f6f36f37f80f21636c7bf5a34",
+  "tokens_sha256": "b5807212a00c42bfa8ad77414016a72dd2461a79247d3480a14e18a19bbab08c",
+  "worker_sha256": "ab414b02f393bf6bea5601417e5ca5aabf2c3e775fce7b5bbfe8d5a7f12a5801",
+  "device": "Apple M5",
+  "memory_bytes": 17179869184,
+  "packages": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.28.3",
+    "transformers": "5.27.1"
+  },
+  "smoke": false,
+  "count": 1032,
+  "input_tokens": 406288,
+  "load_seconds": 0.5738401670096209,
+  "generation_seconds": 368.7534213339968,
+  "worker_seconds": 371.4970940420026,
+  "peak_mlx_bytes": 9243844964
+}
