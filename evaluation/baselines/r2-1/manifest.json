@@ -1,0 +1,24 @@
+{
+  "freeze.json": "6dfa00d159833b5a18585811aa1bf1e052565574bd924ce8cbf50db029612fd8",
+  "comparison.json": "03155efcce0b83196ea5f0c23a8b3393a362e17b70723dff3a6a7c9ccddc2e3c",
+  "start_bird_predictions.jsonl": "5a38ae26e59c8556ce56fe0fb569401585da516eaf327349a47ffa4571c5ffed",
+  "bird-gold_bird_predictions.jsonl": "49892fb562ae07878d60e47d1f64314ce16e3014dfb814c85c84a75e45920ae9",
+  "start_spider_predictions.jsonl": "e4ecd891724deb0f67ff61a2802856beb96612a68e3b7c0405a533c7ba43ec07",
+  "bird-gold_spider_predictions.jsonl": "6d8b66b059c35e9273a2bddf403af55b269215a3194a1808318254e8b3198a74",
+  "replay/comparison.json": "a089c154039332a53fed6ff73162ec2536a5b10352c6c2da9b8f799aed12fe55",
+  "replay/start_bird_predictions.jsonl": "53ea56ef2c53d6d870f425fa9ac22e0acb9cee3556312d437e6697685eab1d99",
+  "replay/bird-gold_bird_predictions.jsonl": "2380a44b607864b06365fcf796bb549f92c114ffcce80b2437b59392d43cfe57",
+  "replay/start_spider_predictions.jsonl": "e4ecd891724deb0f67ff61a2802856beb96612a68e3b7c0405a533c7ba43ec07",
+  "replay/bird-gold_spider_predictions.jsonl": "6d8b66b059c35e9273a2bddf403af55b269215a3194a1808318254e8b3198a74",
+  "checkpoints": {
+    "start_adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5",
+    "bird_gold_adapter_sha256": "5ed32ed46e6215c68b545abf9e97a96eb10f27052323cba8ce2c369c6143fda9"
+  },
+  "score_summary_sha256": "03155efcce0b83196ea5f0c23a8b3393a362e17b70723dff3a6a7c9ccddc2e3c",
+  "runs/gold-training.log": "9a892b9bea76099f79843e59f1a674fbbef753987201d081227dcf213fde8239",
+  "runs/start-inference.log": "0100ef7bd40ff8ae767b8fd3e84b37b01b0200e299aa59d43c8f80dff17861e4",
+  "runs/gold-inference.log": "92bb848f04db68d0da3aac754784f4221951b3075d4a191fabf7da1cf71f0d10",
+  "training/runs/bird-gold/report.json": "9cb71080a042b2dc6a5c4cc97eb7e04eedb430752e1a7c672fc99067e0965ed6",
+  "training/runs/bird-gold/steps.jsonl": "b50ca872071de4cd83dfacd138494ac694d9d1e0a9ea50be3e71fada783eba0f",
+  "training/runs/bird-gold/adapter/adapter_model.safetensors": "5ed32ed46e6215c68b545abf9e97a96eb10f27052323cba8ce2c369c6143fda9"
+}

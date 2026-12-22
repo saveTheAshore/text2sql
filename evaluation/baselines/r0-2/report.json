@@ -1,0 +1,81 @@
+{
+  "by_db": {
+    "spider/election": {
+      "delta": -0.4166666666666667,
+      "greedy": 0.3333333333333333,
+      "pairs": 3,
+      "random": 0.75
+    },
+    "spider/match_season": {
+      "delta": 0.1964285714285714,
+      "greedy": 1.0,
+      "pairs": 2,
+      "random": 0.8035714285714286
+    },
+    "spider/network_2": {
+      "delta": -0.1071428571428572,
+      "greedy": 0.5,
+      "pairs": 2,
+      "random": 0.6071428571428572
+    },
+    "spider/product_catalog": {
+      "delta": -0.7857142857142857,
+      "greedy": 0.0,
+      "pairs": 1,
+      "random": 0.7857142857142857
+    },
+    "spider/products_gen_characteristics": {
+      "delta": 0.2410714285714286,
+      "greedy": 1.0,
+      "pairs": 4,
+      "random": 0.7589285714285714
+    },
+    "spider/small_bank_1": {
+      "delta": 0.09999999999999998,
+      "greedy": 1.0,
+      "pairs": 4,
+      "random": 0.9
+    },
+    "spider/soccer_2": {
+      "delta": -0.2053571428571429,
+      "greedy": 0.5,
+      "pairs": 4,
+      "random": 0.7053571428571429
+    },
+    "spider/wrestler": {
+      "delta": 0.20238095238095244,
+      "greedy": 1.0,
+      "pairs": 3,
+      "random": 0.7976190476190476
+    }
+  },
+  "by_family": {
+    "aggregate": {
+      "delta": -0.03074534161490694,
+      "greedy": 0.7391304347826086,
+      "pairs": 23,
+      "random": 0.7698757763975156
+    },
+    "join": {
+      "delta": null,
+      "greedy": null,
+      "pairs": 0,
+      "random": null
+    }
+  },
+  "controls": 112,
+  "decision": "stop_insufficient_or_unsafe",
+  "incomplete": 0,
+  "overall": {
+    "delta": -0.03074534161490694,
+    "greedy": 0.7391304347826086,
+    "pairs": 23,
+    "random": 0.7698757763975156
+  },
+  "rejected": 0,
+  "statuses": {
+    "already_detected": 93,
+    "confirmed": 23,
+    "unresolved": 28
+  }
+}

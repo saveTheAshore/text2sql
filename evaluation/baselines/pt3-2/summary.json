@@ -1,0 +1,430 @@
+{
+  "all_candidates": {
+    "by_database": {
+      "spider/aircraft": {
+        "questions": 4,
+        "rewards": {
+          "0": 1,
+          "1": 23
+        }
+      },
+      "spider/behavior_monitoring": {
+        "questions": 5,
+        "rewards": {
+          "0": 4,
+          "1": 26
+        }
+      },
+      "spider/cre_Doc_Tracking_DB": {
+        "questions": 4,
+        "rewards": {
+          "0": 2,
+          "1": 22
+        }
+      },
+      "spider/cre_Docs_and_Epenses": {
+        "questions": 4,
+        "rewards": {
+          "0": 1,
+          "1": 23
+        }
+      },
+      "spider/cre_Theme_park": {
+        "questions": 4,
+        "rewards": {
+          "0": 4,
+          "1": 20
+        }
+      },
+      "spider/customers_campaigns_ecommerce": {
+        "questions": 5,
+        "rewards": {
+          "0": 8,
+          "1": 22
+        }
+      },
+      "spider/customers_card_transactions": {
+        "questions": 5,
+        "rewards": {
+          "0": 11,
+          "1": 19
+        }
+      },
+      "spider/department_management": {
+        "questions": 4,
+        "rewards": {
+          "0": 6,
+          "1": 18
+        }
+      },
+      "spider/election_representative": {
+        "questions": 4,
+        "rewards": {
+          "1": 24
+        }
+      },
+      "spider/flight_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 3,
+          "1": 27
+        }
+      },
+      "spider/game_injury": {
+        "questions": 5,
+        "rewards": {
+          "0": 13,
+          "1": 17
+        }
+      },
+      "spider/hr_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 7,
+          "1": 23
+        }
+      },
+      "spider/inn_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 8,
+          "1": 22
+        }
+      },
+      "spider/insurance_and_eClaims": {
+        "questions": 4,
+        "rewards": {
+          "0": 6,
+          "1": 18
+        }
+      },
+      "spider/local_govt_mdm": {
+        "questions": 5,
+        "rewards": {
+          "0": 27,
+          "1": 3
+        }
+      },
+      "spider/music_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 16,
+          "1": 14
+        }
+      },
+      "spider/music_2": {
+        "questions": 5,
+        "rewards": {
+          "0": 1,
+          "1": 29
+        }
+      },
+      "spider/news_report": {
+        "questions": 4,
+        "rewards": {
+          "0": 7,
+          "1": 17
+        }
+      },
+      "spider/party_host": {
+        "questions": 5,
+        "rewards": {
+          "0": 8,
+          "1": 22
+        }
+      },
+      "spider/phone_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 13,
+          "1": 17
+        }
+      },
+      "spider/race_track": {
+        "questions": 4,
+        "rewards": {
+          "1": 24
+        }
+      },
+      "spider/roller_coaster": {
+        "questions": 5,
+        "rewards": {
+          "0": 6,
+          "1": 24
+        }
+      },
+      "spider/scientist_1": {
+        "questions": 4,
+        "rewards": {
+          "0": 2,
+          "1": 22
+        }
+      },
+      "spider/soccer_1": {
+        "questions": 4,
+        "rewards": {
+          "0": 18,
+          "1": 6
+        }
+      },
+      "spider/store_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 13,
+          "1": 17
+        }
+      },
+      "spider/tracking_orders": {
+        "questions": 5,
+        "rewards": {
+          "0": 6,
+          "1": 24
+        }
+      },
+      "spider/voter_2": {
+        "questions": 4,
+        "rewards": {
+          "0": 5,
+          "1": 19
+        }
+      },
+      "spider/wine_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 10,
+          "1": 20
+        }
+      }
+    },
+    "candidates": 768,
+    "executable": 684,
+    "generated_tokens": 23038,
+    "mixed_groups": 50,
+    "questions": 128,
+    "rewards": {
+      "0": 206,
+      "1": 562
+    },
+    "statuses": {
+      "correct": 562,
+      "different_result": 122,
+      "execution_error": 2,
+      "validation_error": 82
+    }
+  },
+  "allocations_sha256": "e4ace29bfa89c1002a454580dde736e63218aa7b852ebb239881e6813d4a0e9e",
+  "fixed": {
+    "by_database": {
+      "spider/aircraft": {
+        "questions": 4,
+        "rewards": {
+          "0": 1,
+          "1": 15
+        }
+      },
+      "spider/behavior_monitoring": {
+        "questions": 5,
+        "rewards": {
+          "0": 1,
+          "1": 19
+        }
+      },
+      "spider/cre_Doc_Tracking_DB": {
+        "questions": 4,
+        "rewards": {
+          "0": 1,
+          "1": 15
+        }
+      },
+      "spider/cre_Docs_and_Epenses": {
+        "questions": 4,
+        "rewards": {
+          "1": 16
+        }
+      },
+      "spider/cre_Theme_park": {
+        "questions": 4,
+        "rewards": {
+          "0": 2,
+          "1": 14
+        }
+      },
+      "spider/customers_campaigns_ecommerce": {
+        "questions": 5,
+        "rewards": {
+          "0": 5,
+          "1": 15
+        }
+      },
+      "spider/customers_card_transactions": {
+        "questions": 5,
+        "rewards": {
+          "0": 8,
+          "1": 12
+        }
+      },
+      "spider/department_management": {
+        "questions": 4,
+        "rewards": {
+          "0": 4,
+          "1": 12
+        }
+      },
+      "spider/election_representative": {
+        "questions": 4,
+        "rewards": {
+          "1": 16
+        }
+      },
+      "spider/flight_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 2,
+          "1": 18
+        }
+      },
+      "spider/game_injury": {
+        "questions": 5,
+        "rewards": {
+          "0": 10,
+          "1": 10
+        }
+      },
+      "spider/hr_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 5,
+          "1": 15
+        }
+      },
+      "spider/inn_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 5,
+          "1": 15
+        }
+      },
+      "spider/insurance_and_eClaims": {
+        "questions": 4,
+        "rewards": {
+          "0": 5,
+          "1": 11
+        }
+      },
+      "spider/local_govt_mdm": {
+        "questions": 5,
+        "rewards": {
+          "0": 18,
+          "1": 2
+        }
+      },
+      "spider/music_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 10,
+          "1": 10
+        }
+      },
+      "spider/music_2": {
+        "questions": 5,
+        "rewards": {
+          "1": 20
+        }
+      },
+      "spider/news_report": {
+        "questions": 4,
+        "rewards": {
+          "0": 6,
+          "1": 10
+        }
+      },
+      "spider/party_host": {
+        "questions": 5,
+        "rewards": {
+          "0": 6,
+          "1": 14
+        }
+      },
+      "spider/phone_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 8,
+          "1": 12
+        }
+      },
+      "spider/race_track": {
+        "questions": 4,
+        "rewards": {
+          "1": 16
+        }
+      },
+      "spider/roller_coaster": {
+        "questions": 5,
+        "rewards": {
+          "0": 4,
+          "1": 16
+        }
+      },
+      "spider/scientist_1": {
+        "questions": 4,
+        "rewards": {
+          "0": 2,
+          "1": 14
+        }
+      },
+      "spider/soccer_1": {
+        "questions": 4,
+        "rewards": {
+          "0": 12,
+          "1": 4
+        }
+      },
+      "spider/store_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 9,
+          "1": 11
+        }
+      },
+      "spider/tracking_orders": {
+        "questions": 5,
+        "rewards": {
+          "0": 4,
+          "1": 16
+        }
+      },
+      "spider/voter_2": {
+        "questions": 4,
+        "rewards": {
+          "0": 4,
+          "1": 12
+        }
+      },
+      "spider/wine_1": {
+        "questions": 5,
+        "rewards": {
+          "0": 7,
+          "1": 13
+        }
+      }
+    },
+    "candidates": 512,
+    "executable": 453,
+    "generated_tokens": 15243,
+    "mixed_groups": 39,
+    "questions": 128,
+    "rewards": {
+      "0": 139,
+      "1": 373
+    },
+    "statuses": {
+      "correct": 373,
+      "different_result": 80,
+      "execution_error": 1,
+      "validation_error": 58
+    }
+  },
+  "review_key_sha256": "6898ae0bbaefa30dc10d38276aa57e9404a94995b4d08f68895d01563ab458cb",
+  "review_packet_sha256": "a75e70458047c2912777c7c55123ad47b55fcc8d93eaa6c44919fea7c0af6074",
+  "review_status": "pending"
+}

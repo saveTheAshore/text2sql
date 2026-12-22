@@ -1,0 +1,37 @@
+{
+  "reviewed_candidates": 25,
+  "reviewed_positive_advantages": 13,
+  "judgments": {
+    "supported": 19,
+    "snapshot_dependent": 2,
+    "correct_but_screened": 2,
+    "reference_error": 2
+  },
+  "known_bad_references": [
+    {
+      "sample_id": "synsql/cca2c84cc3b41afa6b51534762a6a3a4a420baca/train/json_index:8903",
+      "reason": "reference omits one user with no access logs",
+      "check_sql": "SELECT COUNT(*) FROM users AS u WHERE NOT EXISTS (SELECT 1 FROM access_logs AS a WHERE a.user_id = u.user_id)",
+      "check_rows": [
+        [
+          1
+        ]
+      ]
+    }
+  ],
+  "sensitivity_excluding_known_bad_reference": {
+    "1.0": {
+      "effective_batches_without_known_bad_reference": 14,
+      "active_groups": 22,
+      "generated_tokens_excluding_group": 10512,
+      "active_per_10000_tokens": 20.928462709284627
+    },
+    "1.1": {
+      "effective_batches_without_known_bad_reference": 12,
+      "active_groups": 19,
+      "generated_tokens_excluding_group": 10883,
+      "active_per_10000_tokens": 17.458421391160524
+    }
+  },
+  "selected_temperature": 1.0
+}

@@ -1,0 +1,68 @@
+{
+  "code_sha256": {
+    "data/convert_datasets.py": "9dd8e860e767bc4e44744a5d3b1a081993ec413f0081861e09549f643b859d80",
+    "evaluation/paired.py": "1f780c280c2e408a6142c79ff43d7b048a5ce01e914995d647cc81b6ffbe07f4",
+    "evaluation/result_comparison.py": "026eda2226894a4ec80a24f8b1826bd1d73f950f1d9ca1620d0b3d2cece5101c",
+    "posttrain/base_inputs.py": "e64f84918e24e8b959be65823500f169b015f195e4daffed9f1e32c59d1b7d20",
+    "posttrain/base_mlx.py": "ab414b02f393bf6bea5601417e5ca5aabf2c3e775fce7b5bbfe8d5a7f12a5801",
+    "posttrain/base_report.py": "d0c6a424718dec13b645a58064cef44c31122f70e90298c8fd23f6104c01a226",
+    "posttrain/check_protocol.py": "eeaa9355f061e32fc190e03f1a1e112d8cc8f920b87ca501989e2563f963ed47",
+    "posttrain/protocol.py": "2494a5458e213bd9ac364ba628553920deedc32aa140e2918928896134a72288",
+    "posttrain/r1_bird_sample.py": "d9377e368a2ebae73140eac063c6bda4f3307903a34ab48f522185864491992e",
+    "posttrain/r1_bird_score.py": "53344f7a70d0b7ccd30957944f43e84bb15ebe7b8e478e960a9256f5c22e1beb",
+    "posttrain/r2_gold.py": "c30173b67f6a047b7b9f4700bd1d38230b536d8c057029bf741772da9f62803b",
+    "posttrain/sft_data.py": "a0ef0d6772cc40a323f73c5b5fe5f27f1997ed6d1fe18ba970950095c113b6c3",
+    "posttrain/sft_generate.py": "8568406e21e9ce9265ecf8d6b610ff7f08272c4b4c6749bddfcce95c62e6bfca",
+    "posttrain/spider.py": "1a60e16f3b13b5147d9e69782af04f92088cfe7813d641aaa8eac909f13e0deb",
+    "posttrain/swanlab_history.py": "ce798605e96e89e0db4ac75900b085de2b84e87dda0e54bc448a0a26cfae231d",
+    "posttrain/train_sft.py": "2502d5240d617e71bf291d56dba72830488831e7f9d118459f0fa6f6a74049b7",
+    "runtime/schema_retrieval.py": "8246bddc6a5f1ea88861d4e6d1276ccfed01ae03b6628b25fc4c74f28fbede89",
+    "runtime/sql_execution.py": "bff4b57a6416d723d4378a21b50a7f8c3bca38085f7cbc1a627921c708dd8481",
+    "runtime/sql_validation.py": "32fa88b39e9fc3227b8fecfdef42d32fdff76ccf868616a73419fdd067cd2490"
+  },
+  "development": {
+    "bird": {
+      "databases": 14,
+      "prompts_sha256": "128e9502c0a8258efdf2887d766ef67dd6b819e64df6bf78cd2398f517bec755",
+      "questions": 512,
+      "references_sha256": "5d66cadbd21b8ec393031acfcdda35b5591e00abcec4865b54c9e5745ddf79e6"
+    },
+    "spider": {
+      "databases": 20,
+      "prompts_sha256": "213009e952dd6cef85773196d035011a7e14c12f6f36f37f80f21636c7bf5a34",
+      "questions": 1032,
+      "references_sha256": "63bb38abe240e71c3bea74c122795b82527b952e2233002f65d1e6c106e6f293"
+    }
+  },
+  "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b",
+  "r1_3_sha256": "21d1f42a84cd6e7a8d02ba0c7276f7427efd68b8761f4e66f44b9cbe48bf0898",
+  "r1_6_decision_sha256": "b1b107f20143d7ab1f7ed12349613204b9a8b14bcabcf96d5cc339ed28b0b3a8",
+  "seed": 42,
+  "start": {
+    "adapter": "training/runs/sft-42/adapter",
+    "adapter_config_sha256": "42b13bc0ef54355fafa0ef348422e9c1f9f80e9ced657abb928faa719782e0b3",
+    "adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5",
+    "model": "Qwen2.5-Coder-3B-Instruct",
+    "name": "sft-42",
+    "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+    "weights_sha256": {
+      "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+      "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+      "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+    }
+  },
+  "task": "R2-1",
+  "training": {
+    "batch": 4,
+    "databases": 28,
+    "epochs": 1,
+    "lr": 3e-05,
+    "max_length": 2980,
+    "order_sha256": "4ce6f8a2588e003ce8f403068d546767841a8c06acf7cf5469c443a055901d2b",
+    "rows": 512,
+    "rows_sha256": "29e03ee8a6acffdd6b545417edd306ab7ca87c8783e77b3f97743cf1fadc3e95",
+    "steps": 128,
+    "supervised": 26246,
+    "tokens": 324800
+  }
+}

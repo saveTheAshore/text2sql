@@ -1,0 +1,163 @@
+{"review_id": "blind-000", "verdict": "model_error", "reason": "Counts vote records instead of the stored number of votes and selects episode by title."}
+{"review_id": "blind-001", "verdict": "model_error", "reason": "Omits the annual revenue predicate."}
+{"review_id": "blind-002", "verdict": "model_error", "reason": "Omits the annual revenue predicate."}
+{"review_id": "blind-003", "verdict": "model_error", "reason": "Uses a labor-cost aggregate for student reach and omits the project cost."}
+{"review_id": "blind-004", "verdict": "equivalent", "reason": "Returns the starting station city for the identified trip by station ID."}
+{"review_id": "blind-005", "verdict": "equivalent", "reason": "Joins universities to their country and yearly staff ratios with the requested filters."}
+{"review_id": "blind-006", "verdict": "unresolved", "reason": "Returns one arbitrary matching ZIP elevation. Alias uniqueness needs checking."}
+{"review_id": "blind-007", "verdict": "equivalent", "reason": "Selects the requested course's credit."}
+{"review_id": "blind-008", "verdict": "equivalent", "reason": "Counts universities associated with Turkey."}
+{"review_id": "blind-009", "verdict": "unresolved", "reason": "Episode totals are appropriate if the person join and credit cardinality are valid."}
+{"review_id": "blind-010", "verdict": "model_error", "reason": "Returns release type and tests the release name instead of the tag."}
+{"review_id": "blind-011", "verdict": "unresolved", "reason": "Counts flights with a slash-formatted date literal. Stored format needs checking."}
+{"review_id": "blind-012", "verdict": "equivalent", "reason": "Returns distinct end-station names for the specified start-station name."}
+{"review_id": "blind-013", "verdict": "model_error", "reason": "Returns student IDs instead of names and courses."}
+{"review_id": "blind-014", "verdict": "model_error", "reason": "Returns airport codes rather than destination cities."}
+{"review_id": "blind-015", "verdict": "equivalent", "reason": "Follows driver and truck IDs to return the truck make."}
+{"review_id": "blind-016", "verdict": "unresolved", "reason": "Checks an event issue label and counts event rows. Meaning of the Syracuse restriction and entity count need checking."}
+{"review_id": "blind-017", "verdict": "model_error", "reason": "Adds an unsupported course-grade condition."}
+{"review_id": "blind-018", "verdict": "equivalent", "reason": "Counts papers joined to the full conference name and publication year."}
+{"review_id": "blind-019", "verdict": "equivalent", "reason": "Counts flights on the requested date in ISO form."}
+{"review_id": "blind-020", "verdict": "unresolved", "reason": "Joins officers for victim demographics. The role and weapon source need checking."}
+{"review_id": "blind-021", "verdict": "unresolved", "reason": "Uses the alias table's bad_alias field. Schema needs checking."}
+{"review_id": "blind-022", "verdict": "equivalent", "reason": "Selects the yearly student count for the specified university and year."}
+{"review_id": "blind-023", "verdict": "equivalent", "reason": "Sums sold quantity for matching product names."}
+{"review_id": "blind-024", "verdict": "model_error", "reason": "The subquery includes unrelated credit values and the query uses inconsistent credit columns."}
+{"review_id": "blind-025", "verdict": "equivalent", "reason": "Returns first and last names and registered course names under both student filters."}
+{"review_id": "blind-026", "verdict": "unresolved", "reason": "Returns latitude first. District join and required coordinate order need checking."}
+{"review_id": "blind-027", "verdict": "model_error", "reason": "Performs arithmetic in the state comparison instead of subtracting two shipment totals."}
+{"review_id": "blind-028", "verdict": "model_error", "reason": "Filters by an unrelated episode image and omits the person."}
+{"review_id": "blind-029", "verdict": "model_error", "reason": "Omits the subscriber-only predicate."}
+{"review_id": "blind-030", "verdict": "equivalent", "reason": "Counts subscriber trip records from the requested starting station."}
+{"review_id": "blind-031", "verdict": "model_error", "reason": "Returns the start station and end-station dock count and omits shortest-duration ordering."}
+{"review_id": "blind-032", "verdict": "model_error", "reason": "Filters the driver's state instead of the destination state."}
+{"review_id": "blind-033", "verdict": "unresolved", "reason": "Selects the minimum difficulty value and one tied course. Difficulty direction needs checking."}
+{"review_id": "blind-034", "verdict": "equivalent", "reason": "Averages prices in the specified range."}
+{"review_id": "blind-035", "verdict": "model_error", "reason": "Compares the conference's full name against its short name."}
+{"review_id": "blind-036", "verdict": "model_error", "reason": "Adds a gender restriction and intersects counts instead of dividing knife and handgun counts."}
+{"review_id": "blind-037", "verdict": "model_error", "reason": "Counts ZIP records per state rather than counting states."}
+{"review_id": "blind-038", "verdict": "unresolved", "reason": "Counts matching registrations. Need to resolve whether one student may contribute multiple B grades."}
+{"review_id": "blind-039", "verdict": "model_error", "reason": "Returns destination airport codes rather than cities."}
+{"review_id": "blind-040", "verdict": "unresolved", "reason": "Uses an alternate conference name that may refer to a different record."}
+{"review_id": "blind-041", "verdict": "equivalent", "reason": "Looks up the requested description by essay title."}
+{"review_id": "blind-042", "verdict": "model_error", "reason": "Intersects total episode votes with 10-star votes rather than linking the keyword and star rating."}
+{"review_id": "blind-043", "verdict": "model_error", "reason": "Returns product IDs instead of sales IDs."}
+{"review_id": "blind-044", "verdict": "equivalent", "reason": "Returns paper titles joined to the conference URL."}
+{"review_id": "blind-045", "verdict": "unresolved", "reason": "Sums votes without joining episodes. Need to confirm vote ownership in schema."}
+{"review_id": "blind-046", "verdict": "unresolved", "reason": "Counts the requested customer category. Stored capitalization needs checking."}
+{"review_id": "blind-047", "verdict": "model_error", "reason": "Averages shipment weight rather than shipment counts by month."}
+{"review_id": "blind-048", "verdict": "unresolved", "reason": "Uses an extra leading space in the keyword. Stored literal needs checking."}
+{"review_id": "blind-049", "verdict": "unresolved", "reason": "Counts matching registrations. Need to resolve whether one student may contribute multiple B grades."}
+{"review_id": "blind-050", "verdict": "equivalent", "reason": "Counts DC postal points with the requested population cutoff."}
+{"review_id": "blind-051", "verdict": "unresolved", "reason": "Splits the award label into three filters. Stored category, award, and role labels need checking."}
+{"review_id": "blind-052", "verdict": "equivalent", "reason": "Joins universities to their country and yearly staff ratios with the requested filters."}
+{"review_id": "blind-053", "verdict": "model_error", "reason": "Uses dance as a release type and never filters tagged albums or mixtapes."}
+{"review_id": "blind-054", "verdict": "unresolved", "reason": "Uses columns on the district bridge and a congress identifier. Schema needs checking."}
+{"review_id": "blind-055", "verdict": "unresolved", "reason": "Filters the destination city, state and year. Stored state format needs checking."}
+{"review_id": "blind-056", "verdict": "model_error", "reason": "Truncated chain of intersections also omits the intelligence filter."}
+{"review_id": "blind-057", "verdict": "unresolved", "reason": "Sums price times quantity for Adam as customer. Need to check table and price semantics."}
+{"review_id": "blind-058", "verdict": "equivalent", "reason": "Counts universities associated with Turkey."}
+{"review_id": "blind-059", "verdict": "unresolved", "reason": "Averages ranking rows, which may weight universities unequally if there are several ranking systems."}
+{"review_id": "blind-060", "verdict": "model_error", "reason": "Omits race and gender."}
+{"review_id": "blind-061", "verdict": "model_error", "reason": "Omits the 10-star condition."}
+{"review_id": "blind-062", "verdict": "model_error", "reason": "Treats Adam as employee and multiplies by customer quantity rather than sales quantity."}
+{"review_id": "blind-063", "verdict": "unresolved", "reason": "Filters single releases and soul tags. Stored labels and ownership keys need checking."}
+{"review_id": "blind-064", "verdict": "unresolved", "reason": "Counts the requested customer category. Stored capitalization needs checking."}
+{"review_id": "blind-065", "verdict": "unresolved", "reason": "Links the proposed bad-alias table to ZIP rows. Schema needs checking."}
+{"review_id": "blind-066", "verdict": "equivalent", "reason": "Returns paper titles joined to the conference URL."}
+{"review_id": "blind-067", "verdict": "unresolved", "reason": "Uses T\u00fcrkiye as a stored country label. Dataset spelling needs checking."}
+{"review_id": "blind-068", "verdict": "unresolved", "reason": "Assumes difficulty 1 is the easiest within this credit group. Difficulty semantics need checking."}
+{"review_id": "blind-069", "verdict": "unresolved", "reason": "Aggregates sales by first name. Need to determine whether the threshold applies per sale or employee total."}
+{"review_id": "blind-070", "verdict": "model_error", "reason": "Returns a station name and orders by trip ID rather than duration."}
+{"review_id": "blind-071", "verdict": "unresolved", "reason": "Uses the requested reach filter but chooses an essay title and excludes optional support from the cost."}
+{"review_id": "blind-072", "verdict": "model_error", "reason": "Filters trip postal code rather than the city of the start station and uses a UNION for the denominator."}
+{"review_id": "blind-073", "verdict": "equivalent", "reason": "Selects the yearly student count for the specified university and year."}
+{"review_id": "blind-074", "verdict": "equivalent", "reason": "Returns sales IDs for the matching product name and quantity."}
+{"review_id": "blind-075", "verdict": "unresolved", "reason": "Sums price times quantity for Adam as customer. Need to check price semantics."}
+{"review_id": "blind-076", "verdict": "unresolved", "reason": "Joins by station name. Need to check name uniqueness and association to the trip's station ID."}
+{"review_id": "blind-077", "verdict": "equivalent", "reason": "Returns customer last name via the specified sale."}
+{"review_id": "blind-078", "verdict": "unresolved", "reason": "Ratio formula uses integer arithmetic and assumes status and weapon are incident fields."}
+{"review_id": "blind-079", "verdict": "model_error", "reason": "Treats a truck make as a driver name and returns a sum rather than individual weights."}
+{"review_id": "blind-080", "verdict": "model_error", "reason": "Filters an artist and forces single releases instead of looking up the named release."}
+{"review_id": "blind-081", "verdict": "equivalent", "reason": "Follows driver and truck IDs to return the truck make."}
+{"review_id": "blind-082", "verdict": "unresolved", "reason": "Gives gender counts instead of an explicit ratio. Reference and intended output need checking."}
+{"review_id": "blind-083", "verdict": "model_error", "reason": "Tests population on the joined country table and does not use the postal state code."}
+{"review_id": "blind-084", "verdict": "unresolved", "reason": "Measures proportions within white officers. Need to check denominator and source for gender labels."}
+{"review_id": "blind-085", "verdict": "model_error", "reason": "Omits ZIP codes and treats Virgin Islands as a city."}
+{"review_id": "blind-086", "verdict": "equivalent", "reason": "Returns the starting-station city for the identified trip by station ID."}
+{"review_id": "blind-087", "verdict": "model_error", "reason": "Counts one date value rather than all flights."}
+{"review_id": "blind-088", "verdict": "unresolved", "reason": "Looks for the entire keyword field Materials. Need to check topic representation and output grain."}
+{"review_id": "blind-089", "verdict": "model_error", "reason": "Adds intelligence and course ID to the requested names and courses."}
+{"review_id": "blind-090", "verdict": "equivalent", "reason": "Returns yearly student staff ratios for the requested university."}
+{"review_id": "blind-091", "verdict": "model_error", "reason": "Reads postal population from the country table."}
+{"review_id": "blind-092", "verdict": "unresolved", "reason": "Counts the requested customer category. Stored capitalization needs checking."}
+{"review_id": "blind-093", "verdict": "equivalent", "reason": "Sums the capacity of qualifying Redwood City stations installed before 2014."}
+{"review_id": "blind-094", "verdict": "model_error", "reason": "LIMIT 1 excludes possible tied hottest dates explicitly requested."}
+{"review_id": "blind-095", "verdict": "unresolved", "reason": "Counts flights with an unpadded date literal. Stored format needs checking."}
+{"review_id": "blind-096", "verdict": "unresolved", "reason": "Uses a scalar subquery for product name. Need to check product-name uniqueness."}
+{"review_id": "blind-097", "verdict": "unresolved", "reason": "Filters the destination city, state and year. Stored state and date format need checking."}
+{"review_id": "blind-098", "verdict": "unresolved", "reason": "Filters the destination city, state and year. Stored state and date format need checking."}
+{"review_id": "blind-099", "verdict": "unresolved", "reason": "Uses a scalar subquery for product name. Need to check product-name uniqueness."}
+{"review_id": "blind-100", "verdict": "unresolved", "reason": "Filters single releases and soul tags. Stored labels and ownership keys need checking."}
+{"review_id": "blind-101", "verdict": "unresolved", "reason": "Interpret countries as counties given postal context. Need to check tables and territorial filter."}
+{"review_id": "blind-102", "verdict": "unresolved", "reason": "Counts the requested customer category. Stored capitalization needs checking."}
+{"review_id": "blind-103", "verdict": "model_error", "reason": "Adds an arbitrary time range and replaces the exact station name."}
+{"review_id": "blind-104", "verdict": "equivalent", "reason": "Returns customer last name via the specified sale."}
+{"review_id": "blind-105", "verdict": "model_error", "reason": "Returns a count, admits non-single release types, and filters row ID rather than group ID."}
+{"review_id": "blind-106", "verdict": "unresolved", "reason": "Uses the alias table's bad_alias field. Schema needs checking."}
+{"review_id": "blind-107", "verdict": "unresolved", "reason": "Filters grade and material using the proposed project and resource fields. Schema and stored labels need checking."}
+{"review_id": "blind-108", "verdict": "unresolved", "reason": "Reads coordinates directly from congress and uses a district join. Schema needs checking."}
+{"review_id": "blind-109", "verdict": "equivalent", "reason": "Counts DC postal points with the requested population cutoff."}
+{"review_id": "blind-110", "verdict": "model_error", "reason": "Attributes customer name to shipment and uses names rather than IDs to associate revenue and shipping."}
+{"review_id": "blind-111", "verdict": "model_error", "reason": "Subtracts two numbers instead of matching the case identifier."}
+{"review_id": "blind-112", "verdict": "equivalent", "reason": "Counts subscriber trip records from the requested starting station."}
+{"review_id": "blind-113", "verdict": "equivalent", "reason": "Selects the requested course's credit."}
+{"review_id": "blind-114", "verdict": "equivalent", "reason": "Returns paper titles joined to the conference URL."}
+{"review_id": "blind-115", "verdict": "unresolved", "reason": "Counts matching enrollments and joins courses. Need to resolve whether repeat B grades count once per student."}
+{"review_id": "blind-116", "verdict": "unresolved", "reason": "Sums rating-level vote counts joined to credits. Need to confirm the desired vote measure and credit multiplicity."}
+{"review_id": "blind-117", "verdict": "unresolved", "reason": "Applies the proposed award and winning labels. Stored fields and labels need checking."}
+{"review_id": "blind-118", "verdict": "model_error", "reason": "Identifies Adam as salesperson instead of customer."}
+{"review_id": "blind-119", "verdict": "unresolved", "reason": "Selects and counts all highest-intelligence bachelor students. Degree label needs checking."}
+{"review_id": "blind-120", "verdict": "equivalent", "reason": "Averages prices in the specified range."}
+{"review_id": "blind-121", "verdict": "unresolved", "reason": "Returns two unordered counts instead of an explicit proportion, with possible label and tie problems."}
+{"review_id": "blind-122", "verdict": "unresolved", "reason": "Follows the representative's district to ZIP-level coordinates. Need to check whether the bridge models this relationship."}
+{"review_id": "blind-123", "verdict": "equivalent", "reason": "Looks up the requested description by essay title."}
+{"review_id": "blind-124", "verdict": "equivalent", "reason": "Counts universities associated with Turkey."}
+{"review_id": "blind-125", "verdict": "unresolved", "reason": "Counts project records by district and metro. Need to check premise and whether the filters use stored labels."}
+{"review_id": "blind-126", "verdict": "equivalent", "reason": "Selects the requested course's credit."}
+{"review_id": "blind-127", "verdict": "unresolved", "reason": "Computes employee-level total trading quantity. Need to check if the threshold is per sale instead."}
+{"review_id": "blind-128", "verdict": "equivalent", "reason": "Returns start-station coordinates on a longest trip."}
+{"review_id": "blind-129", "verdict": "model_error", "reason": "Adds an unrelated station-ID restriction based on a different station name."}
+{"review_id": "blind-130", "verdict": "model_error", "reason": "Joins postal records only by state, causing multiplication, and reads the wrong geography fields."}
+{"review_id": "blind-131", "verdict": "model_error", "reason": "Returns the starting station's name instead of its city."}
+{"review_id": "blind-132", "verdict": "model_error", "reason": "Filters a resource name instead of student reach."}
+{"review_id": "blind-133", "verdict": "equivalent", "reason": "Looks up the country ID for Cyprus."}
+{"review_id": "blind-134", "verdict": "model_error", "reason": "Omits ZIP codes and relies on country in zip_data."}
+{"review_id": "blind-135", "verdict": "model_error", "reason": "Adds station name to the requested coordinate projection."}
+{"review_id": "blind-136", "verdict": "model_error", "reason": "Tests the cost instead of the student reach."}
+{"review_id": "blind-137", "verdict": "unresolved", "reason": "Hard-codes difficulty 7. Need to determine whether a fixed scale endpoint was specified."}
+{"review_id": "blind-138", "verdict": "model_error", "reason": "Matches a good alias rather than the requested bad alias."}
+{"review_id": "blind-139", "verdict": "model_error", "reason": "Averages coerced YYYY-MM values instead of counting months."}
+{"review_id": "blind-140", "verdict": "unresolved", "reason": "Returns names and nicknames without a separate count. Need to check crew scope and whether an explicit count is expected."}
+{"review_id": "blind-141", "verdict": "equivalent", "reason": "Counts distinct customer rows with qualifying revenue and a 2017 shipment."}
+{"review_id": "blind-142", "verdict": "model_error", "reason": "Uses a different starting station and adds an unrequested duration filter."}
+{"review_id": "blind-143", "verdict": "equivalent", "reason": "Returns paper titles joined to the conference URL."}
+{"review_id": "blind-144", "verdict": "model_error", "reason": "Omits the return station, uses an exact date string, and does not limit trips to the specified start station."}
+{"review_id": "blind-145", "verdict": "equivalent", "reason": "Counts subscriber trip records from the requested starting station."}
+{"review_id": "blind-146", "verdict": "unresolved", "reason": "Filters the proposed airport description field. Stored airport name and location need checking."}
+{"review_id": "blind-147", "verdict": "model_error", "reason": "Omits the winning filter."}
+{"review_id": "blind-148", "verdict": "equivalent", "reason": "Counts papers joined to the full conference name and publication year."}
+{"review_id": "blind-149", "verdict": "model_error", "reason": "Requires both release types on a single field using AND."}
+{"review_id": "blind-150", "verdict": "model_error", "reason": "Intersects a count with student IDs and does not constrain by intelligence."}
+{"review_id": "blind-151", "verdict": "unresolved", "reason": "Averages registration satisfaction. Need to check whether the field exists there and is the intended score."}
+{"review_id": "blind-152", "verdict": "model_error", "reason": "Uses set subtraction rather than subtracting shipment pounds."}
+{"review_id": "blind-153", "verdict": "equivalent", "reason": "Returns start-station coordinates on a longest trip."}
+{"review_id": "blind-154", "verdict": "model_error", "reason": "Searches artist rather than the named release."}
+{"review_id": "blind-155", "verdict": "unresolved", "reason": "Averages ranking rows, which may weight universities unequally if there are several ranking systems."}
+{"review_id": "blind-156", "verdict": "unresolved", "reason": "Filters single releases and soul tags. Stored labels and ownership keys need checking."}
+{"review_id": "blind-157", "verdict": "unresolved", "reason": "Uses subject demographics and incident weapon. Need to check victim semantics and schema."}
+{"review_id": "blind-158", "verdict": "unresolved", "reason": "Joins award and credit only by person. Need to check whether those facts should be connected by episode."}
+{"review_id": "blind-159", "verdict": "equivalent", "reason": "Returns the stored 10-star vote count for the episode matched by keyword."}
+{"review_id": "blind-160", "verdict": "unresolved", "reason": "Counts rating rows rather than episodes and no explicit nominated filter. Award and vote semantics need checking."}
+{"review_id": "blind-161", "verdict": "unresolved", "reason": "Selects and counts all highest-intelligence bachelor students. Degree label needs checking."}
+{"review_id": "blind-162", "verdict": "unresolved", "reason": "Filters single releases and soul tags. Stored labels and ownership keys need checking."}

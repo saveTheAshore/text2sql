@@ -1,0 +1,16 @@
+{
+  "sampling_sha256": "79d584de224425d34b7c4345973656db3d5cb9e8a23048e10474ecc162163847",
+  "freeze_sha256": "9e69991ddf07caace82b034ac78198fa7160ca96a15edc141188d87c500ccdb8",
+  "candidate_sha256": "6bbfc28c6f798366bbb7cd5b6c493a439af43f94f24f7a00834ae75270765aa8",
+  "question_count": 128,
+  "candidates_per_question": 6,
+  "device": "NVIDIA GeForce RTX 4090",
+  "cuda": "12.6",
+  "packages": {
+    "torch": "2.7.1",
+    "transformers": "4.53.3",
+    "peft": "0.16.0"
+  },
+  "seconds": 314.068089577,
+  "peak_allocated": 20163363840
+}

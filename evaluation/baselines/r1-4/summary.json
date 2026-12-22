@@ -1,0 +1,803 @@
+{
+  "allocation_seal_sha256": "118edc03303fff20b71f873c40aadcf13bd179e11ad3f2f8939585bebdca1cf2",
+  "by_database": {
+    "bird/address": {
+      "all_correct_groups": 1,
+      "all_wrong_groups": 5,
+      "bird_comparator_positive_rewards": 15,
+      "candidates": 60,
+      "comparator_disagreements": 4,
+      "executable_candidates": 32,
+      "generated_tokens": 2652,
+      "mixed_groups": 4,
+      "positive_rewards": 13,
+      "questions": 10,
+      "statuses": {
+        "correct": 13,
+        "different_result": 19,
+        "execution_error": 1,
+        "validation_error": 27
+      },
+      "unique_executable_results": 19,
+      "unique_sql": 52
+    },
+    "bird/airline": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 9,
+      "bird_comparator_positive_rewards": 2,
+      "candidates": 60,
+      "comparator_disagreements": 1,
+      "executable_candidates": 18,
+      "generated_tokens": 3243,
+      "mixed_groups": 1,
+      "positive_rewards": 1,
+      "questions": 10,
+      "statuses": {
+        "correct": 1,
+        "different_result": 17,
+        "validation_error": 42
+      },
+      "unique_executable_results": 8,
+      "unique_sql": 56
+    },
+    "bird/authors": {
+      "all_correct_groups": 1,
+      "all_wrong_groups": 7,
+      "bird_comparator_positive_rewards": 9,
+      "candidates": 60,
+      "comparator_disagreements": 0,
+      "executable_candidates": 43,
+      "generated_tokens": 2881,
+      "mixed_groups": 2,
+      "positive_rewards": 9,
+      "questions": 10,
+      "statuses": {
+        "correct": 9,
+        "different_result": 33,
+        "execution_error": 2,
+        "timeout": 2,
+        "truncated": 1,
+        "validation_error": 13
+      },
+      "unique_executable_results": 25,
+      "unique_sql": 58
+    },
+    "bird/bike_share_1": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 6,
+      "bird_comparator_positive_rewards": 11,
+      "candidates": 60,
+      "comparator_disagreements": 0,
+      "executable_candidates": 48,
+      "generated_tokens": 3772,
+      "mixed_groups": 4,
+      "positive_rewards": 11,
+      "questions": 10,
+      "statuses": {
+        "correct": 11,
+        "different_result": 37,
+        "timeout": 2,
+        "validation_error": 10
+      },
+      "unique_executable_results": 23,
+      "unique_sql": 51
+    },
+    "bird/cs_semester": {
+      "all_correct_groups": 1,
+      "all_wrong_groups": 6,
+      "bird_comparator_positive_rewards": 13,
+      "candidates": 60,
+      "comparator_disagreements": 0,
+      "executable_candidates": 47,
+      "generated_tokens": 2424,
+      "mixed_groups": 3,
+      "positive_rewards": 13,
+      "questions": 10,
+      "statuses": {
+        "correct": 13,
+        "different_result": 34,
+        "execution_error": 1,
+        "length": 1,
+        "validation_error": 11
+      },
+      "unique_executable_results": 29,
+      "unique_sql": 48
+    },
+    "bird/donor": {
+      "all_correct_groups": 1,
+      "all_wrong_groups": 7,
+      "bird_comparator_positive_rewards": 7,
+      "candidates": 54,
+      "comparator_disagreements": 0,
+      "executable_candidates": 23,
+      "generated_tokens": 2775,
+      "mixed_groups": 1,
+      "positive_rewards": 7,
+      "questions": 9,
+      "statuses": {
+        "correct": 7,
+        "different_result": 16,
+        "timeout": 4,
+        "validation_error": 27
+      },
+      "unique_executable_results": 13,
+      "unique_sql": 46
+    },
+    "bird/music_tracker": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 7,
+      "bird_comparator_positive_rewards": 5,
+      "candidates": 54,
+      "comparator_disagreements": 0,
+      "executable_candidates": 42,
+      "generated_tokens": 2524,
+      "mixed_groups": 2,
+      "positive_rewards": 5,
+      "questions": 9,
+      "statuses": {
+        "correct": 5,
+        "different_result": 36,
+        "execution_error": 1,
+        "truncated": 1,
+        "validation_error": 11
+      },
+      "unique_executable_results": 24,
+      "unique_sql": 50
+    },
+    "bird/retail_complains": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 10,
+      "bird_comparator_positive_rewards": 0,
+      "candidates": 60,
+      "comparator_disagreements": 0,
+      "executable_candidates": 12,
+      "generated_tokens": 3030,
+      "mixed_groups": 0,
+      "positive_rewards": 0,
+      "questions": 10,
+      "statuses": {
+        "different_result": 12,
+        "validation_error": 48
+      },
+      "unique_executable_results": 8,
+      "unique_sql": 59
+    },
+    "bird/sales": {
+      "all_correct_groups": 3,
+      "all_wrong_groups": 4,
+      "bird_comparator_positive_rewards": 32,
+      "candidates": 60,
+      "comparator_disagreements": 2,
+      "executable_candidates": 50,
+      "generated_tokens": 2775,
+      "mixed_groups": 3,
+      "positive_rewards": 30,
+      "questions": 10,
+      "statuses": {
+        "correct": 30,
+        "different_result": 19,
+        "execution_error": 1,
+        "truncated": 1,
+        "validation_error": 9
+      },
+      "unique_executable_results": 24,
+      "unique_sql": 50
+    },
+    "bird/shipping": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 7,
+      "bird_comparator_positive_rewards": 13,
+      "candidates": 60,
+      "comparator_disagreements": 4,
+      "executable_candidates": 43,
+      "generated_tokens": 3201,
+      "mixed_groups": 3,
+      "positive_rewards": 9,
+      "questions": 10,
+      "statuses": {
+        "correct": 9,
+        "different_result": 34,
+        "validation_error": 17
+      },
+      "unique_executable_results": 19,
+      "unique_sql": 52
+    },
+    "bird/shooting": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 9,
+      "bird_comparator_positive_rewards": 2,
+      "candidates": 60,
+      "comparator_disagreements": 0,
+      "executable_candidates": 39,
+      "generated_tokens": 3043,
+      "mixed_groups": 1,
+      "positive_rewards": 2,
+      "questions": 10,
+      "statuses": {
+        "correct": 2,
+        "different_result": 37,
+        "execution_error": 1,
+        "validation_error": 20
+      },
+      "unique_executable_results": 30,
+      "unique_sql": 58
+    },
+    "bird/simpson_episodes": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 8,
+      "bird_comparator_positive_rewards": 6,
+      "candidates": 60,
+      "comparator_disagreements": 1,
+      "executable_candidates": 46,
+      "generated_tokens": 2601,
+      "mixed_groups": 2,
+      "positive_rewards": 5,
+      "questions": 10,
+      "statuses": {
+        "correct": 5,
+        "different_result": 41,
+        "validation_error": 14
+      },
+      "unique_executable_results": 21,
+      "unique_sql": 56
+    },
+    "bird/university": {
+      "all_correct_groups": 4,
+      "all_wrong_groups": 4,
+      "bird_comparator_positive_rewards": 33,
+      "candidates": 60,
+      "comparator_disagreements": 0,
+      "executable_candidates": 48,
+      "generated_tokens": 2295,
+      "mixed_groups": 2,
+      "positive_rewards": 33,
+      "questions": 10,
+      "statuses": {
+        "correct": 33,
+        "different_result": 15,
+        "validation_error": 12
+      },
+      "unique_executable_results": 11,
+      "unique_sql": 33
+    }
+  },
+  "by_difficulty": {
+    "basic": {
+      "all_correct_groups": 5,
+      "all_wrong_groups": 7,
+      "bird_comparator_positive_rewards": 31,
+      "candidates": 78,
+      "comparator_disagreements": 0,
+      "executable_candidates": 64,
+      "generated_tokens": 2172,
+      "mixed_groups": 1,
+      "positive_rewards": 31,
+      "questions": 13,
+      "statuses": {
+        "correct": 31,
+        "different_result": 33,
+        "validation_error": 14
+      },
+      "unique_executable_results": 20,
+      "unique_sql": 46
+    },
+    "complex": {
+      "all_correct_groups": 0,
+      "all_wrong_groups": 18,
+      "bird_comparator_positive_rewards": 22,
+      "candidates": 150,
+      "comparator_disagreements": 5,
+      "executable_candidates": 80,
+      "generated_tokens": 9643,
+      "mixed_groups": 7,
+      "positive_rewards": 19,
+      "questions": 25,
+      "statuses": {
+        "correct": 19,
+        "different_result": 61,
+        "execution_error": 1,
+        "timeout": 1,
+        "validation_error": 68
+      },
+      "unique_executable_results": 44,
+      "unique_sql": 143
+    },
+    "intermediate": {
+      "all_correct_groups": 6,
+      "all_wrong_groups": 64,
+      "bird_comparator_positive_rewards": 95,
+      "candidates": 540,
+      "comparator_disagreements": 7,
+      "executable_candidates": 347,
+      "generated_tokens": 25401,
+      "mixed_groups": 20,
+      "positive_rewards": 88,
+      "questions": 90,
+      "statuses": {
+        "correct": 88,
+        "different_result": 256,
+        "execution_error": 6,
+        "length": 1,
+        "timeout": 7,
+        "truncated": 3,
+        "validation_error": 179
+      },
+      "unique_executable_results": 190,
+      "unique_sql": 480
+    }
+  },
+  "diagnostic_sha256": "1336047479077a3465305af624009f831931cbbe6c7e154f0747d2ec00b718ae",
+  "fixed_advantages": {
+    "groups_with_negative_advantage": 24,
+    "groups_with_positive_advantage": 24,
+    "negative_entries": 50,
+    "positive_entries": 46,
+    "zero_advantage_groups": 104
+  },
+  "fixed_group": {
+    "all_correct_groups": 13,
+    "all_wrong_groups": 91,
+    "bird_comparator_positive_rewards": 105,
+    "candidates": 512,
+    "comparator_disagreements": 9,
+    "executable_candidates": 327,
+    "generated_tokens": 25065,
+    "mixed_groups": 24,
+    "positive_rewards": 98,
+    "questions": 128,
+    "statuses": {
+      "correct": 98,
+      "different_result": 228,
+      "execution_error": 3,
+      "length": 1,
+      "timeout": 7,
+      "truncated": 1,
+      "validation_error": 174
+    },
+    "unique_executable_results": 195,
+    "unique_sql": 462
+  },
+  "replay": {
+    "bird_execution": {
+      "by_database": {
+        "bird/address": {
+          "generated_tokens": 184.273,
+          "mixed_groups": 0.356
+        },
+        "bird/airline": {
+          "generated_tokens": 212.522,
+          "mixed_groups": 0.049
+        },
+        "bird/authors": {
+          "generated_tokens": 208.847,
+          "mixed_groups": 0.163
+        },
+        "bird/bike_share_1": {
+          "generated_tokens": 237.334,
+          "mixed_groups": 0.351
+        },
+        "bird/cs_semester": {
+          "generated_tokens": 174.313,
+          "mixed_groups": 0.206
+        },
+        "bird/donor": {
+          "generated_tokens": 207.68777777777777,
+          "mixed_groups": 0.06222222222222222
+        },
+        "bird/music_tracker": {
+          "generated_tokens": 194.6677777777778,
+          "mixed_groups": 0.1688888888888889
+        },
+        "bird/retail_complains": {
+          "generated_tokens": 207.222,
+          "mixed_groups": 0
+        },
+        "bird/sales": {
+          "generated_tokens": 177.369,
+          "mixed_groups": 0.255
+        },
+        "bird/shipping": {
+          "generated_tokens": 226.771,
+          "mixed_groups": 0.182
+        },
+        "bird/shooting": {
+          "generated_tokens": 199.674,
+          "mixed_groups": 0.1
+        },
+        "bird/simpson_episodes": {
+          "generated_tokens": 165.529,
+          "mixed_groups": 0.2
+        },
+        "bird/university": {
+          "generated_tokens": 151.735,
+          "mixed_groups": 0.094
+        }
+      },
+      "completions_per_draw": 32,
+      "draws_where_execution_feature_changed_a_selection": 681,
+      "mean_execution_triggers_per_batch": 1,
+      "mean_generated_tokens": 1567.318125,
+      "mean_mixed_groups": 1.3525,
+      "mixed_groups_per_10000_tokens": 8.6293904117264
+    },
+    "execution": {
+      "by_database": {
+        "bird/address": {
+          "generated_tokens": 180.872,
+          "mixed_groups": 0.303
+        },
+        "bird/airline": {
+          "generated_tokens": 209.708,
+          "mixed_groups": 0.049
+        },
+        "bird/authors": {
+          "generated_tokens": 209.246,
+          "mixed_groups": 0.163
+        },
+        "bird/bike_share_1": {
+          "generated_tokens": 234.282,
+          "mixed_groups": 0.351
+        },
+        "bird/cs_semester": {
+          "generated_tokens": 173.161,
+          "mixed_groups": 0.206
+        },
+        "bird/donor": {
+          "generated_tokens": 207.0077777777778,
+          "mixed_groups": 0.06222222222222222
+        },
+        "bird/music_tracker": {
+          "generated_tokens": 193.4011111111111,
+          "mixed_groups": 0.1622222222222222
+        },
+        "bird/retail_complains": {
+          "generated_tokens": 207.446,
+          "mixed_groups": 0
+        },
+        "bird/sales": {
+          "generated_tokens": 175.212,
+          "mixed_groups": 0.255
+        },
+        "bird/shipping": {
+          "generated_tokens": 228.747,
+          "mixed_groups": 0.182
+        },
+        "bird/shooting": {
+          "generated_tokens": 201.614,
+          "mixed_groups": 0.1
+        },
+        "bird/simpson_episodes": {
+          "generated_tokens": 170.625,
+          "mixed_groups": 0.2
+        },
+        "bird/university": {
+          "generated_tokens": 148.936,
+          "mixed_groups": 0.094
+        }
+      },
+      "completions_per_draw": 32,
+      "draws_where_execution_feature_changed_a_selection": 681,
+      "mean_execution_triggers_per_batch": 1.125,
+      "mean_generated_tokens": 1562.635625,
+      "mean_mixed_groups": 1.315625,
+      "mixed_groups_per_10000_tokens": 8.419269207432796
+    },
+    "fixed": {
+      "by_database": {
+        "bird/address": {
+          "generated_tokens": 172.6,
+          "mixed_groups": 0.4
+        },
+        "bird/airline": {
+          "generated_tokens": 222.9,
+          "mixed_groups": 0.1
+        },
+        "bird/authors": {
+          "generated_tokens": 192.2,
+          "mixed_groups": 0.1
+        },
+        "bird/bike_share_1": {
+          "generated_tokens": 261.1,
+          "mixed_groups": 0.4
+        },
+        "bird/cs_semester": {
+          "generated_tokens": 171.2,
+          "mixed_groups": 0.3
+        },
+        "bird/donor": {
+          "generated_tokens": 207.88888888888889,
+          "mixed_groups": 0.1111111111111111
+        },
+        "bird/music_tracker": {
+          "generated_tokens": 194.55555555555554,
+          "mixed_groups": 0.1111111111111111
+        },
+        "bird/retail_complains": {
+          "generated_tokens": 205.9,
+          "mixed_groups": 0
+        },
+        "bird/sales": {
+          "generated_tokens": 176.9,
+          "mixed_groups": 0.2
+        },
+        "bird/shipping": {
+          "generated_tokens": 211.9,
+          "mixed_groups": 0.3
+        },
+        "bird/shooting": {
+          "generated_tokens": 199.5,
+          "mixed_groups": 0.1
+        },
+        "bird/simpson_episodes": {
+          "generated_tokens": 178,
+          "mixed_groups": 0.2
+        },
+        "bird/university": {
+          "generated_tokens": 152.1,
+          "mixed_groups": 0.1
+        }
+      },
+      "completions_per_draw": 32,
+      "draws_where_execution_feature_changed_a_selection": 681,
+      "mean_execution_triggers_per_batch": 1.125,
+      "mean_generated_tokens": 1566.5625,
+      "mean_mixed_groups": 1.5,
+      "mixed_groups_per_10000_tokens": 9.57510472770796
+    },
+    "random": {
+      "by_database": {
+        "bird/address": {
+          "generated_tokens": 177.431,
+          "mixed_groups": 0.297
+        },
+        "bird/airline": {
+          "generated_tokens": 216.862,
+          "mixed_groups": 0.045
+        },
+        "bird/authors": {
+          "generated_tokens": 190.766,
+          "mixed_groups": 0.158
+        },
+        "bird/bike_share_1": {
+          "generated_tokens": 269.097,
+          "mixed_groups": 0.351
+        },
+        "bird/cs_semester": {
+          "generated_tokens": 171.077,
+          "mixed_groups": 0.204
+        },
+        "bird/donor": {
+          "generated_tokens": 202.0288888888889,
+          "mixed_groups": 0.06222222222222222
+        },
+        "bird/music_tracker": {
+          "generated_tokens": 188.11555555555555,
+          "mixed_groups": 0.1688888888888889
+        },
+        "bird/retail_complains": {
+          "generated_tokens": 202.455,
+          "mixed_groups": 0
+        },
+        "bird/sales": {
+          "generated_tokens": 181.17,
+          "mixed_groups": 0.25
+        },
+        "bird/shipping": {
+          "generated_tokens": 213.139,
+          "mixed_groups": 0.208
+        },
+        "bird/shooting": {
+          "generated_tokens": 200.783,
+          "mixed_groups": 0.1
+        },
+        "bird/simpson_episodes": {
+          "generated_tokens": 172.755,
+          "mixed_groups": 0.2
+        },
+        "bird/university": {
+          "generated_tokens": 153.348,
+          "mixed_groups": 0.091
+        }
+      },
+      "completions_per_draw": 32,
+      "draws_where_execution_feature_changed_a_selection": 681,
+      "mean_execution_triggers_per_batch": 1.125,
+      "mean_generated_tokens": 1562.508125,
+      "mean_mixed_groups": 1.32,
+      "mixed_groups_per_10000_tokens": 8.447956070628432
+    },
+    "variance": {
+      "by_database": {
+        "bird/address": {
+          "generated_tokens": 180.488,
+          "mixed_groups": 0.284
+        },
+        "bird/airline": {
+          "generated_tokens": 209.468,
+          "mixed_groups": 0.04
+        },
+        "bird/authors": {
+          "generated_tokens": 186.829,
+          "mixed_groups": 0.153
+        },
+        "bird/bike_share_1": {
+          "generated_tokens": 284.647,
+          "mixed_groups": 0.351
+        },
+        "bird/cs_semester": {
+          "generated_tokens": 168.09,
+          "mixed_groups": 0.185
+        },
+        "bird/donor": {
+          "generated_tokens": 186.7488888888889,
+          "mixed_groups": 0.06222222222222222
+        },
+        "bird/music_tracker": {
+          "generated_tokens": 190.90666666666667,
+          "mixed_groups": 0.1688888888888889
+        },
+        "bird/retail_complains": {
+          "generated_tokens": 188.803,
+          "mixed_groups": 0
+        },
+        "bird/sales": {
+          "generated_tokens": 192.761,
+          "mixed_groups": 0.245
+        },
+        "bird/shipping": {
+          "generated_tokens": 206.779,
+          "mixed_groups": 0.2
+        },
+        "bird/shooting": {
+          "generated_tokens": 199.735,
+          "mixed_groups": 0.1
+        },
+        "bird/simpson_episodes": {
+          "generated_tokens": 189.809,
+          "mixed_groups": 0.2
+        },
+        "bird/university": {
+          "generated_tokens": 144.765,
+          "mixed_groups": 0.081
+        }
+      },
+      "completions_per_draw": 32,
+      "draws_where_execution_feature_changed_a_selection": 681,
+      "mean_execution_triggers_per_batch": 1.125,
+      "mean_generated_tokens": 1557.54,
+      "mean_mixed_groups": 1.279375,
+      "mixed_groups_per_10000_tokens": 8.214074758914698
+    },
+    "without_execution": {
+      "by_database": {
+        "bird/address": {
+          "generated_tokens": 176.105,
+          "mixed_groups": 0.31
+        },
+        "bird/airline": {
+          "generated_tokens": 227.915,
+          "mixed_groups": 0.055
+        },
+        "bird/authors": {
+          "generated_tokens": 193.556,
+          "mixed_groups": 0.163
+        },
+        "bird/bike_share_1": {
+          "generated_tokens": 247.373,
+          "mixed_groups": 0.351
+        },
+        "bird/cs_semester": {
+          "generated_tokens": 171.718,
+          "mixed_groups": 0.224
+        },
+        "bird/donor": {
+          "generated_tokens": 217.92444444444445,
+          "mixed_groups": 0.06222222222222222
+        },
+        "bird/music_tracker": {
+          "generated_tokens": 186.13,
+          "mixed_groups": 0.1688888888888889
+        },
+        "bird/retail_complains": {
+          "generated_tokens": 214.51,
+          "mixed_groups": 0
+        },
+        "bird/sales": {
+          "generated_tokens": 168.073,
+          "mixed_groups": 0.255
+        },
+        "bird/shipping": {
+          "generated_tokens": 225.241,
+          "mixed_groups": 0.215
+        },
+        "bird/shooting": {
+          "generated_tokens": 200.559,
+          "mixed_groups": 0.1
+        },
+        "bird/simpson_episodes": {
+          "generated_tokens": 161.09,
+          "mixed_groups": 0.2
+        },
+        "bird/university": {
+          "generated_tokens": 159.989,
+          "mixed_groups": 0.108
+        }
+      },
+      "completions_per_draw": 32,
+      "draws_where_execution_feature_changed_a_selection": 681,
+      "mean_execution_triggers_per_batch": 1.125,
+      "mean_generated_tokens": 1568.61125,
+      "mean_mixed_groups": 1.368125,
+      "mixed_groups_per_10000_tokens": 8.721886955738714
+    }
+  },
+  "sampling_run": {
+    "adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5",
+    "batch_size": 8,
+    "candidate_sha256": "2ee75f1cdfc4ec716ee7d41be5e20b46cd518f512c43bed0d953ede1a1d3c1e3",
+    "candidates_per_question": 6,
+    "cuda": "12.6",
+    "device": "NVIDIA GeForce RTX 3090",
+    "dtype": "bfloat16",
+    "generation": {
+      "do_sample": true,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "max_new_tokens": 256,
+      "num_beams": 1,
+      "num_return_sequences": 6,
+      "pad_token_id": 151643,
+      "repetition_penalty": 1.0,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0
+    },
+    "group": "sft-42",
+    "inputs_sha256": "149f821d80aee5c1e077e237174fcc292cc8bc61f1edd074ead59bd4ec519a45",
+    "model": "Qwen2.5-Coder-3B-Instruct",
+    "ordered_inputs_sha256": "c2c2375a09a9af05054a3c4b1c124e8da8f86e9c6fa514b6f2c11c32f0271582",
+    "packages": {
+      "peft": "0.16.0",
+      "torch": "2.7.1",
+      "transformers": "4.53.3"
+    },
+    "peak_allocated": 11843797504,
+    "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b",
+    "questions": 128,
+    "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+    "seconds": 233.13702580599988,
+    "selection_seed": 42,
+    "version": 1,
+    "weights_sha256": {
+      "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+      "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+      "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+    },
+    "worker_sha256": "d9377e368a2ebae73140eac063c6bda4f3307903a34ab48f522185864491992e"
+  },
+  "six_candidates": {
+    "all_correct_groups": 11,
+    "all_wrong_groups": 89,
+    "bird_comparator_positive_rewards": 148,
+    "candidates": 768,
+    "comparator_disagreements": 12,
+    "executable_candidates": 491,
+    "generated_tokens": 37216,
+    "mixed_groups": 28,
+    "positive_rewards": 138,
+    "questions": 128,
+    "statuses": {
+      "correct": 138,
+      "different_result": 350,
+      "execution_error": 7,
+      "length": 1,
+      "timeout": 8,
+      "truncated": 3,
+      "validation_error": 261
+    },
+    "unique_executable_results": 254,
+    "unique_sql": 669
+  }
+}

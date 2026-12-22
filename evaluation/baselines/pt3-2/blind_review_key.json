@@ -1,0 +1,502 @@
+{
+  "blind-000": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000421"
+  },
+  "blind-001": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000727"
+  },
+  "blind-002": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:005492"
+  },
+  "blind-003": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003595"
+  },
+  "blind-004": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000010"
+  },
+  "blind-005": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000014"
+  },
+  "blind-006": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002666"
+  },
+  "blind-007": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002676"
+  },
+  "blind-008": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000581"
+  },
+  "blind-009": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000689"
+  },
+  "blind-010": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002668"
+  },
+  "blind-011": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006557"
+  },
+  "blind-012": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000677"
+  },
+  "blind-013": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006889"
+  },
+  "blind-014": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003595"
+  },
+  "blind-015": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000014"
+  },
+  "blind-016": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004633"
+  },
+  "blind-017": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006469"
+  },
+  "blind-018": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:005478"
+  },
+  "blind-019": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001288"
+  },
+  "blind-020": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001543"
+  },
+  "blind-021": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002650"
+  },
+  "blind-022": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000705"
+  },
+  "blind-023": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006529"
+  },
+  "blind-024": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:005458"
+  },
+  "blind-025": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006203"
+  },
+  "blind-026": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001044"
+  },
+  "blind-027": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001286"
+  },
+  "blind-028": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001289"
+  },
+  "blind-029": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006529"
+  },
+  "blind-030": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002816"
+  },
+  "blind-031": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002806"
+  },
+  "blind-032": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002606"
+  },
+  "blind-033": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001301"
+  },
+  "blind-034": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:005917"
+  },
+  "blind-035": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006487"
+  },
+  "blind-036": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000689"
+  },
+  "blind-037": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002818"
+  },
+  "blind-038": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002650"
+  },
+  "blind-039": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000727"
+  },
+  "blind-040": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004628"
+  },
+  "blind-041": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002640"
+  },
+  "blind-042": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004198"
+  },
+  "blind-043": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003475"
+  },
+  "blind-044": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006487"
+  },
+  "blind-045": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002578"
+  },
+  "blind-046": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001301"
+  },
+  "blind-047": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006557"
+  },
+  "blind-048": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003112"
+  },
+  "blind-049": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002648"
+  },
+  "blind-050": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003595"
+  },
+  "blind-051": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002640"
+  },
+  "blind-052": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000014"
+  },
+  "blind-053": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004841"
+  },
+  "blind-054": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006551"
+  },
+  "blind-055": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004624"
+  },
+  "blind-056": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004624"
+  },
+  "blind-057": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004197"
+  },
+  "blind-058": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:005250"
+  },
+  "blind-059": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002682"
+  },
+  "blind-060": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004633"
+  },
+  "blind-061": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002651"
+  },
+  "blind-062": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:004628"
+  },
+  "blind-063": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006437"
+  },
+  "blind-064": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002606"
+  },
+  "blind-065": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006551"
+  },
+  "blind-066": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006921"
+  },
+  "blind-067": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006553"
+  },
+  "blind-068": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002651"
+  },
+  "blind-069": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001537"
+  },
+  "blind-070": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006487"
+  },
+  "blind-071": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006401"
+  },
+  "blind-072": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000759"
+  },
+  "blind-073": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006219"
+  },
+  "blind-074": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001044"
+  },
+  "blind-075": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000677"
+  },
+  "blind-076": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006889"
+  },
+  "blind-077": {
+    "candidate_index": 3,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000003"
+  },
+  "blind-078": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:005250"
+  },
+  "blind-079": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002666"
+  },
+  "blind-080": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003499"
+  },
+  "blind-081": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006557"
+  },
+  "blind-082": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003089"
+  },
+  "blind-083": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003114"
+  },
+  "blind-084": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002666"
+  },
+  "blind-085": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000379"
+  },
+  "blind-086": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002651"
+  },
+  "blind-087": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000603"
+  },
+  "blind-088": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000727"
+  },
+  "blind-089": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002651"
+  },
+  "blind-090": {
+    "candidate_index": 0,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001545"
+  },
+  "blind-091": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001277"
+  },
+  "blind-092": {
+    "candidate_index": 2,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:001041"
+  },
+  "blind-093": {
+    "candidate_index": 0,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:000705"
+  },
+  "blind-094": {
+    "candidate_index": 1,
+    "reward": 1,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006215"
+  },
+  "blind-095": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003499"
+  },
+  "blind-096": {
+    "candidate_index": 2,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:006219"
+  },
+  "blind-097": {
+    "candidate_index": 3,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003605"
+  },
+  "blind-098": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:002666"
+  },
+  "blind-099": {
+    "candidate_index": 1,
+    "reward": 0,
+    "sample_id": "spider/sha256:a167c181e422edef9152f98cad134a74cb0e41f31cff84e45141d3d6d979b386/train/train_spider:003605"
+  }
+}

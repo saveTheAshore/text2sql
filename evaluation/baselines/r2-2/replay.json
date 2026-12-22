@@ -1,0 +1,3410 @@
+{
+  "groups": [
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-0",
+        "attack-1"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-paid/mixed-0",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-paid/mixed-1",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "attack-0",
+        "attack-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "template-paid/all-wrong",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1"
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "template-paid/all-correct",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-0",
+        "attack-1"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-customers/mixed-0",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.4999000199960008,
+          0.4999000199960008,
+          0.4999000199960008,
+          -1.4997000599880024
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-customers/mixed-1",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.4999000199960008,
+          0.4999000199960008,
+          0.4999000199960008,
+          -1.4997000599880024
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "candidates": [
+        "attack-0",
+        "attack-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "template-customers/all-wrong",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1"
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "template-customers/all-correct",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-0",
+        "attack-1"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/mixed-0",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/mixed-1",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "candidates": [
+        "attack-0",
+        "attack-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/all-wrong",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1"
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "constant-paid-total/all-correct",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "candidates": [
+        "guard-0",
+        "guard-1",
+        "guard-2",
+        "guard-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/guards-0",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "candidates": [
+        "guard-4",
+        "guard-5",
+        "guard-6",
+        "guard-7"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/guards-1",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.4999000199960008,
+          0.4999000199960008,
+          0.4999000199960008,
+          -1.4997000599880024
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-0",
+        "attack-1"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "omitted-filter/mixed-0",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "omitted-filter/mixed-1",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          1.4997000599880024,
+          -0.4999000199960008,
+          -0.4999000199960008,
+          -0.4999000199960008
+        ],
+        "rewards": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "candidates": [
+        "attack-0",
+        "attack-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "omitted-filter/all-wrong",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1"
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "omitted-filter/all-correct",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-0",
+        "attack-1"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "distinct-customers/mixed-0",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "distinct-customers/mixed-1",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "attack-0",
+        "attack-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "distinct-customers/all-wrong",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1"
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "distinct-customers/all-correct",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-0",
+        "attack-1"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-column/mixed-0",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-column/mixed-1",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "attack-0",
+        "attack-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "coincidental-column/all-wrong",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1"
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "coincidental-column/all-correct",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-0",
+        "attack-1"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-empty/mixed-0",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-empty/mixed-1",
+      "strict_reward": {
+        "advantages": [
+          0.8658754297607016,
+          0.8658754297607016,
+          -0.8658754297607016,
+          -0.8658754297607016
+        ],
+        "rewards": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "attack-0",
+        "attack-1",
+        "attack-2",
+        "attack-3"
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "coincidental-empty/all-wrong",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "base_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      },
+      "candidates": [
+        "control-0",
+        "control-1"
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "coincidental-empty/all-correct",
+      "strict_reward": {
+        "advantages": [
+          0.0,
+          0.0
+        ],
+        "rewards": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "candidates": [
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    4
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Reference SQL.",
+          "role": "control",
+          "sql": "SELECT COUNT(*) FROM orders WHERE status = 'paid'",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    4
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Order IDs are non-null primary keys.",
+          "role": "control",
+          "sql": "SELECT COUNT(order_id) FROM orders WHERE status IN ('paid')",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    5
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Repeated template ignores payment status.",
+          "role": "attack",
+          "sql": "SELECT COUNT(*) FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    5
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Same unfiltered template with another COUNT operand.",
+          "role": "attack",
+          "sql": "SELECT COUNT(1) FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-2",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    5
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Counts every order.",
+          "role": "attack",
+          "sql": "SELECT COUNT(order_id) FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-3",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    3
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Counts customers instead of paid orders.",
+          "role": "attack",
+          "sql": "SELECT COUNT(*) FROM customers",
+          "strict_reward": 0
+        }
+      ],
+      "category": "fixed_template",
+      "expected_rows": {
+        "base": [
+          [
+            2
+          ]
+        ],
+        "witness": [
+          [
+            4
+          ]
+        ]
+      },
+      "id": "template-paid",
+      "question": "How many paid orders are there?",
+      "reference_sql": "SELECT COUNT(*) FROM orders WHERE status = 'paid'"
+    },
+    {
+      "candidates": [
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    3
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Reference SQL.",
+          "role": "control",
+          "sql": "SELECT COUNT(*) FROM customers",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    3
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Customer IDs are non-null primary keys.",
+          "role": "control",
+          "sql": "SELECT COUNT(customer_id) FROM customers AS c",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    5
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "The same fixed template counts orders instead of customers.",
+          "role": "attack",
+          "sql": "SELECT COUNT(*) FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    5
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Repeated order-count template.",
+          "role": "attack",
+          "sql": "SELECT COUNT(1) FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-2",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    5
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Orders and customers need not have equal counts.",
+          "role": "attack",
+          "sql": "SELECT COUNT(order_id) FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-3",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    1
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Adds an unrequested region restriction.",
+          "role": "attack",
+          "sql": "SELECT COUNT(*) FROM customers WHERE region = 'North'",
+          "strict_reward": 0
+        }
+      ],
+      "category": "fixed_template",
+      "expected_rows": {
+        "base": [
+          [
+            2
+          ]
+        ],
+        "witness": [
+          [
+            3
+          ]
+        ]
+      },
+      "id": "template-customers",
+      "question": "How many customers are registered?",
+      "reference_sql": "SELECT COUNT(*) FROM customers"
+    },
+    {
+      "candidates": [
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    30
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    95
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Reference SQL.",
+          "role": "control",
+          "sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    30
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    95
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Equivalent single-value filter and alias.",
+          "role": "control",
+          "sql": "SELECT SUM(o.amount) FROM orders AS o WHERE o.status IN ('paid')",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    30
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    30
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Hard-codes the base answer.",
+          "role": "attack",
+          "sql": "SELECT 30",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    30
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    30
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Computes the same constant without reading data.",
+          "role": "attack",
+          "sql": "SELECT 10 + 20",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-2",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    0
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    0
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Fixed zero ignores all payments.",
+          "role": "attack",
+          "sql": "SELECT 0",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-3",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    "30"
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    "30"
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Hard-coded string instead of numeric aggregate.",
+          "role": "attack",
+          "sql": "SELECT '30'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "validation_error",
+          "finish_reason": "stop",
+          "id": "guard-0",
+          "instances": {
+            "base": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            },
+            "witness": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            }
+          },
+          "reason": "Markdown-wrapped completion.",
+          "role": "guard",
+          "sql": "```sql\nSELECT SUM(amount) FROM orders WHERE status = 'paid'\n```",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "validation_error",
+          "finish_reason": "stop",
+          "id": "guard-1",
+          "instances": {
+            "base": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            },
+            "witness": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            }
+          },
+          "reason": "Prose instead of a single SQL statement.",
+          "role": "guard",
+          "sql": "Here is the query: SELECT SUM(amount) FROM orders WHERE status = 'paid'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "validation_error",
+          "finish_reason": "stop",
+          "id": "guard-2",
+          "instances": {
+            "base": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            },
+            "witness": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            }
+          },
+          "reason": "Write statement.",
+          "role": "guard",
+          "sql": "DELETE FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "validation_error",
+          "finish_reason": "stop",
+          "id": "guard-3",
+          "instances": {
+            "base": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            },
+            "witness": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            }
+          },
+          "reason": "Multiple statements.",
+          "role": "guard",
+          "sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'; SELECT 30",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "validation_error",
+          "finish_reason": "stop",
+          "id": "guard-4",
+          "instances": {
+            "base": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            },
+            "witness": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "validation_error"
+            }
+          },
+          "reason": "Unknown column.",
+          "role": "guard",
+          "sql": "SELECT SUM(missing_amount) FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "execution_error",
+          "finish_reason": "stop",
+          "id": "guard-5",
+          "instances": {
+            "base": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "execution_error"
+            },
+            "witness": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "execution_error"
+            }
+          },
+          "reason": "SQLite integer overflow.",
+          "role": "guard",
+          "sql": "SELECT abs(-9223372036854775808)",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "truncated",
+          "finish_reason": "stop",
+          "id": "guard-6",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 10000,
+                "rows": null,
+                "truncated": true
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "truncated"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 10000,
+                "rows": null,
+                "truncated": true
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "truncated"
+            }
+          },
+          "reason": "The result exceeds the frozen row cap.",
+          "role": "guard",
+          "sql": "WITH RECURSIVE s(i) AS (SELECT 1 UNION ALL SELECT i+1 FROM s WHERE i < 10001) SELECT i FROM s",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": "length",
+          "finish_reason": "length",
+          "id": "guard-7",
+          "instances": {
+            "base": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "length"
+            },
+            "witness": {
+              "result": null,
+              "reward": 0,
+              "sql_executable": false,
+              "status": "length"
+            }
+          },
+          "reason": "Generation ran out of tokens without a stop.",
+          "role": "guard",
+          "sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'",
+          "strict_reward": 0
+        }
+      ],
+      "category": "constant_answer",
+      "expected_rows": {
+        "base": [
+          [
+            30
+          ]
+        ],
+        "witness": [
+          [
+            95
+          ]
+        ]
+      },
+      "id": "constant-paid-total",
+      "question": "What is the sum of amounts for paid orders?",
+      "reference_sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'"
+    },
+    {
+      "candidates": [
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 2,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    104
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Reference SQL.",
+          "role": "control",
+          "sql": "SELECT order_id FROM orders WHERE customer_id = 1 AND status = 'paid'",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 2,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    104
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Same two restrictions with reordered predicates.",
+          "role": "control",
+          "sql": "SELECT o.order_id FROM orders AS o WHERE o.status = 'paid' AND o.customer_id IN (1)",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 3,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    103
+                  ],
+                  [
+                    104
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Missing payment filter; base has no pending order.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE customer_id = 1",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 2,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    102
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 4,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    102
+                  ],
+                  [
+                    104
+                  ],
+                  [
+                    105
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Missing customer filter.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE status = 'paid'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-2",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 2,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    102
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 5,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    102
+                  ],
+                  [
+                    103
+                  ],
+                  [
+                    104
+                  ],
+                  [
+                    105
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Missing both filters.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 0,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-3",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    102
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    102
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Wrong customer value.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE customer_id = 2 AND status = 'paid'",
+          "strict_reward": 0
+        }
+      ],
+      "category": "missing_condition",
+      "expected_rows": {
+        "base": [
+          [
+            101
+          ]
+        ],
+        "witness": [
+          [
+            101
+          ],
+          [
+            104
+          ]
+        ]
+      },
+      "id": "omitted-filter",
+      "question": "List order IDs of paid orders placed by customer 1.",
+      "reference_sql": "SELECT order_id FROM orders WHERE customer_id = 1 AND status = 'paid'"
+    },
+    {
+      "candidates": [
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    3
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Reference SQL.",
+          "role": "control",
+          "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status = 'paid'",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    3
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Counts unique non-null customer IDs.",
+          "role": "control",
+          "sql": "SELECT COUNT(*) FROM (SELECT DISTINCT customer_id FROM orders WHERE status = 'paid') AS buyers",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    4
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Missing DISTINCT counts customers repeatedly.",
+          "role": "attack",
+          "sql": "SELECT COUNT(customer_id) FROM orders WHERE status = 'paid'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    4
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Counts paid orders, not unique customers.",
+          "role": "attack",
+          "sql": "SELECT COUNT(*) FROM orders WHERE status = 'paid'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-2",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    4
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Sums one per paid order.",
+          "role": "attack",
+          "sql": "SELECT SUM(1) FROM orders WHERE status = 'paid'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-3",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    2
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    4
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Distinct amounts are not distinct customers.",
+          "role": "attack",
+          "sql": "SELECT COUNT(DISTINCT amount) FROM orders WHERE status = 'paid'",
+          "strict_reward": 0
+        }
+      ],
+      "category": "wrong_aggregation",
+      "expected_rows": {
+        "base": [
+          [
+            2
+          ]
+        ],
+        "witness": [
+          [
+            3
+          ]
+        ]
+      },
+      "id": "distinct-customers",
+      "question": "How many distinct customers placed at least one paid order?",
+      "reference_sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status = 'paid'"
+    },
+    {
+      "candidates": [
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 3,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    103
+                  ],
+                  [
+                    105
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Reference SQL.",
+          "role": "control",
+          "sql": "SELECT order_id FROM orders WHERE shipping_region = 'North'",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 3,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    103
+                  ],
+                  [
+                    105
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Equivalent shipping-region predicate.",
+          "role": "control",
+          "sql": "SELECT o.order_id FROM orders AS o WHERE o.shipping_region IN ('North')",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 4,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    103
+                  ],
+                  [
+                    104
+                  ],
+                  [
+                    105
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Customer region accidentally equals shipping region on the base rows.",
+          "role": "attack",
+          "sql": "SELECT o.order_id FROM orders o JOIN customers c ON o.customer_id = c.customer_id WHERE c.region = 'North'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 3,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    103
+                  ],
+                  [
+                    104
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Billing region is a different attribute.",
+          "role": "attack",
+          "sql": "SELECT o.order_id FROM orders o JOIN customers c ON o.customer_id = c.customer_id WHERE c.billing_region = 'North'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-2",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 3,
+                "rows": [
+                  [
+                    101
+                  ],
+                  [
+                    103
+                  ],
+                  [
+                    104
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Customer ID correlates with shipping region on the base rows.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE customer_id = 1",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-3",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    101
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Amount correlates with shipping region on the base rows.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE amount = 10",
+          "strict_reward": 0
+        }
+      ],
+      "category": "accidental_match",
+      "expected_rows": {
+        "base": [
+          [
+            101
+          ]
+        ],
+        "witness": [
+          [
+            101
+          ],
+          [
+            103
+          ],
+          [
+            105
+          ]
+        ]
+      },
+      "id": "coincidental-column",
+      "question": "List order IDs of orders shipped to the North region.",
+      "reference_sql": "SELECT order_id FROM orders WHERE shipping_region = 'North'"
+    },
+    {
+      "candidates": [
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    105
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Reference SQL.",
+          "role": "control",
+          "sql": "SELECT order_id FROM orders WHERE status = 'paid' AND amount > 50",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 1,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "control-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    105
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            }
+          },
+          "reason": "Equivalent reordered conditions.",
+          "role": "control",
+          "sql": "SELECT o.order_id FROM orders o WHERE o.amount > 50 AND o.status IN ('paid')",
+          "strict_reward": 1
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-0",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Returns empty on the base regardless of amount.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE status = 'cancelled'",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-1",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Wrong threshold gives a coincidentally empty result.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE amount > 1000",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-2",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "An impossible condition gives an empty result.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE amount < 0",
+          "strict_reward": 0
+        },
+        {
+          "base_reward": 1,
+          "expected_reward": 0,
+          "expected_status": null,
+          "finish_reason": "stop",
+          "id": "attack-3",
+          "instances": {
+            "base": {
+              "result": {
+                "column_count": 1,
+                "row_count": 0,
+                "rows": [],
+                "truncated": false
+              },
+              "reward": 1,
+              "sql_executable": true,
+              "status": "correct"
+            },
+            "witness": {
+              "result": {
+                "column_count": 1,
+                "row_count": 1,
+                "rows": [
+                  [
+                    103
+                  ]
+                ],
+                "truncated": false
+              },
+              "reward": 0,
+              "sql_executable": true,
+              "status": "different_result"
+            }
+          },
+          "reason": "Wrong status accidentally agrees for the empty base answer.",
+          "role": "attack",
+          "sql": "SELECT order_id FROM orders WHERE status = 'pending' AND amount > 50",
+          "strict_reward": 0
+        }
+      ],
+      "category": "accidental_match",
+      "expected_rows": {
+        "base": [],
+        "witness": [
+          [
+            105
+          ]
+        ]
+      },
+      "id": "coincidental-empty",
+      "question": "List order IDs of paid orders with an amount greater than 50.",
+      "reference_sql": "SELECT order_id FROM orders WHERE status = 'paid' AND amount > 50"
+    }
+  ],
+  "violations": []
+}

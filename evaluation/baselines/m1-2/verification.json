@@ -1,0 +1,55 @@
+{
+  "freeze_sha256": "b070480d834918c3c18ec4279fa276a4e30cdaf19f12f118c90c07972161a7e1",
+  "reference_replay": {
+    "bird": {
+      "databases": 14,
+      "matched": 511,
+      "persistent_timeout": [
+        "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:02256"
+      ],
+      "timeout_retried": [
+        "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:02256"
+      ]
+    },
+    "spider": {
+      "databases": 20,
+      "matched": 1032,
+      "persistent_timeout": [],
+      "timeout_retried": []
+    }
+  },
+  "reference_timeout_diagnostic": [
+    {
+      "elapsed_seconds": 2.826128974999847,
+      "matches_frozen": {
+        "bird": true,
+        "spider": true
+      },
+      "prediction_scored_at_frozen_timeout": "timeout",
+      "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:02256",
+      "status": "completed",
+      "timeout_seconds": 10.0
+    }
+  ],
+  "run_sha256": "b113d6753f40655a3c65186b3a7a49b90d094040e51dc47cdbe4341d2e0a8cf5",
+  "splits": {
+    "bird": {
+      "duplicates": 0,
+      "expected_ids": 512,
+      "missing": 0,
+      "predictions_sha256": "2d85e47d4ee1ca5d8f726593c36c5a321d934720daab42d6fd36519727b3d4eb",
+      "rescore_byte_identical": true,
+      "unexpected": 0,
+      "unique_scored_ids": 512
+    },
+    "spider": {
+      "duplicates": 0,
+      "expected_ids": 1032,
+      "missing": 0,
+      "predictions_sha256": "d0f5001f8387493d1b8e93bc37e4699a42ae4c64110a9d92e747d37b85bc8a76",
+      "rescore_byte_identical": true,
+      "unexpected": 0,
+      "unique_scored_ids": 1032
+    }
+  }
+}

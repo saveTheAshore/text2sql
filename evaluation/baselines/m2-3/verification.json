@@ -1,0 +1,37 @@
+{
+  "comparison_sha256": "e7d66ca14e8003b3e3b1a49530db57a9a193e9a9a8ba9c61c64db5719e5cfae0",
+  "run_sha256": "c279673845d74092f504f88e7cdcf8545fe194f2b82f86017af692d0e9e4c1a6",
+  "splits": {
+    "bird": {
+      "duplicates": 0,
+      "missing": 0,
+      "pairs_sha256": "3122a52bac24e0522b4b5a11983ec1d3e511ada8d5079dcc10382e42ae529d93",
+      "prediction_sha256": "0218be817b6a4d6324fa7ac34ac997a3462ffaed4c20d3c1fecd0046e78f16dc",
+      "rescore_byte_identical": true,
+      "total": 512,
+      "unexpected": 0
+    },
+    "spider": {
+      "duplicates": 0,
+      "missing": 0,
+      "pairs_sha256": "9ea7b31d9d40085f49967c68f1bc806fe9cded746ea08b7e1a8dd54610d459a8",
+      "prediction_sha256": "ed3e895204564756bb1a76f2188151be44b866b1a6fd6beeda4b2a0849ff2dcc",
+      "rescore_byte_identical": true,
+      "total": 1032,
+      "unexpected": 0
+    }
+  },
+  "timing_seconds": {
+    "inference": [
+      473.14
+    ],
+    "scoring": [
+      55.3,
+      46.92
+    ],
+    "training": [
+      2745.74
+    ]
+  },
+  "train_report_sha256": "41a9e1b4d263639c23cd1f04fa9a8bfa38722f31279e75b3904549dfcde7e317"
+}

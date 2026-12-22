@@ -1,0 +1,19 @@
+{
+  "executable_negative": {
+    "equivalent": 2,
+    "model_error": 41,
+    "reference_error": 2,
+    "unresolved": 5
+  },
+  "fixed_mixed_groups": 39,
+  "judgments_sha256": "3fc9af34625f0f2a12dfafb901f0e6feaaa94675c4fc546df10d4b1c73f52def",
+  "passes_reward_gate": false,
+  "positive": {
+    "equivalent": 38,
+    "model_error": 5,
+    "reference_error": 2,
+    "unresolved": 5
+  },
+  "positive_flagged": 12,
+  "review_packet_sha256": "a75e70458047c2912777c7c55123ad47b55fcc8d93eaa6c44919fea7c0af6074"
+}

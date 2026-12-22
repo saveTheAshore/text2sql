@@ -1,0 +1,60 @@
+{
+  "avoided_budget": {
+    "diagnostic_candidates": 1536,
+    "maximum_new_tokens": 393216,
+    "training_steps": 256
+  },
+  "decision": "skip_mixed_sft_and_spider_rehearsal",
+  "gate": {
+    "all_wrong_condition_met": true,
+    "combination": "and",
+    "minimum_all_wrong_6": 64,
+    "mixed_4_strictly_below": 16,
+    "mixed_condition_met": false,
+    "triggered": false
+  },
+  "observed": {
+    "all_wrong_6": 89,
+    "candidates": 768,
+    "databases_with_mixed_4": 12,
+    "mixed_4": 24,
+    "positive_count_histogram_4": [
+      91,
+      9,
+      8,
+      7,
+      13
+    ],
+    "positive_count_histogram_6": [
+      89,
+      8,
+      6,
+      7,
+      4,
+      3,
+      11
+    ],
+    "questions": 128
+  },
+  "selected_start": {
+    "adapter": "training/runs/sft-42/adapter",
+    "adapter_config_sha256": "42b13bc0ef54355fafa0ef348422e9c1f9f80e9ced657abb928faa719782e0b3",
+    "adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5",
+    "model": "Qwen2.5-Coder-3B-Instruct",
+    "name": "sft-42",
+    "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+    "weights_sha256": {
+      "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+      "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+      "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+    }
+  },
+  "source": {
+    "predictions_sha256": "4e0a3dcc642c6635ca27d35fc4fd574df8ddced96a18bbadc545ebe94a42f5c3",
+    "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b",
+    "r1_3_lock_sha256": "21d1f42a84cd6e7a8d02ba0c7276f7427efd68b8761f4e66f44b9cbe48bf0898",
+    "r1_4_manifest_sha256": "63678dd4cf7eaaf26f05220ac2bd6fbf352449e7ee58c69f49f94cf721023708",
+    "reward_comparator": "spider"
+  },
+  "task": "R1-5"
+}

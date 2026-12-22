@@ -1,0 +1,100 @@
+{"review_id": "blind-000", "verdict": "equivalent", "reason": "Uses employee IDs minus certificate-holder IDs."}
+{"review_id": "blind-001", "verdict": "unresolved", "reason": "Check the stored credit card code and customer ID nullability."}
+{"review_id": "blind-002", "verdict": "model_error", "reason": "Requires a self-vote and joins the voter instead of the candidate receiving votes."}
+{"review_id": "blind-003", "verdict": "unresolved", "reason": "Check names and possible song join multiplicity."}
+{"review_id": "blind-004", "verdict": "equivalent", "reason": "Counts distinct acting statuses."}
+{"review_id": "blind-005", "verdict": "model_error", "reason": "Groups by head name and projects head name instead of department name."}
+{"review_id": "blind-006", "verdict": "unresolved", "reason": "Question spelling differs from the string in the candidate."}
+{"review_id": "blind-007", "verdict": "equivalent", "reason": "Intersects the nationalities meeting each age condition."}
+{"review_id": "blind-008", "verdict": "equivalent", "reason": "Filters by Roberto Almeida and returns the country."}
+{"review_id": "blind-009", "verdict": "model_error", "reason": "Requires a financial transaction to count an account holder."}
+{"review_id": "blind-010", "verdict": "equivalent", "reason": "Averages number of hosts in party."}
+{"review_id": "blind-011", "verdict": "model_error", "reason": "Uses the average price for an existential comparison."}
+{"review_id": "blind-012", "verdict": "unresolved", "reason": "Check whether all customers own an account and whether zero counts are intended."}
+{"review_id": "blind-013", "verdict": "equivalent", "reason": "Joins the order and shipment on order ID and filters the tracking number."}
+{"review_id": "blind-014", "verdict": "equivalent", "reason": "Intersects UK artists with artists having English songs."}
+{"review_id": "blind-015", "verdict": "model_error", "reason": "Projects head name instead of department name."}
+{"review_id": "blind-016", "verdict": "model_error", "reason": "Includes Pending orders."}
+{"review_id": "blind-017", "verdict": "equivalent", "reason": "Counts scientist rows."}
+{"review_id": "blind-018", "verdict": "equivalent", "reason": "Selects distinct advisors of treasurer vote recipients in spring."}
+{"review_id": "blind-019", "verdict": "unresolved", "reason": "Check schema foreign keys and whether injury game ID is a stadium ID."}
+{"review_id": "blind-020", "verdict": "equivalent", "reason": "Counts distinct claim outcome codes."}
+{"review_id": "blind-021", "verdict": "unresolved", "reason": "Check whether the requested source system code belongs to parking fines or their customer cross reference."}
+{"review_id": "blind-022", "verdict": "equivalent", "reason": "Counts cards of the named customer."}
+{"review_id": "blind-023", "verdict": "equivalent", "reason": "Returns wine prices for production years before 2010."}
+{"review_id": "blind-024", "verdict": "equivalent", "reason": "Averages age among female students."}
+{"review_id": "blind-025", "verdict": "equivalent", "reason": "Counts roller coaster rows."}
+{"review_id": "blind-026", "verdict": "equivalent", "reason": "Groups accreditation levels and filters to counts above three."}
+{"review_id": "blind-027", "verdict": "model_error", "reason": "Subtracts whole aggregate rows with EXCEPT instead of counting accident-free games."}
+{"review_id": "blind-028", "verdict": "unresolved", "reason": "Check the requested accident entity and whether EXCEPT could collapse distinct stadiums."}
+{"review_id": "blind-029", "verdict": "equivalent", "reason": "Selects prices before 2010."}
+{"review_id": "blind-030", "verdict": "equivalent", "reason": "Returns journalists without a corresponding news report."}
+{"review_id": "blind-031", "verdict": "equivalent", "reason": "Averages years working over journalists."}
+{"review_id": "blind-032", "verdict": "equivalent", "reason": "Counts room rows."}
+{"review_id": "blind-033", "verdict": "unresolved", "reason": "Check the requested rating field and whether the question calls for one row per foot."}
+{"review_id": "blind-034", "verdict": "equivalent", "reason": "Joins photos to attractions and filters the filename game1."}
+{"review_id": "blind-035", "verdict": "unresolved", "reason": "Check project assignment join and potential double counting."}
+{"review_id": "blind-036", "verdict": "unresolved", "reason": "Check whether counting accounts equals counting customers under the schema."}
+{"review_id": "blind-037", "verdict": "model_error", "reason": "Projects arbitrary age and experience without the requested averages."}
+{"review_id": "blind-038", "verdict": "unresolved", "reason": "Check whether source system code is stored on the cross reference or the fine."}
+{"review_id": "blind-039", "verdict": "unresolved", "reason": "Check stored credit card type code."}
+{"review_id": "blind-040", "verdict": "unresolved", "reason": "Check outcome code case and grouping identity."}
+{"review_id": "blind-041", "verdict": "equivalent", "reason": "Groups reservations by room and filters counts above 60."}
+{"review_id": "blind-042", "verdict": "equivalent", "reason": "Selects the three requested employee fields for Armani."}
+{"review_id": "blind-043", "verdict": "equivalent", "reason": "Selects IDs with salaries above the overall average."}
+{"review_id": "blind-044", "verdict": "unresolved", "reason": "Check whether a project shared by the two scientists is counted twice."}
+{"review_id": "blind-045", "verdict": "model_error", "reason": "Counts reservation rows instead of summing kids."}
+{"review_id": "blind-046", "verdict": "unresolved", "reason": "Check the intended rating column."}
+{"review_id": "blind-047", "verdict": "model_error", "reason": "Uses maximum price for an existential comparison."}
+{"review_id": "blind-048", "verdict": "equivalent", "reason": "Joins notes to Fanny by student ID."}
+{"review_id": "blind-049", "verdict": "model_error", "reason": "Projects business rate ID instead of cross reference ID."}
+{"review_id": "blind-050", "verdict": "equivalent", "reason": "Intersects UK artists with artists having English songs."}
+{"review_id": "blind-051", "verdict": "model_error", "reason": "Projects room ID instead of room name."}
+{"review_id": "blind-052", "verdict": "model_error", "reason": "Projects head name instead of department name."}
+{"review_id": "blind-053", "verdict": "model_error", "reason": "Filters winning pilots of non-Australian matches instead of Australian matches."}
+{"review_id": "blind-054", "verdict": "unresolved", "reason": "Check the stored county value and whether wine names should include duplicates."}
+{"review_id": "blind-055", "verdict": "model_error", "reason": "Join can multiply mailshots per product and omits categories with no mailshots."}
+{"review_id": "blind-056", "verdict": "model_error", "reason": "Projects product category from the campaign side and risks multiplication by products."}
+{"review_id": "blind-057", "verdict": "equivalent", "reason": "Counts employee rows."}
+{"review_id": "blind-058", "verdict": "unresolved", "reason": "Check the meaning and encoding of shared vocals."}
+{"review_id": "blind-059", "verdict": "unresolved", "reason": "Check DISTINCT and the relationship between parties and hosts."}
+{"review_id": "blind-060", "verdict": "equivalent", "reason": "Returns the two fields for Cancelled or Paid orders."}
+{"review_id": "blind-061", "verdict": "unresolved", "reason": "Check the requested ID and customer cross-reference path."}
+{"review_id": "blind-062", "verdict": "unresolved", "reason": "Check outcome code case and grouping identity."}
+{"review_id": "blind-063", "verdict": "unresolved", "reason": "Check which table stores project details and the document join key."}
+{"review_id": "blind-064", "verdict": "equivalent", "reason": "Counts room rows."}
+{"review_id": "blind-065", "verdict": "unresolved", "reason": "Check stored county label."}
+{"review_id": "blind-066", "verdict": "unresolved", "reason": "Check date encoding and how to handle repeated shipments."}
+{"review_id": "blind-067", "verdict": "equivalent", "reason": "Counts wines and returns grape by group."}
+{"review_id": "blind-068", "verdict": "model_error", "reason": "Projects and joins the wrong identifier columns."}
+{"review_id": "blind-069", "verdict": "model_error", "reason": "Omits the policy type code."}
+{"review_id": "blind-070", "verdict": "unresolved", "reason": "Check existential project membership and sum once per project."}
+{"review_id": "blind-071", "verdict": "equivalent", "reason": "Returns type, name and description for the two document names."}
+{"review_id": "blind-072", "verdict": "equivalent", "reason": "Returns unique track locations."}
+{"review_id": "blind-073", "verdict": "unresolved", "reason": "The question ends before the complete speed condition."}
+{"review_id": "blind-074", "verdict": "equivalent", "reason": "Groups phones by accreditation level and filters to counts above three."}
+{"review_id": "blind-075", "verdict": "unresolved", "reason": "Check whether all customers own an account and whether zero counts are intended."}
+{"review_id": "blind-076", "verdict": "equivalent", "reason": "Joins shipments to orders and filters by tracking number."}
+{"review_id": "blind-077", "verdict": "equivalent", "reason": "Computes maximum and minimum department budgets."}
+{"review_id": "blind-078", "verdict": "unresolved", "reason": "Repeating a bandmate across rows is not clearly the definition of shared vocal."}
+{"review_id": "blind-079", "verdict": "unresolved", "reason": "Question spelling differs from the string in the candidate."}
+{"review_id": "blind-080", "verdict": "unresolved", "reason": "Check the actual spelling of Clara and whether the subquery identifies a unique employee."}
+{"review_id": "blind-081", "verdict": "model_error", "reason": "Uses maximum price for an existential comparison."}
+{"review_id": "blind-082", "verdict": "equivalent", "reason": "Counts distinct incident type codes."}
+{"review_id": "blind-083", "verdict": "equivalent", "reason": "Joins incidents to students and filters by Fahey."}
+{"review_id": "blind-084", "verdict": "unresolved", "reason": "Question spelling differs from the string in the candidate."}
+{"review_id": "blind-085", "verdict": "model_error", "reason": "Requires one name value to be both Mark and Young."}
+{"review_id": "blind-086", "verdict": "model_error", "reason": "Joins unrelated customer-master and cross-reference identifiers."}
+{"review_id": "blind-087", "verdict": "model_error", "reason": "Omits the count by city."}
+{"review_id": "blind-088", "verdict": "unresolved", "reason": "Check stored credit card type code."}
+{"review_id": "blind-089", "verdict": "unresolved", "reason": "Check that council_tax_id is the intended identifier and the join path is supported."}
+{"review_id": "blind-090", "verdict": "unresolved", "reason": "Check which date defines latest and whether ties are well-defined."}
+{"review_id": "blind-091", "verdict": "unresolved", "reason": "Check whether the question requests aggregate statistics across stadiums."}
+{"review_id": "blind-092", "verdict": "unresolved", "reason": "Check the declared relationship for screen mode."}
+{"review_id": "blind-093", "verdict": "equivalent", "reason": "Counts cards belonging to Art Turcotte."}
+{"review_id": "blind-094", "verdict": "equivalent", "reason": "Counts roller coasters per country and returns those above one."}
+{"review_id": "blind-095", "verdict": "unresolved", "reason": "Check that the last-name constraint and literal case identify the intended Clara."}
+{"review_id": "blind-096", "verdict": "unresolved", "reason": "Question ends before the full two speed conditions."}
+{"review_id": "blind-097", "verdict": "unresolved", "reason": "Candidate counts English songs only; check whether work count is overall."}
+{"review_id": "blind-098", "verdict": "unresolved", "reason": "Question spelling differs from the string in the candidate."}
+{"review_id": "blind-099", "verdict": "unresolved", "reason": "Candidate counts English songs only; check whether work count is overall."}

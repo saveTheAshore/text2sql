@@ -1,6 +1,5 @@
 /.uv-cache/
 /.venv/
-/AGENTS.md
 
 # Local model, dataset and run artifacts
 /models/

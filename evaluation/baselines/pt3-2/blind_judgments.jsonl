@@ -1,0 +1,100 @@
+{"review_id": "blind-000", "verdict": "equivalent", "reason": "Uses employee IDs minus certificate-holder IDs."}
+{"review_id": "blind-001", "verdict": "model_error", "reason": "Card type is stored as Credit. Credit card matches no card rows."}
+{"review_id": "blind-002", "verdict": "model_error", "reason": "Requires a self-vote and joins the voter instead of the candidate receiving votes."}
+{"review_id": "blind-003", "verdict": "model_error", "reason": "Language is stored as english, and this case-sensitive English filter returns no rows."}
+{"review_id": "blind-004", "verdict": "equivalent", "reason": "Counts distinct acting statuses."}
+{"review_id": "blind-005", "verdict": "model_error", "reason": "Groups by head name and projects head name instead of department name."}
+{"review_id": "blind-006", "verdict": "model_error", "reason": "The stored theme is Teqnology. Technology omits its dates."}
+{"review_id": "blind-007", "verdict": "equivalent", "reason": "Intersects the nationalities meeting each age condition."}
+{"review_id": "blind-008", "verdict": "model_error", "reason": "Roberto Almeida is a customer. Searching the employees table returns no rows."}
+{"review_id": "blind-009", "verdict": "model_error", "reason": "Requires a financial transaction to count an account holder."}
+{"review_id": "blind-010", "verdict": "equivalent", "reason": "Averages number of hosts in party."}
+{"review_id": "blind-011", "verdict": "model_error", "reason": "Uses the average price for an existential comparison."}
+{"review_id": "blind-012", "verdict": "unresolved", "reason": "Both queries cover customers with accounts. The wording may also require the six customers with zero accounts."}
+{"review_id": "blind-013", "verdict": "equivalent", "reason": "Joins the order and shipment on order ID and filters the tracking number."}
+{"review_id": "blind-014", "verdict": "equivalent", "reason": "Intersects UK artists with artists having English songs."}
+{"review_id": "blind-015", "verdict": "model_error", "reason": "Projects head name instead of department name."}
+{"review_id": "blind-016", "verdict": "model_error", "reason": "Includes Pending orders."}
+{"review_id": "blind-017", "verdict": "equivalent", "reason": "Counts scientist rows."}
+{"review_id": "blind-018", "verdict": "equivalent", "reason": "Selects distinct advisors of treasurer vote recipients in spring."}
+{"review_id": "blind-019", "verdict": "model_error", "reason": "Injury game_id references game.id. Stadium must be reached via game.stadium_id. For both requested injuries the two IDs happen to be 6."}
+{"review_id": "blind-020", "verdict": "equivalent", "reason": "Counts distinct claim outcome codes."}
+{"review_id": "blind-021", "verdict": "unresolved", "reason": "The two requested attributes are present. The wording about each parking fine ID may also require the ID in the output."}
+{"review_id": "blind-022", "verdict": "equivalent", "reason": "Counts cards of the named customer."}
+{"review_id": "blind-023", "verdict": "equivalent", "reason": "Returns wine prices for production years before 2010."}
+{"review_id": "blind-024", "verdict": "equivalent", "reason": "Averages age among female students."}
+{"review_id": "blind-025", "verdict": "equivalent", "reason": "Counts roller coaster rows."}
+{"review_id": "blind-026", "verdict": "equivalent", "reason": "Groups accreditation levels and filters to counts above three."}
+{"review_id": "blind-027", "verdict": "model_error", "reason": "Subtracts whole aggregate rows with EXCEPT instead of counting accident-free games."}
+{"review_id": "blind-028", "verdict": "equivalent", "reason": "The nested membership follows the same stadium, game and injury foreign keys as the reference and uses the same EXCEPT projection."}
+{"review_id": "blind-029", "verdict": "equivalent", "reason": "Selects prices before 2010."}
+{"review_id": "blind-030", "verdict": "equivalent", "reason": "Returns journalists without a corresponding news report."}
+{"review_id": "blind-031", "verdict": "equivalent", "reason": "Averages years working over journalists."}
+{"review_id": "blind-032", "verdict": "equivalent", "reason": "Counts room rows."}
+{"review_id": "blind-033", "verdict": "model_error", "reason": "Stored values are lowercase. Both filters miss their groups. The answer also omits foot labels."}
+{"review_id": "blind-034", "verdict": "model_error", "reason": "game1 is in Photos.Name. The matching row has filename 702."}
+{"review_id": "blind-035", "verdict": "model_error", "reason": "The unqualified name resolves to the project name. Filtering scientist names requires a join to Scientists."}
+{"review_id": "blind-036", "verdict": "model_error", "reason": "The joined count is 15 account rows versus nine distinct account holders."}
+{"review_id": "blind-037", "verdict": "model_error", "reason": "Projects arbitrary age and experience without the requested averages."}
+{"review_id": "blind-038", "verdict": "unresolved", "reason": "The two requested attributes are present. The wording about each parking fine ID may also require the ID in the output."}
+{"review_id": "blind-039", "verdict": "model_error", "reason": "The credit card code is Credit. The lowercase comparison admits customers who have a credit card."}
+{"review_id": "blind-040", "verdict": "model_error", "reason": "ORDER does not match the stored outcome code Order under the query collation."}
+{"review_id": "blind-041", "verdict": "equivalent", "reason": "Groups reservations by room and filters counts above 60."}
+{"review_id": "blind-042", "verdict": "equivalent", "reason": "Selects the three requested employee fields for Armani."}
+{"review_id": "blind-043", "verdict": "equivalent", "reason": "Selects IDs with salaries above the overall average."}
+{"review_id": "blind-044", "verdict": "reference_error", "reason": "Both candidate and reference sum once per assignment. The composite assignment key allows both scientists on a project, whose hours the question asks to count once. The two observed projects happen to differ."}
+{"review_id": "blind-045", "verdict": "model_error", "reason": "Counts reservation rows instead of summing kids."}
+{"review_id": "blind-046", "verdict": "model_error", "reason": "Uses potential instead of overall rating. The capitalized foot literals also miss the stored values."}
+{"review_id": "blind-047", "verdict": "model_error", "reason": "Uses maximum price for an existential comparison."}
+{"review_id": "blind-048", "verdict": "equivalent", "reason": "Joins notes to Fanny by student ID."}
+{"review_id": "blind-049", "verdict": "model_error", "reason": "Projects business rate ID instead of cross reference ID."}
+{"review_id": "blind-050", "verdict": "equivalent", "reason": "Intersects UK artists with artists having English songs."}
+{"review_id": "blind-051", "verdict": "model_error", "reason": "Projects room ID instead of room name."}
+{"review_id": "blind-052", "verdict": "model_error", "reason": "Projects head name instead of department name."}
+{"review_id": "blind-053", "verdict": "model_error", "reason": "Filters winning pilots of non-Australian matches instead of Australian matches."}
+{"review_id": "blind-054", "verdict": "equivalent", "reason": "Joins wine to appellation on the same key and selects names with the matching Monterey and price filters."}
+{"review_id": "blind-055", "verdict": "model_error", "reason": "Join can multiply mailshots per product and omits categories with no mailshots."}
+{"review_id": "blind-056", "verdict": "model_error", "reason": "Projects product category from the campaign side and risks multiplication by products."}
+{"review_id": "blind-057", "verdict": "equivalent", "reason": "Counts employee rows."}
+{"review_id": "blind-058", "verdict": "model_error", "reason": "Omits the shared type predicate. Zero matches because Vocals has no rows."}
+{"review_id": "blind-059", "verdict": "unresolved", "reason": "DISTINCT collapses different parties at the same location. The wording leaves the requested multiplicity unclear, and only one row qualifies today."}
+{"review_id": "blind-060", "verdict": "equivalent", "reason": "Returns the two fields for Cancelled or Paid orders."}
+{"review_id": "blind-061", "verdict": "reference_error", "reason": "The candidate follows both foreign keys and excludes the actual named customer. The reference inserts spaces around the comma and fails to exclude that customer."}
+{"review_id": "blind-062", "verdict": "model_error", "reason": "Groups by customer name rather than customer ID. Two same-name customers with one Order mailshot each can combine into a false hit."}
+{"review_id": "blind-063", "verdict": "equivalent", "reason": "Joins the named document to its project by project_id and selects project_details."}
+{"review_id": "blind-064", "verdict": "equivalent", "reason": "Counts room rows."}
+{"review_id": "blind-065", "verdict": "model_error", "reason": "The county is stored as Monterey. Monterey County yields no rows."}
+{"review_id": "blind-066", "verdict": "equivalent", "reason": "Uses the same shipment date comparison and returns order IDs with matching multiplicity."}
+{"review_id": "blind-067", "verdict": "equivalent", "reason": "Counts wines and returns grape by group."}
+{"review_id": "blind-068", "verdict": "model_error", "reason": "Projects and joins the wrong identifier columns."}
+{"review_id": "blind-069", "verdict": "model_error", "reason": "Omits the policy type code."}
+{"review_id": "blind-070", "verdict": "reference_error", "reason": "Membership sums each qualifying project once. The reference can double-count a project assigned to both named scientists."}
+{"review_id": "blind-071", "verdict": "equivalent", "reason": "Returns type, name and description for the two document names."}
+{"review_id": "blind-072", "verdict": "equivalent", "reason": "Returns unique track locations."}
+{"review_id": "blind-073", "verdict": "unresolved", "reason": "The question is truncated before either threshold is supplied."}
+{"review_id": "blind-074", "verdict": "equivalent", "reason": "Groups phones by accreditation level and filters to counts above three."}
+{"review_id": "blind-075", "verdict": "unresolved", "reason": "Both queries cover customers with accounts. The wording may also require the six customers with zero accounts."}
+{"review_id": "blind-076", "verdict": "equivalent", "reason": "Joins shipments to orders and filters by tracking number."}
+{"review_id": "blind-077", "verdict": "equivalent", "reason": "Computes maximum and minimum department budgets."}
+{"review_id": "blind-078", "verdict": "model_error", "reason": "Grouping repeated bandmates across songs is unrelated to checking the shared type. Empty Vocals masks the defect."}
+{"review_id": "blind-079", "verdict": "model_error", "reason": "The stored theme is Teqnology. Technology omits its dates."}
+{"review_id": "blind-080", "verdict": "model_error", "reason": "The stored first name is Clara and the uppercase literal yields no department."}
+{"review_id": "blind-081", "verdict": "model_error", "reason": "Uses maximum price for an existential comparison."}
+{"review_id": "blind-082", "verdict": "equivalent", "reason": "Counts distinct incident type codes."}
+{"review_id": "blind-083", "verdict": "equivalent", "reason": "Joins incidents to students and filters by Fahey."}
+{"review_id": "blind-084", "verdict": "model_error", "reason": "The stored theme is Teqnology. Technology omits its dates."}
+{"review_id": "blind-085", "verdict": "model_error", "reason": "Requires one name value to be both Mark and Young."}
+{"review_id": "blind-086", "verdict": "model_error", "reason": "Joins unrelated customer-master and cross-reference identifiers."}
+{"review_id": "blind-087", "verdict": "model_error", "reason": "Omits the count by city."}
+{"review_id": "blind-088", "verdict": "model_error", "reason": "The credit card code is Credit. The lowercase comparison admits customers who have a credit card."}
+{"review_id": "blind-089", "verdict": "reference_error", "reason": "The candidate follows the foreign-key path and excludes the actual customer. Extra spaces in the reference literal prevent that exclusion."}
+{"review_id": "blind-090", "verdict": "unresolved", "reason": "Latest can refer to start or end date. They select different customers in this database and the question gives no date field."}
+{"review_id": "blind-091", "verdict": "unresolved", "reason": "The phrase each stadium is ambiguous with the three overall statistics in the reference. All thirteen stadiums have eight home games."}
+{"review_id": "blind-092", "verdict": "unresolved", "reason": "The range and join are correct. The candidate retains repeated model/company pairs while the reference deduplicates them, and the question does not specify duplicates."}
+{"review_id": "blind-093", "verdict": "equivalent", "reason": "Counts cards belonging to Art Turcotte."}
+{"review_id": "blind-094", "verdict": "equivalent", "reason": "Counts roller coasters per country and returns those above one."}
+{"review_id": "blind-095", "verdict": "model_error", "reason": "Clara is stored as Clara Vishney. The candidate uses a different last name."}
+{"review_id": "blind-096", "verdict": "unresolved", "reason": "The question is truncated before either threshold is supplied."}
+{"review_id": "blind-097", "verdict": "model_error", "reason": "English does not match the stored language english. The candidate returns no artists."}
+{"review_id": "blind-098", "verdict": "model_error", "reason": "The stored theme is Teqnology. Technology omits its dates."}
+{"review_id": "blind-099", "verdict": "model_error", "reason": "English does not match the stored language english. The candidate returns no artists."}

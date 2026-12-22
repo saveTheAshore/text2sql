@@ -1,0 +1,3115 @@
+{
+  "allocation_seal_sha256": "be4b7077982e364b438f33c48025babe645da1e1eceaaa3b83f7bb2416f95266",
+  "fixed": {
+    "all_correct_groups": 9,
+    "all_wrong_groups": 91,
+    "bird_comparator_positive_rewards": 85,
+    "candidates": 512,
+    "comparator_disagreements": 4,
+    "executable_candidates": 316,
+    "generated_tokens": 24065,
+    "mixed_groups": 28,
+    "positive_rewards": 81,
+    "questions": 128,
+    "statuses": {
+      "correct": 81,
+      "different_result": 230,
+      "execution_error": 5,
+      "length": 2,
+      "timeout": 1,
+      "truncated": 5,
+      "validation_error": 188
+    },
+    "unique_executable_results": 209,
+    "unique_sql": 470
+  },
+  "predictions_sha256": "22be1f90235667bfb9fe7b482022032da1d15cb8d54002675120513b976f5732",
+  "replay": {
+    "allocation_changes_by_seed": {
+      "0": 7,
+      "1": 7,
+      "2": 7,
+      "3": 3,
+      "4": 6,
+      "5": 6,
+      "6": 6,
+      "7": 8,
+      "8": 7,
+      "9": 5,
+      "10": 10,
+      "11": 8,
+      "12": 8,
+      "13": 5,
+      "14": 4,
+      "15": 8,
+      "16": 8,
+      "17": 8,
+      "18": 7,
+      "19": 7,
+      "20": 7,
+      "21": 4,
+      "22": 5,
+      "23": 7,
+      "24": 6,
+      "25": 7,
+      "26": 7,
+      "27": 5,
+      "28": 7,
+      "29": 5,
+      "30": 9,
+      "31": 7,
+      "32": 6,
+      "33": 6,
+      "34": 8,
+      "35": 4,
+      "36": 9,
+      "37": 6,
+      "38": 9,
+      "39": 3,
+      "40": 8,
+      "41": 6,
+      "42": 5,
+      "43": 5,
+      "44": 4,
+      "45": 5,
+      "46": 4,
+      "47": 6,
+      "48": 5,
+      "49": 7,
+      "50": 4,
+      "51": 7,
+      "52": 6,
+      "53": 7,
+      "54": 7,
+      "55": 7,
+      "56": 5,
+      "57": 5,
+      "58": 8,
+      "59": 7,
+      "60": 5,
+      "61": 7,
+      "62": 8,
+      "63": 7,
+      "64": 7,
+      "65": 6,
+      "66": 7,
+      "67": 6,
+      "68": 6,
+      "69": 5,
+      "70": 6,
+      "71": 4,
+      "72": 7,
+      "73": 7,
+      "74": 7,
+      "75": 7,
+      "76": 6,
+      "77": 7,
+      "78": 6,
+      "79": 7,
+      "80": 6,
+      "81": 3,
+      "82": 7,
+      "83": 4,
+      "84": 8,
+      "85": 5,
+      "86": 5,
+      "87": 5,
+      "88": 6,
+      "89": 6,
+      "90": 6,
+      "91": 4,
+      "92": 7,
+      "93": 5,
+      "94": 5,
+      "95": 8,
+      "96": 5,
+      "97": 4,
+      "98": 7,
+      "99": 9
+    },
+    "ceiling_below_gate": false,
+    "changed_batch_draws": 623,
+    "execution_triggers": 17,
+    "oracle": {
+      "generated_tokens": 20835,
+      "max_mixed_groups": 33,
+      "minimum_tokens_by_mixed_count": {
+        "15": 20187,
+        "16": 20037,
+        "17": 19899,
+        "18": 19774,
+        "19": 19695,
+        "20": 19632,
+        "21": 19605,
+        "22": 19597,
+        "23": 19609,
+        "24": 19621,
+        "25": 19643,
+        "26": 19695,
+        "27": 19765,
+        "28": 19841,
+        "29": 19951,
+        "30": 20106,
+        "31": 20275,
+        "32": 20541,
+        "33": 20835
+      },
+      "mixed_groups": 33,
+      "per_10000_tokens": 15.83873290136789
+    },
+    "passes_adaptive_metrics": false,
+    "strategies": {
+      "execution": {
+        "by_seed": {
+          "0": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24744
+          },
+          "1": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23704
+          },
+          "2": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24741
+          },
+          "3": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24092
+          },
+          "4": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24159
+          },
+          "5": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24656
+          },
+          "6": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24205
+          },
+          "7": {
+            "candidates": 512,
+            "mixed": 29,
+            "tokens": 23977
+          },
+          "8": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23440
+          },
+          "9": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24787
+          },
+          "10": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23907
+          },
+          "11": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23616
+          },
+          "12": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 23413
+          },
+          "13": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24052
+          },
+          "14": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23552
+          },
+          "15": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24947
+          },
+          "16": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24784
+          },
+          "17": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24976
+          },
+          "18": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23656
+          },
+          "19": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24547
+          },
+          "20": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 25422
+          },
+          "21": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23684
+          },
+          "22": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23638
+          },
+          "23": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23806
+          },
+          "24": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24157
+          },
+          "25": {
+            "candidates": 512,
+            "mixed": 30,
+            "tokens": 24647
+          },
+          "26": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24162
+          },
+          "27": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23802
+          },
+          "28": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23952
+          },
+          "29": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24859
+          },
+          "30": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24692
+          },
+          "31": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23951
+          },
+          "32": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24781
+          },
+          "33": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23706
+          },
+          "34": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25057
+          },
+          "35": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23100
+          },
+          "36": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24126
+          },
+          "37": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23239
+          },
+          "38": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23595
+          },
+          "39": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25108
+          },
+          "40": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24676
+          },
+          "41": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24721
+          },
+          "42": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24331
+          },
+          "43": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23057
+          },
+          "44": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23086
+          },
+          "45": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24567
+          },
+          "46": {
+            "candidates": 512,
+            "mixed": 29,
+            "tokens": 23880
+          },
+          "47": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23205
+          },
+          "48": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23678
+          },
+          "49": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24443
+          },
+          "50": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23731
+          },
+          "51": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24920
+          },
+          "52": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23704
+          },
+          "53": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24764
+          },
+          "54": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23491
+          },
+          "55": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23756
+          },
+          "56": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24786
+          },
+          "57": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24016
+          },
+          "58": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23544
+          },
+          "59": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23556
+          },
+          "60": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23958
+          },
+          "61": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24186
+          },
+          "62": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23888
+          },
+          "63": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24288
+          },
+          "64": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24663
+          },
+          "65": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 25134
+          },
+          "66": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24346
+          },
+          "67": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24263
+          },
+          "68": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23498
+          },
+          "69": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24296
+          },
+          "70": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 22952
+          },
+          "71": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24481
+          },
+          "72": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24254
+          },
+          "73": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23677
+          },
+          "74": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24009
+          },
+          "75": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24019
+          },
+          "76": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24661
+          },
+          "77": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 25130
+          },
+          "78": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24844
+          },
+          "79": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23977
+          },
+          "80": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24423
+          },
+          "81": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24163
+          },
+          "82": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24318
+          },
+          "83": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23789
+          },
+          "84": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23406
+          },
+          "85": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23114
+          },
+          "86": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24622
+          },
+          "87": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24340
+          },
+          "88": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25054
+          },
+          "89": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24410
+          },
+          "90": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23564
+          },
+          "91": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24058
+          },
+          "92": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23453
+          },
+          "93": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24241
+          },
+          "94": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23987
+          },
+          "95": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23244
+          },
+          "96": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24502
+          },
+          "97": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24244
+          },
+          "98": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23812
+          },
+          "99": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24259
+          }
+        },
+        "mean_by_database": {
+          "bird/car_retails": {
+            "candidates": 36.56,
+            "mixed": 2.92,
+            "tokens": 2041.05
+          },
+          "bird/coinmarketcap": {
+            "candidates": 52.4,
+            "mixed": 0.47,
+            "tokens": 2328.9
+          },
+          "bird/craftbeer": {
+            "candidates": 16.52,
+            "mixed": 0.0,
+            "tokens": 915.22
+          },
+          "bird/image_and_language": {
+            "candidates": 38.56,
+            "mixed": 3.06,
+            "tokens": 1308.78
+          },
+          "bird/language_corpus": {
+            "candidates": 34.48,
+            "mixed": 3.4,
+            "tokens": 1424.36
+          },
+          "bird/law_episode": {
+            "candidates": 36.76,
+            "mixed": 2.44,
+            "tokens": 1388.71
+          },
+          "bird/legislator": {
+            "candidates": 40.08,
+            "mixed": 0.0,
+            "tokens": 1374.57
+          },
+          "bird/mondial_geo": {
+            "candidates": 37.8,
+            "mixed": 1.59,
+            "tokens": 2242.84
+          },
+          "bird/professional_basketball": {
+            "candidates": 34.36,
+            "mixed": 2.49,
+            "tokens": 2057.82
+          },
+          "bird/retail_world": {
+            "candidates": 37.12,
+            "mixed": 1.65,
+            "tokens": 1152.75
+          },
+          "bird/superstore": {
+            "candidates": 35.88,
+            "mixed": 0.0,
+            "tokens": 2517.82
+          },
+          "bird/synthea": {
+            "candidates": 36.6,
+            "mixed": 1.45,
+            "tokens": 1678.84
+          },
+          "bird/world": {
+            "candidates": 33.6,
+            "mixed": 3.8,
+            "tokens": 1441.08
+          },
+          "bird/world_development_indicators": {
+            "candidates": 41.28,
+            "mixed": 2.04,
+            "tokens": 2256.04
+          }
+        },
+        "mean_generated_tokens": 24128.78,
+        "mean_mixed_groups": 25.31,
+        "mean_mixed_per_10000_tokens": 10.494135116341353
+      },
+      "fixed": {
+        "by_seed": {
+          "0": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "1": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "2": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "3": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "4": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "5": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "6": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "7": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "8": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "9": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "10": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "11": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "12": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "13": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "14": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "15": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "16": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "17": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "18": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "19": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "20": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "21": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "22": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "23": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "24": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "25": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "26": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "27": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "28": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "29": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "30": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "31": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "32": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "33": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "34": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "35": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "36": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "37": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "38": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "39": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "40": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "41": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "42": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "43": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "44": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "45": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "46": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "47": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "48": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "49": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "50": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "51": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "52": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "53": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "54": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "55": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "56": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "57": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "58": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "59": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "60": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "61": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "62": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "63": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "64": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "65": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "66": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "67": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "68": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "69": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "70": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "71": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "72": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "73": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "74": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "75": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "76": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "77": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "78": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "79": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "80": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "81": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "82": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "83": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "84": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "85": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "86": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "87": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "88": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "89": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "90": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "91": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "92": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "93": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "94": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "95": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "96": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "97": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "98": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          },
+          "99": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 24065
+          }
+        },
+        "mean_by_database": {
+          "bird/car_retails": {
+            "candidates": 36.0,
+            "mixed": 4.0,
+            "tokens": 1887.0
+          },
+          "bird/coinmarketcap": {
+            "candidates": 40.0,
+            "mixed": 0.0,
+            "tokens": 1815.0
+          },
+          "bird/craftbeer": {
+            "candidates": 16.0,
+            "mixed": 0.0,
+            "tokens": 904.0
+          },
+          "bird/image_and_language": {
+            "candidates": 40.0,
+            "mixed": 2.0,
+            "tokens": 1406.0
+          },
+          "bird/language_corpus": {
+            "candidates": 40.0,
+            "mixed": 4.0,
+            "tokens": 1665.0
+          },
+          "bird/law_episode": {
+            "candidates": 36.0,
+            "mixed": 4.0,
+            "tokens": 1382.0
+          },
+          "bird/legislator": {
+            "candidates": 40.0,
+            "mixed": 0.0,
+            "tokens": 1314.0
+          },
+          "bird/mondial_geo": {
+            "candidates": 40.0,
+            "mixed": 1.0,
+            "tokens": 2206.0
+          },
+          "bird/professional_basketball": {
+            "candidates": 36.0,
+            "mixed": 3.0,
+            "tokens": 2390.0
+          },
+          "bird/retail_world": {
+            "candidates": 40.0,
+            "mixed": 2.0,
+            "tokens": 1287.0
+          },
+          "bird/superstore": {
+            "candidates": 36.0,
+            "mixed": 0.0,
+            "tokens": 2499.0
+          },
+          "bird/synthea": {
+            "candidates": 40.0,
+            "mixed": 2.0,
+            "tokens": 1802.0
+          },
+          "bird/world": {
+            "candidates": 36.0,
+            "mixed": 3.0,
+            "tokens": 1381.0
+          },
+          "bird/world_development_indicators": {
+            "candidates": 36.0,
+            "mixed": 3.0,
+            "tokens": 2127.0
+          }
+        },
+        "mean_generated_tokens": 24065,
+        "mean_mixed_groups": 28,
+        "mean_mixed_per_10000_tokens": 11.63515478911282
+      },
+      "random": {
+        "by_seed": {
+          "0": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 24938
+          },
+          "1": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24038
+          },
+          "2": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25171
+          },
+          "3": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24943
+          },
+          "4": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23788
+          },
+          "5": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24277
+          },
+          "6": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24043
+          },
+          "7": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24002
+          },
+          "8": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23450
+          },
+          "9": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24490
+          },
+          "10": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24251
+          },
+          "11": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23813
+          },
+          "12": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24140
+          },
+          "13": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24213
+          },
+          "14": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23600
+          },
+          "15": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24715
+          },
+          "16": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24980
+          },
+          "17": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25467
+          },
+          "18": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23690
+          },
+          "19": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24733
+          },
+          "20": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24501
+          },
+          "21": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 22946
+          },
+          "22": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23722
+          },
+          "23": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24349
+          },
+          "24": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24377
+          },
+          "25": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24231
+          },
+          "26": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25239
+          },
+          "27": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23684
+          },
+          "28": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24548
+          },
+          "29": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24879
+          },
+          "30": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24661
+          },
+          "31": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25203
+          },
+          "32": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25209
+          },
+          "33": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24166
+          },
+          "34": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25098
+          },
+          "35": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 22536
+          },
+          "36": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24183
+          },
+          "37": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23805
+          },
+          "38": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23910
+          },
+          "39": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 25274
+          },
+          "40": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24401
+          },
+          "41": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25015
+          },
+          "42": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24125
+          },
+          "43": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23612
+          },
+          "44": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23208
+          },
+          "45": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23141
+          },
+          "46": {
+            "candidates": 512,
+            "mixed": 29,
+            "tokens": 24185
+          },
+          "47": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23669
+          },
+          "48": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23128
+          },
+          "49": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24464
+          },
+          "50": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24190
+          },
+          "51": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25222
+          },
+          "52": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24554
+          },
+          "53": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24637
+          },
+          "54": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24389
+          },
+          "55": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23752
+          },
+          "56": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24125
+          },
+          "57": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24326
+          },
+          "58": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24208
+          },
+          "59": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24417
+          },
+          "60": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24323
+          },
+          "61": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25016
+          },
+          "62": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23008
+          },
+          "63": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24928
+          },
+          "64": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25060
+          },
+          "65": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 25062
+          },
+          "66": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24695
+          },
+          "67": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24148
+          },
+          "68": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23719
+          },
+          "69": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24391
+          },
+          "70": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23049
+          },
+          "71": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23768
+          },
+          "72": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23493
+          },
+          "73": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24340
+          },
+          "74": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24157
+          },
+          "75": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24795
+          },
+          "76": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25185
+          },
+          "77": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24942
+          },
+          "78": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24817
+          },
+          "79": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23226
+          },
+          "80": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24485
+          },
+          "81": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23984
+          },
+          "82": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23825
+          },
+          "83": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24391
+          },
+          "84": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24243
+          },
+          "85": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 22835
+          },
+          "86": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24481
+          },
+          "87": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 25897
+          },
+          "88": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24962
+          },
+          "89": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25454
+          },
+          "90": {
+            "candidates": 512,
+            "mixed": 28,
+            "tokens": 23539
+          },
+          "91": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24261
+          },
+          "92": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23223
+          },
+          "93": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24706
+          },
+          "94": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23760
+          },
+          "95": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23119
+          },
+          "96": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24165
+          },
+          "97": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24534
+          },
+          "98": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23931
+          },
+          "99": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24567
+          }
+        },
+        "mean_by_database": {
+          "bird/car_retails": {
+            "candidates": 36.64,
+            "mixed": 2.52,
+            "tokens": 1946.23
+          },
+          "bird/coinmarketcap": {
+            "candidates": 39.68,
+            "mixed": 0.47,
+            "tokens": 1718.07
+          },
+          "bird/craftbeer": {
+            "candidates": 15.52,
+            "mixed": 0.0,
+            "tokens": 895.39
+          },
+          "bird/image_and_language": {
+            "candidates": 40.84,
+            "mixed": 2.93,
+            "tokens": 1395.67
+          },
+          "bird/language_corpus": {
+            "candidates": 40.28,
+            "mixed": 3.48,
+            "tokens": 1697.6
+          },
+          "bird/law_episode": {
+            "candidates": 35.08,
+            "mixed": 2.37,
+            "tokens": 1387.54
+          },
+          "bird/legislator": {
+            "candidates": 39.96,
+            "mixed": 0.0,
+            "tokens": 1373.15
+          },
+          "bird/mondial_geo": {
+            "candidates": 40.68,
+            "mixed": 1.59,
+            "tokens": 2394.2
+          },
+          "bird/professional_basketball": {
+            "candidates": 36.64,
+            "mixed": 2.49,
+            "tokens": 2316.82
+          },
+          "bird/retail_world": {
+            "candidates": 39.32,
+            "mixed": 1.51,
+            "tokens": 1294.05
+          },
+          "bird/superstore": {
+            "candidates": 36.2,
+            "mixed": 0.0,
+            "tokens": 2529.53
+          },
+          "bird/synthea": {
+            "candidates": 39.36,
+            "mixed": 1.52,
+            "tokens": 1776.19
+          },
+          "bird/world": {
+            "candidates": 35.88,
+            "mixed": 3.52,
+            "tokens": 1539.34
+          },
+          "bird/world_development_indicators": {
+            "candidates": 35.92,
+            "mixed": 1.54,
+            "tokens": 2001.37
+          }
+        },
+        "mean_generated_tokens": 24265.15,
+        "mean_mixed_groups": 23.94,
+        "mean_mixed_per_10000_tokens": 9.873723592973981
+      },
+      "variance": {
+        "by_seed": {
+          "0": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 24799
+          },
+          "1": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23304
+          },
+          "2": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 25239
+          },
+          "3": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24997
+          },
+          "4": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24013
+          },
+          "5": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24592
+          },
+          "6": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23926
+          },
+          "7": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24311
+          },
+          "8": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23472
+          },
+          "9": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24479
+          },
+          "10": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23700
+          },
+          "11": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23719
+          },
+          "12": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24201
+          },
+          "13": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24443
+          },
+          "14": {
+            "candidates": 512,
+            "mixed": 20,
+            "tokens": 23699
+          },
+          "15": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24016
+          },
+          "16": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 24486
+          },
+          "17": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24739
+          },
+          "18": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23840
+          },
+          "19": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 25091
+          },
+          "20": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24589
+          },
+          "21": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 22789
+          },
+          "22": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23306
+          },
+          "23": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23937
+          },
+          "24": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24798
+          },
+          "25": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24612
+          },
+          "26": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25294
+          },
+          "27": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23455
+          },
+          "28": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24641
+          },
+          "29": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24972
+          },
+          "30": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24908
+          },
+          "31": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24674
+          },
+          "32": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 25037
+          },
+          "33": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23723
+          },
+          "34": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25120
+          },
+          "35": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 22783
+          },
+          "36": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24525
+          },
+          "37": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23471
+          },
+          "38": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23750
+          },
+          "39": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24892
+          },
+          "40": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24486
+          },
+          "41": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24727
+          },
+          "42": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23912
+          },
+          "43": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23700
+          },
+          "44": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23770
+          },
+          "45": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23191
+          },
+          "46": {
+            "candidates": 512,
+            "mixed": 29,
+            "tokens": 24373
+          },
+          "47": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23810
+          },
+          "48": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23233
+          },
+          "49": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24051
+          },
+          "50": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24172
+          },
+          "51": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25220
+          },
+          "52": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24353
+          },
+          "53": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 25049
+          },
+          "54": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23529
+          },
+          "55": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24276
+          },
+          "56": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23995
+          },
+          "57": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23991
+          },
+          "58": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24296
+          },
+          "59": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24030
+          },
+          "60": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24431
+          },
+          "61": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24741
+          },
+          "62": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 22959
+          },
+          "63": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 24928
+          },
+          "64": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24312
+          },
+          "65": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24552
+          },
+          "66": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24130
+          },
+          "67": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23436
+          },
+          "68": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24016
+          },
+          "69": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24338
+          },
+          "70": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 22799
+          },
+          "71": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24264
+          },
+          "72": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23427
+          },
+          "73": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24209
+          },
+          "74": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24013
+          },
+          "75": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23803
+          },
+          "76": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25202
+          },
+          "77": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25419
+          },
+          "78": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24463
+          },
+          "79": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23322
+          },
+          "80": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23924
+          },
+          "81": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24329
+          },
+          "82": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24040
+          },
+          "83": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24583
+          },
+          "84": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24063
+          },
+          "85": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23036
+          },
+          "86": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24295
+          },
+          "87": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 25358
+          },
+          "88": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25010
+          },
+          "89": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25361
+          },
+          "90": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23580
+          },
+          "91": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24384
+          },
+          "92": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23097
+          },
+          "93": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23959
+          },
+          "94": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23717
+          },
+          "95": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23175
+          },
+          "96": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24393
+          },
+          "97": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24223
+          },
+          "98": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23978
+          },
+          "99": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24476
+          }
+        },
+        "mean_by_database": {
+          "bird/car_retails": {
+            "candidates": 35.84,
+            "mixed": 2.52,
+            "tokens": 1916.49
+          },
+          "bird/coinmarketcap": {
+            "candidates": 36.76,
+            "mixed": 0.47,
+            "tokens": 1586.04
+          },
+          "bird/craftbeer": {
+            "candidates": 14.72,
+            "mixed": 0.0,
+            "tokens": 866.99
+          },
+          "bird/image_and_language": {
+            "candidates": 42.24,
+            "mixed": 2.79,
+            "tokens": 1453.67
+          },
+          "bird/language_corpus": {
+            "candidates": 45.28,
+            "mixed": 3.48,
+            "tokens": 1912.97
+          },
+          "bird/law_episode": {
+            "candidates": 36.32,
+            "mixed": 2.25,
+            "tokens": 1427.2
+          },
+          "bird/legislator": {
+            "candidates": 36.52,
+            "mixed": 0.0,
+            "tokens": 1260.22
+          },
+          "bird/mondial_geo": {
+            "candidates": 39.2,
+            "mixed": 1.59,
+            "tokens": 2263.38
+          },
+          "bird/professional_basketball": {
+            "candidates": 39.36,
+            "mixed": 2.49,
+            "tokens": 2493.15
+          },
+          "bird/retail_world": {
+            "candidates": 38.64,
+            "mixed": 1.34,
+            "tokens": 1377.45
+          },
+          "bird/superstore": {
+            "candidates": 33.96,
+            "mixed": 0.0,
+            "tokens": 2349.86
+          },
+          "bird/synthea": {
+            "candidates": 39.6,
+            "mixed": 1.52,
+            "tokens": 1737.96
+          },
+          "bird/world": {
+            "candidates": 39.04,
+            "mixed": 3.52,
+            "tokens": 1604.88
+          },
+          "bird/world_development_indicators": {
+            "candidates": 34.52,
+            "mixed": 1.44,
+            "tokens": 1932.25
+          }
+        },
+        "mean_generated_tokens": 24182.51,
+        "mean_mixed_groups": 23.41,
+        "mean_mixed_per_10000_tokens": 9.685469863357673
+      },
+      "without_execution": {
+        "by_seed": {
+          "0": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24864
+          },
+          "1": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24217
+          },
+          "2": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24923
+          },
+          "3": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24633
+          },
+          "4": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23883
+          },
+          "5": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24556
+          },
+          "6": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24310
+          },
+          "7": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 25040
+          },
+          "8": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23242
+          },
+          "9": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24571
+          },
+          "10": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24152
+          },
+          "11": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23921
+          },
+          "12": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24064
+          },
+          "13": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24248
+          },
+          "14": {
+            "candidates": 512,
+            "mixed": 21,
+            "tokens": 23886
+          },
+          "15": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24959
+          },
+          "16": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24727
+          },
+          "17": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25496
+          },
+          "18": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24358
+          },
+          "19": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 25044
+          },
+          "20": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 25534
+          },
+          "21": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23351
+          },
+          "22": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23591
+          },
+          "23": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24524
+          },
+          "24": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24413
+          },
+          "25": {
+            "candidates": 512,
+            "mixed": 29,
+            "tokens": 24453
+          },
+          "26": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25360
+          },
+          "27": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23790
+          },
+          "28": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24071
+          },
+          "29": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24700
+          },
+          "30": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24429
+          },
+          "31": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25445
+          },
+          "32": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25444
+          },
+          "33": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24016
+          },
+          "34": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25116
+          },
+          "35": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23147
+          },
+          "36": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24848
+          },
+          "37": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23796
+          },
+          "38": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24341
+          },
+          "39": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25020
+          },
+          "40": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24137
+          },
+          "41": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25142
+          },
+          "42": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24114
+          },
+          "43": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23685
+          },
+          "44": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23039
+          },
+          "45": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23922
+          },
+          "46": {
+            "candidates": 512,
+            "mixed": 29,
+            "tokens": 23937
+          },
+          "47": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24277
+          },
+          "48": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24073
+          },
+          "49": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24730
+          },
+          "50": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24107
+          },
+          "51": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24953
+          },
+          "52": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24251
+          },
+          "53": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 25296
+          },
+          "54": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24205
+          },
+          "55": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23946
+          },
+          "56": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24294
+          },
+          "57": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24529
+          },
+          "58": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23852
+          },
+          "59": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24485
+          },
+          "60": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24751
+          },
+          "61": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25399
+          },
+          "62": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 23172
+          },
+          "63": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24464
+          },
+          "64": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25339
+          },
+          "65": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25032
+          },
+          "66": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25488
+          },
+          "67": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23913
+          },
+          "68": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23765
+          },
+          "69": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24365
+          },
+          "70": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 22794
+          },
+          "71": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24353
+          },
+          "72": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23866
+          },
+          "73": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24304
+          },
+          "74": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 23900
+          },
+          "75": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24827
+          },
+          "76": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 25258
+          },
+          "77": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 25128
+          },
+          "78": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24571
+          },
+          "79": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23719
+          },
+          "80": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24676
+          },
+          "81": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 23951
+          },
+          "82": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23918
+          },
+          "83": {
+            "candidates": 512,
+            "mixed": 27,
+            "tokens": 24249
+          },
+          "84": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23914
+          },
+          "85": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 23274
+          },
+          "86": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24538
+          },
+          "87": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 25456
+          },
+          "88": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 24980
+          },
+          "89": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 25331
+          },
+          "90": {
+            "candidates": 512,
+            "mixed": 29,
+            "tokens": 23152
+          },
+          "91": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24226
+          },
+          "92": {
+            "candidates": 512,
+            "mixed": 26,
+            "tokens": 23950
+          },
+          "93": {
+            "candidates": 512,
+            "mixed": 23,
+            "tokens": 24675
+          },
+          "94": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24252
+          },
+          "95": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23315
+          },
+          "96": {
+            "candidates": 512,
+            "mixed": 22,
+            "tokens": 24495
+          },
+          "97": {
+            "candidates": 512,
+            "mixed": 25,
+            "tokens": 24202
+          },
+          "98": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 23591
+          },
+          "99": {
+            "candidates": 512,
+            "mixed": 24,
+            "tokens": 24478
+          }
+        },
+        "mean_by_database": {
+          "bird/car_retails": {
+            "candidates": 37.0,
+            "mixed": 2.52,
+            "tokens": 1965.44
+          },
+          "bird/coinmarketcap": {
+            "candidates": 43.04,
+            "mixed": 0.47,
+            "tokens": 1859.68
+          },
+          "bird/craftbeer": {
+            "candidates": 16.28,
+            "mixed": 0.0,
+            "tokens": 922.37
+          },
+          "bird/image_and_language": {
+            "candidates": 39.56,
+            "mixed": 3.14,
+            "tokens": 1343.38
+          },
+          "bird/language_corpus": {
+            "candidates": 34.72,
+            "mixed": 3.48,
+            "tokens": 1464.17
+          },
+          "bird/law_episode": {
+            "candidates": 34.6,
+            "mixed": 2.54,
+            "tokens": 1363.31
+          },
+          "bird/legislator": {
+            "candidates": 42.96,
+            "mixed": 0.0,
+            "tokens": 1474.01
+          },
+          "bird/mondial_geo": {
+            "candidates": 41.76,
+            "mixed": 1.59,
+            "tokens": 2503.21
+          },
+          "bird/professional_basketball": {
+            "candidates": 33.84,
+            "mixed": 2.49,
+            "tokens": 2145.45
+          },
+          "bird/retail_world": {
+            "candidates": 39.76,
+            "mixed": 1.7,
+            "tokens": 1210.15
+          },
+          "bird/superstore": {
+            "candidates": 38.48,
+            "mixed": 0.0,
+            "tokens": 2705.24
+          },
+          "bird/synthea": {
+            "candidates": 39.08,
+            "mixed": 1.52,
+            "tokens": 1807.19
+          },
+          "bird/world": {
+            "candidates": 33.6,
+            "mixed": 3.52,
+            "tokens": 1530.07
+          },
+          "bird/world_development_indicators": {
+            "candidates": 37.32,
+            "mixed": 1.6,
+            "tokens": 2071.21
+          }
+        },
+        "mean_generated_tokens": 24364.88,
+        "mean_mixed_groups": 24.57,
+        "mean_mixed_per_10000_tokens": 10.090409959366124
+      }
+    }
+  },
+  "run": {
+    "candidate_sha256": "6bbfc28c6f798366bbb7cd5b6c493a439af43f94f24f7a00834ae75270765aa8",
+    "candidates_per_question": 6,
+    "cuda": "12.6",
+    "device": "NVIDIA GeForce RTX 4090",
+    "freeze_sha256": "9e69991ddf07caace82b034ac78198fa7160ca96a15edc141188d87c500ccdb8",
+    "packages": {
+      "peft": "0.16.0",
+      "torch": "2.7.1",
+      "transformers": "4.53.3"
+    },
+    "peak_allocated": 20163363840,
+    "question_count": 128,
+    "sampling_sha256": "79d584de224425d34b7c4345973656db3d5cb9e8a23048e10474ecc162163847",
+    "seconds": 314.068089577
+  },
+  "sampling": {
+    "original_executable_negative": {
+      "drawn": 50,
+      "pool": 235,
+      "probability": 0.2127659574468085
+    },
+    "original_mixed": {
+      "drawn": 28,
+      "pool": 28,
+      "probability": 1.0
+    },
+    "original_positive": {
+      "drawn": 50,
+      "pool": 81,
+      "probability": 0.6172839506172839
+    }
+  },
+  "six": {
+    "all_correct_groups": 8,
+    "all_wrong_groups": 86,
+    "bird_comparator_positive_rewards": 125,
+    "candidates": 768,
+    "comparator_disagreements": 6,
+    "executable_candidates": 462,
+    "generated_tokens": 36501,
+    "mixed_groups": 34,
+    "positive_rewards": 119,
+    "questions": 128,
+    "statuses": {
+      "correct": 119,
+      "different_result": 337,
+      "execution_error": 9,
+      "length": 5,
+      "timeout": 2,
+      "truncated": 6,
+      "validation_error": 290
+    },
+    "unique_executable_results": 263,
+    "unique_sql": 686
+  }
+}

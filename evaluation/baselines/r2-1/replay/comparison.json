@@ -1,0 +1,782 @@
+{
+  "bird": {
+    "bird-gold": {
+      "correct": 132,
+      "ex": 0.2578125,
+      "executable": 437,
+      "status": {
+        "correct": 132,
+        "different_result": 296,
+        "execution_error": 3,
+        "length": 1,
+        "timeout": 1,
+        "truncated": 9,
+        "validation_error": 70
+      },
+      "total": 512,
+      "valid_sql_rate": 0.853515625
+    },
+    "bird_comparator_paired": {
+      "baseline": {
+        "correct": 142,
+        "ex": 0.27734375,
+        "macro_ex": 0.2729628124364966
+      },
+      "by_database": {
+        "bird/book_publishing_company": {
+          "baseline": 13,
+          "candidate": 15,
+          "total": 38
+        },
+        "bird/chicago_crime": {
+          "baseline": 8,
+          "candidate": 9,
+          "total": 38
+        },
+        "bird/food_inspection": {
+          "baseline": 8,
+          "candidate": 9,
+          "total": 37
+        },
+        "bird/food_inspection_2": {
+          "baseline": 7,
+          "candidate": 9,
+          "total": 38
+        },
+        "bird/genes": {
+          "baseline": 3,
+          "candidate": 4,
+          "total": 19
+        },
+        "bird/mental_health_survey": {
+          "baseline": 13,
+          "candidate": 10,
+          "total": 38
+        },
+        "bird/movielens": {
+          "baseline": 8,
+          "candidate": 9,
+          "total": 38
+        },
+        "bird/music_platform_2": {
+          "baseline": 13,
+          "candidate": 16,
+          "total": 38
+        },
+        "bird/olympics": {
+          "baseline": 19,
+          "candidate": 22,
+          "total": 38
+        },
+        "bird/public_review_platform": {
+          "baseline": 7,
+          "candidate": 8,
+          "total": 38
+        },
+        "bird/sales_in_weather": {
+          "baseline": 12,
+          "candidate": 10,
+          "total": 38
+        },
+        "bird/shakespeare": {
+          "baseline": 9,
+          "candidate": 9,
+          "total": 38
+        },
+        "bird/soccer_2016": {
+          "baseline": 15,
+          "candidate": 13,
+          "total": 38
+        },
+        "bird/software_company": {
+          "baseline": 7,
+          "candidate": 6,
+          "total": 38
+        }
+      },
+      "candidate": {
+        "correct": 149,
+        "ex": 0.291015625,
+        "macro_ex": 0.2880512091038407
+      },
+      "ci95_pp": [
+        -1.3157894736842106,
+        3.861985246634544
+      ],
+      "delta_pp": 1.3671875,
+      "total": 512,
+      "transitions": {
+        "both_correct": 111,
+        "both_wrong": 332,
+        "improved": 38,
+        "regressed": 31
+      }
+    },
+    "by_difficulty": {
+      "basic": {
+        "baseline": {
+          "correct": 17,
+          "ex": 0.4594594594594595,
+          "macro_ex": 0.4105820105820106
+        },
+        "by_database": {
+          "bird/book_publishing_company": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 1
+          },
+          "bird/chicago_crime": {
+            "baseline": 5,
+            "candidate": 4,
+            "total": 9
+          },
+          "bird/food_inspection": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 1
+          },
+          "bird/food_inspection_2": {
+            "baseline": 1,
+            "candidate": 1,
+            "total": 2
+          },
+          "bird/genes": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 1
+          },
+          "bird/mental_health_survey": {
+            "baseline": 1,
+            "candidate": 1,
+            "total": 1
+          },
+          "bird/music_platform_2": {
+            "baseline": 1,
+            "candidate": 1,
+            "total": 2
+          },
+          "bird/public_review_platform": {
+            "baseline": 2,
+            "candidate": 2,
+            "total": 5
+          },
+          "bird/sales_in_weather": {
+            "baseline": 4,
+            "candidate": 4,
+            "total": 7
+          },
+          "bird/shakespeare": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 2
+          },
+          "bird/soccer_2016": {
+            "baseline": 1,
+            "candidate": 1,
+            "total": 1
+          },
+          "bird/software_company": {
+            "baseline": 2,
+            "candidate": 2,
+            "total": 5
+          }
+        },
+        "candidate": {
+          "correct": 16,
+          "ex": 0.43243243243243246,
+          "macro_ex": 0.4013227513227513
+        },
+        "ci95_pp": [
+          -6.666666666666667,
+          0.0
+        ],
+        "delta_pp": -2.7027027027027026,
+        "total": 37,
+        "transitions": {
+          "both_correct": 14,
+          "both_wrong": 18,
+          "improved": 2,
+          "regressed": 3
+        }
+      },
+      "complex": {
+        "baseline": {
+          "correct": 26,
+          "ex": 0.16883116883116883,
+          "macro_ex": 0.12263753327417924
+        },
+        "by_database": {
+          "bird/book_publishing_company": {
+            "baseline": 4,
+            "candidate": 6,
+            "total": 12
+          },
+          "bird/chicago_crime": {
+            "baseline": 0,
+            "candidate": 1,
+            "total": 9
+          },
+          "bird/food_inspection": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 10
+          },
+          "bird/food_inspection_2": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 14
+          },
+          "bird/genes": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 3
+          },
+          "bird/mental_health_survey": {
+            "baseline": 0,
+            "candidate": 1,
+            "total": 7
+          },
+          "bird/movielens": {
+            "baseline": 5,
+            "candidate": 2,
+            "total": 14
+          },
+          "bird/music_platform_2": {
+            "baseline": 4,
+            "candidate": 4,
+            "total": 12
+          },
+          "bird/olympics": {
+            "baseline": 10,
+            "candidate": 11,
+            "total": 23
+          },
+          "bird/public_review_platform": {
+            "baseline": 2,
+            "candidate": 3,
+            "total": 15
+          },
+          "bird/sales_in_weather": {
+            "baseline": 1,
+            "candidate": 1,
+            "total": 8
+          },
+          "bird/shakespeare": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 11
+          },
+          "bird/soccer_2016": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 9
+          },
+          "bird/software_company": {
+            "baseline": 0,
+            "candidate": 0,
+            "total": 7
+          }
+        },
+        "candidate": {
+          "correct": 29,
+          "ex": 0.18831168831168832,
+          "macro_ex": 0.14524425712313913
+        },
+        "ci95_pp": [
+          -3.7267080745341614,
+          6.578947368421052
+        ],
+        "delta_pp": 1.948051948051948,
+        "total": 154,
+        "transitions": {
+          "both_correct": 20,
+          "both_wrong": 119,
+          "improved": 9,
+          "regressed": 6
+        }
+      },
+      "intermediate": {
+        "baseline": {
+          "correct": 86,
+          "ex": 0.26791277258566976,
+          "macro_ex": 0.2650141887098409
+        },
+        "by_database": {
+          "bird/book_publishing_company": {
+            "baseline": 8,
+            "candidate": 8,
+            "total": 25
+          },
+          "bird/chicago_crime": {
+            "baseline": 3,
+            "candidate": 4,
+            "total": 20
+          },
+          "bird/food_inspection": {
+            "baseline": 5,
+            "candidate": 6,
+            "total": 26
+          },
+          "bird/food_inspection_2": {
+            "baseline": 3,
+            "candidate": 4,
+            "total": 22
+          },
+          "bird/genes": {
+            "baseline": 3,
+            "candidate": 3,
+            "total": 15
+          },
+          "bird/mental_health_survey": {
+            "baseline": 12,
+            "candidate": 8,
+            "total": 30
+          },
+          "bird/movielens": {
+            "baseline": 2,
+            "candidate": 6,
+            "total": 24
+          },
+          "bird/music_platform_2": {
+            "baseline": 6,
+            "candidate": 9,
+            "total": 24
+          },
+          "bird/olympics": {
+            "baseline": 8,
+            "candidate": 11,
+            "total": 15
+          },
+          "bird/public_review_platform": {
+            "baseline": 3,
+            "candidate": 3,
+            "total": 18
+          },
+          "bird/sales_in_weather": {
+            "baseline": 7,
+            "candidate": 3,
+            "total": 23
+          },
+          "bird/shakespeare": {
+            "baseline": 8,
+            "candidate": 7,
+            "total": 25
+          },
+          "bird/soccer_2016": {
+            "baseline": 14,
+            "candidate": 12,
+            "total": 28
+          },
+          "bird/software_company": {
+            "baseline": 4,
+            "candidate": 3,
+            "total": 26
+          }
+        },
+        "candidate": {
+          "correct": 87,
+          "ex": 0.27102803738317754,
+          "macro_ex": 0.27704606470134424
+        },
+        "ci95_pp": [
+          -4.792332268370607,
+          5.68561872909699
+        ],
+        "delta_pp": 0.3115264797507788,
+        "total": 321,
+        "transitions": {
+          "both_correct": 64,
+          "both_wrong": 212,
+          "improved": 23,
+          "regressed": 22
+        }
+      }
+    },
+    "paired": {
+      "baseline": {
+        "correct": 129,
+        "ex": 0.251953125,
+        "macro_ex": 0.24837431416378783
+      },
+      "by_database": {
+        "bird/book_publishing_company": {
+          "baseline": 12,
+          "candidate": 14,
+          "total": 38
+        },
+        "bird/chicago_crime": {
+          "baseline": 8,
+          "candidate": 9,
+          "total": 38
+        },
+        "bird/food_inspection": {
+          "baseline": 5,
+          "candidate": 6,
+          "total": 37
+        },
+        "bird/food_inspection_2": {
+          "baseline": 4,
+          "candidate": 5,
+          "total": 38
+        },
+        "bird/genes": {
+          "baseline": 3,
+          "candidate": 3,
+          "total": 19
+        },
+        "bird/mental_health_survey": {
+          "baseline": 13,
+          "candidate": 10,
+          "total": 38
+        },
+        "bird/movielens": {
+          "baseline": 7,
+          "candidate": 8,
+          "total": 38
+        },
+        "bird/music_platform_2": {
+          "baseline": 11,
+          "candidate": 14,
+          "total": 38
+        },
+        "bird/olympics": {
+          "baseline": 18,
+          "candidate": 22,
+          "total": 38
+        },
+        "bird/public_review_platform": {
+          "baseline": 7,
+          "candidate": 8,
+          "total": 38
+        },
+        "bird/sales_in_weather": {
+          "baseline": 12,
+          "candidate": 8,
+          "total": 38
+        },
+        "bird/shakespeare": {
+          "baseline": 8,
+          "candidate": 7,
+          "total": 38
+        },
+        "bird/soccer_2016": {
+          "baseline": 15,
+          "candidate": 13,
+          "total": 38
+        },
+        "bird/software_company": {
+          "baseline": 6,
+          "candidate": 5,
+          "total": 38
+        }
+      },
+      "candidate": {
+        "correct": 132,
+        "ex": 0.2578125,
+        "macro_ex": 0.25406421459053036
+      },
+      "ci95_pp": [
+        -2.462121212121212,
+        3.515625
+      ],
+      "delta_pp": 0.5859375,
+      "total": 512,
+      "transitions": {
+        "both_correct": 98,
+        "both_wrong": 349,
+        "improved": 34,
+        "regressed": 31
+      }
+    },
+    "start": {
+      "correct": 129,
+      "ex": 0.251953125,
+      "executable": 425,
+      "status": {
+        "correct": 129,
+        "different_result": 288,
+        "execution_error": 5,
+        "length": 2,
+        "timeout": 2,
+        "truncated": 8,
+        "validation_error": 78
+      },
+      "total": 512,
+      "valid_sql_rate": 0.830078125
+    },
+    "status_transitions": {
+      "correct -> correct": 98,
+      "correct -> different_result": 22,
+      "correct -> validation_error": 9,
+      "different_result -> correct": 19,
+      "different_result -> different_result": 244,
+      "different_result -> execution_error": 1,
+      "different_result -> timeout": 1,
+      "different_result -> truncated": 2,
+      "different_result -> validation_error": 21,
+      "execution_error -> correct": 1,
+      "execution_error -> execution_error": 2,
+      "execution_error -> validation_error": 2,
+      "length -> different_result": 2,
+      "timeout -> different_result": 1,
+      "timeout -> validation_error": 1,
+      "truncated -> correct": 1,
+      "truncated -> truncated": 7,
+      "validation_error -> correct": 13,
+      "validation_error -> different_result": 27,
+      "validation_error -> length": 1,
+      "validation_error -> validation_error": 37
+    }
+  },
+  "freeze_sha256": "6dfa00d159833b5a18585811aa1bf1e052565574bd924ce8cbf50db029612fd8",
+  "runs": {
+    "bird-gold": {
+      "adapter_sha256": "5ed32ed46e6215c68b545abf9e97a96eb10f27052323cba8ce2c369c6143fda9",
+      "batch_size": 32,
+      "cuda": "12.6",
+      "decode": {
+        "do_sample": false,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "max_new_tokens": 256,
+        "num_beams": 1,
+        "num_return_sequences": 1,
+        "pad_token_id": 151643,
+        "repetition_penalty": 1.0
+      },
+      "device": "NVIDIA GeForce RTX 4090",
+      "dtype": "bfloat16",
+      "freeze_sha256": "6dfa00d159833b5a18585811aa1bf1e052565574bd924ce8cbf50db029612fd8",
+      "group": "bird-gold",
+      "load_seconds": 2.0818068639991907,
+      "packages": {
+        "peft": "0.16.0",
+        "torch": "2.7.1",
+        "transformers": "4.53.3"
+      },
+      "splits": {
+        "bird": {
+          "peak_allocated": 12053348864,
+          "seconds": 75.78238678999969,
+          "tokens_sha256": "f321d4b413a6cb235d0582fdd58c8831452256feed88321111f5f20aa919f5d4"
+        },
+        "spider": {
+          "peak_allocated": 9973926400,
+          "seconds": 83.09211937799955,
+          "tokens_sha256": "0acc81c9fef9020dcf5da6d09c39bfd869b8eecdf624cb5bbbb29b4349900d21"
+        }
+      }
+    },
+    "start": {
+      "adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5",
+      "batch_size": 32,
+      "cuda": "12.6",
+      "decode": {
+        "do_sample": false,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "max_new_tokens": 256,
+        "num_beams": 1,
+        "num_return_sequences": 1,
+        "pad_token_id": 151643,
+        "repetition_penalty": 1.0
+      },
+      "device": "NVIDIA GeForce RTX 4090",
+      "dtype": "bfloat16",
+      "freeze_sha256": "6dfa00d159833b5a18585811aa1bf1e052565574bd924ce8cbf50db029612fd8",
+      "group": "start",
+      "load_seconds": 2.0168445570002405,
+      "packages": {
+        "peft": "0.16.0",
+        "torch": "2.7.1",
+        "transformers": "4.53.3"
+      },
+      "splits": {
+        "bird": {
+          "peak_allocated": 12053348864,
+          "seconds": 83.73323545999983,
+          "tokens_sha256": "4f06208829ab188cd38fad2c6784cd20e065e292b4a27915843425e998b81d4d"
+        },
+        "spider": {
+          "peak_allocated": 9973926400,
+          "seconds": 92.08809334499983,
+          "tokens_sha256": "a31744ef4843017cf6cbb28fa9207f35a62207ec418f7b6a56e7375e85449e9c"
+        }
+      }
+    }
+  },
+  "spider": {
+    "bird-gold": {
+      "correct": 763,
+      "ex": 0.7393410852713178,
+      "executable": 975,
+      "status": {
+        "correct": 763,
+        "different_result": 212,
+        "execution_error": 1,
+        "validation_error": 56
+      },
+      "total": 1032,
+      "valid_sql_rate": 0.9447674418604651
+    },
+    "paired": {
+      "baseline": {
+        "correct": 764,
+        "ex": 0.7403100775193798,
+        "macro_ex": 0.758459081908202
+      },
+      "by_database": {
+        "spider/battle_death": {
+          "baseline": 11,
+          "candidate": 10,
+          "total": 16
+        },
+        "spider/car_1": {
+          "baseline": 36,
+          "candidate": 38,
+          "total": 92
+        },
+        "spider/concert_singer": {
+          "baseline": 39,
+          "candidate": 42,
+          "total": 45
+        },
+        "spider/course_teach": {
+          "baseline": 22,
+          "candidate": 21,
+          "total": 30
+        },
+        "spider/cre_Doc_Template_Mgt": {
+          "baseline": 72,
+          "candidate": 72,
+          "total": 84
+        },
+        "spider/dog_kennels": {
+          "baseline": 61,
+          "candidate": 53,
+          "total": 82
+        },
+        "spider/employee_hire_evaluation": {
+          "baseline": 38,
+          "candidate": 38,
+          "total": 38
+        },
+        "spider/flight_2": {
+          "baseline": 68,
+          "candidate": 71,
+          "total": 80
+        },
+        "spider/museum_visit": {
+          "baseline": 16,
+          "candidate": 17,
+          "total": 18
+        },
+        "spider/network_1": {
+          "baseline": 35,
+          "candidate": 41,
+          "total": 56
+        },
+        "spider/orchestra": {
+          "baseline": 39,
+          "candidate": 39,
+          "total": 40
+        },
+        "spider/pets_1": {
+          "baseline": 29,
+          "candidate": 30,
+          "total": 42
+        },
+        "spider/poker_player": {
+          "baseline": 40,
+          "candidate": 40,
+          "total": 40
+        },
+        "spider/real_estate_properties": {
+          "baseline": 1,
+          "candidate": 2,
+          "total": 4
+        },
+        "spider/singer": {
+          "baseline": 29,
+          "candidate": 29,
+          "total": 30
+        },
+        "spider/student_transcripts_tracking": {
+          "baseline": 55,
+          "candidate": 52,
+          "total": 78
+        },
+        "spider/tvshow": {
+          "baseline": 53,
+          "candidate": 51,
+          "total": 62
+        },
+        "spider/voter_1": {
+          "baseline": 12,
+          "candidate": 11,
+          "total": 15
+        },
+        "spider/world_1": {
+          "baseline": 62,
+          "candidate": 62,
+          "total": 120
+        },
+        "spider/wta_1": {
+          "baseline": 46,
+          "candidate": 44,
+          "total": 60
+        }
+      },
+      "candidate": {
+        "correct": 763,
+        "ex": 0.7393410852713178,
+        "macro_ex": 0.7683740729926334
+      },
+      "ci95_pp": [
+        -2.391319347226111,
+        2.204597691091627
+      ],
+      "delta_pp": -0.09689922480620156,
+      "total": 1032,
+      "transitions": {
+        "both_correct": 701,
+        "both_wrong": 206,
+        "improved": 62,
+        "regressed": 63
+      }
+    },
+    "start": {
+      "correct": 764,
+      "ex": 0.7403100775193798,
+      "executable": 962,
+      "status": {
+        "correct": 764,
+        "different_result": 198,
+        "execution_error": 2,
+        "length": 2,
+        "validation_error": 66
+      },
+      "total": 1032,
+      "valid_sql_rate": 0.9321705426356589
+    },
+    "status_transitions": {
+      "correct -> correct": 701,
+      "correct -> different_result": 56,
+      "correct -> validation_error": 7,
+      "different_result -> correct": 46,
+      "different_result -> different_result": 139,
+      "different_result -> validation_error": 13,
+      "execution_error -> different_result": 2,
+      "length -> correct": 1,
+      "length -> different_result": 1,
+      "validation_error -> correct": 15,
+      "validation_error -> different_result": 14,
+      "validation_error -> execution_error": 1,
+      "validation_error -> validation_error": 36
+    }
+  }
+}

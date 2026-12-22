@@ -1,0 +1,23 @@
+{"review_id": "blind-002", "verdict": "model_error", "reason": "Averages shipment weight rather than the number of shipments by truck."}
+{"review_id": "blind-005", "verdict": "model_error", "reason": "The denominator is calculated on only Shoot and Miss records and sums subject_count instead of counting all handgun cases."}
+{"review_id": "blind-009", "verdict": "equivalent", "reason": "Returns the credit of the named course."}
+{"review_id": "blind-016", "verdict": "unresolved", "reason": "Airport matching depends on the stored description."}
+{"review_id": "blind-044", "verdict": "unresolved", "reason": "The aggregation grain is unclear if a university has multiple ranking records that year."}
+{"review_id": "blind-048", "verdict": "model_error", "reason": "Counts postal records per state, rather than counting states and giving their names."}
+{"review_id": "blind-049", "verdict": "model_error", "reason": "Returns destination airport codes instead of cities."}
+{"review_id": "blind-054", "verdict": "unresolved", "reason": "Uses a gender label that needs checking against the stored codes."}
+{"review_id": "blind-070", "verdict": "model_error", "reason": "Returns destination airport codes instead of cities."}
+{"review_id": "blind-074", "verdict": "unresolved", "reason": "The aggregation grain is unclear if a university has multiple ranking records that year."}
+{"review_id": "blind-085", "verdict": "model_error", "reason": "The tag join can duplicate releases and the query returns a combined count with an unsupported Single-Table literal."}
+{"review_id": "blind-087", "verdict": "equivalent", "reason": "Returns the elevation of each ZIP associated with the named alias."}
+{"review_id": "blind-097", "verdict": "equivalent", "reason": "Selects the student staff ratio records for the requested university."}
+{"review_id": "blind-102", "verdict": "equivalent", "reason": "Averages prices in the requested range."}
+{"review_id": "blind-105", "verdict": "model_error", "reason": "Omits the vote table and the 10-star condition."}
+{"review_id": "blind-109", "verdict": "unresolved", "reason": "Averaging satisfaction by course and picking any course with a top rating are different interpretations."}
+{"review_id": "blind-112", "verdict": "unresolved", "reason": "Joins area codes to postal data correctly if the intended unit is distinct states; the query may repeat the same state."}
+{"review_id": "blind-126", "verdict": "model_error", "reason": "Grouping on first name merges employees with the same name and can cause unrelated sales to qualify the name."}
+{"review_id": "blind-141", "verdict": "model_error", "reason": "Averages student identifiers instead of calculating the average registration count by course."}
+{"review_id": "blind-152", "verdict": "equivalent", "reason": "Looks up the country ID for Cyprus."}
+{"review_id": "blind-156", "verdict": "unresolved", "reason": "The stored late response label and whether to return distinct servers need checking."}
+{"review_id": "blind-161", "verdict": "unresolved", "reason": "Returns individual quantities; the question may want total quantity."}
+{"review_id": "blind-173", "verdict": "unresolved", "reason": "Applies the threshold per employee total; the prompt may refer to a single transaction."}

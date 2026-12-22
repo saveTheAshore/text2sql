@@ -1,0 +1,36 @@
+{
+  "backend": "cuda",
+  "cuda": "12.6",
+  "device": "NVIDIA GeForce RTX 4090",
+  "dtype": "bfloat16",
+  "freeze_sha256": "b070480d834918c3c18ec4279fa276a4e30cdaf19f12f118c90c07972161a7e1",
+  "load_seconds": 53.479055862999985,
+  "memory_bytes": 51002015744,
+  "packages": {
+    "accelerate": "1.8.1",
+    "torch": "2.7.1",
+    "transformers": "4.53.3"
+  },
+  "smoke": false,
+  "splits": {
+    "bird": {
+      "generated_tokens": 26866,
+      "input_tokens": 292307,
+      "peak_allocated_bytes": 17685550592,
+      "peak_reserved_bytes": 18471714816,
+      "questions": 512,
+      "seconds": 178.86307629100008,
+      "tokens_sha256": "3f4352f473121c9fa26285a016723ca650bc1dae5e9cde5661e503359c33b682"
+    },
+    "spider": {
+      "generated_tokens": 30712,
+      "input_tokens": 406288,
+      "peak_allocated_bytes": 16825642496,
+      "peak_reserved_bytes": 17093885952,
+      "questions": 1032,
+      "seconds": 223.844837782,
+      "tokens_sha256": "9792b884adc4e5532ea69817bec5d389a76683f249a165c29f5da3e74d251f5f"
+    }
+  },
+  "worker_sha256": "dc366207ba69e627170c3f5a74732c9af434a16519c25f93dc197acb5a5eff01"
+}

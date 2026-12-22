@@ -1,0 +1,82 @@
+{
+  "spider/chinook_1": {
+    "generate": 0.12113599999999991,
+    "queries_and_checks": 0.2549260000000002,
+    "select_including_reference": 0.2540699999999987
+  },
+  "spider/cinema": {
+    "generate": 0.004922000000000093,
+    "queries_and_checks": 0.134293,
+    "select_including_reference": 0.133849000000001
+  },
+  "spider/election": {
+    "generate": 0.004578000000000415,
+    "queries_and_checks": 0.187214,
+    "select_including_reference": 0.18675599999999815
+  },
+  "spider/flight_4": {
+    "generate": 0.9292020000000001,
+    "queries_and_checks": 0.2515480000000001,
+    "select_including_reference": 0.24989199999999911
+  },
+  "spider/match_season": {
+    "generate": 0.005091000000000179,
+    "queries_and_checks": 0.1894,
+    "select_including_reference": 0.1889420000000026
+  },
+  "spider/network_2": {
+    "generate": 0.004188999999999332,
+    "queries_and_checks": 0.1711330000000002,
+    "select_including_reference": 0.17069199999999807
+  },
+  "spider/product_catalog": {
+    "generate": 0.005294000000000132,
+    "queries_and_checks": 0.16374399999999945,
+    "select_including_reference": 0.16331199999999946
+  },
+  "spider/products_gen_characteristics": {
+    "generate": 0.005297999999999803,
+    "queries_and_checks": 0.22965500000000016,
+    "select_including_reference": 0.22920999999999836
+  },
+  "spider/school_player": {
+    "generate": 0.0051880000000004145,
+    "queries_and_checks": 0.11094999999999988,
+    "select_including_reference": 0.11050599999999822
+  },
+  "spider/small_bank_1": {
+    "generate": 0.00403100000000034,
+    "queries_and_checks": 0.133235,
+    "select_including_reference": 0.1328579999999997
+  },
+  "spider/soccer_2": {
+    "generate": 0.004762000000000377,
+    "queries_and_checks": 0.13155099999999997,
+    "select_including_reference": 0.13108100000000178
+  },
+  "spider/solvency_ii": {
+    "generate": 0.006247000000000114,
+    "queries_and_checks": 0.14166200000000018,
+    "select_including_reference": 0.14124000000000025
+  },
+  "spider/store_product": {
+    "generate": 0.005046000000000106,
+    "queries_and_checks": 0.1940160000000004,
+    "select_including_reference": 0.19356199999999824
+  },
+  "spider/student_1": {
+    "generate": 0.004309000000000118,
+    "queries_and_checks": 0.13175500000000007,
+    "select_including_reference": 0.13131399999999882
+  },
+  "spider/student_assessment": {
+    "generate": 0.006161000000000083,
+    "queries_and_checks": 0.20174099999999973,
+    "select_including_reference": 0.2012610000000019
+  },
+  "spider/wrestler": {
+    "generate": 0.004469000000000278,
+    "queries_and_checks": 0.11830299999999916,
+    "select_including_reference": 0.11788799999999977
+  }
+}

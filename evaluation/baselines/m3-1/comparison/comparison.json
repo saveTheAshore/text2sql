@@ -1,0 +1,69 @@
+{
+  "audit_sample": 24,
+  "members": 64,
+  "selected_temperature": 1.0,
+  "selection": "at least 10 effective updates, then active groups per 10000 generated tokens",
+  "trials": {
+    "1.0": {
+      "active_by_source": {
+        "bird": 11,
+        "spider": 7,
+        "synsql": 5
+      },
+      "active_per_10k_tokens": 21.47124719940254,
+      "candidate_status": {
+        "correct": 168,
+        "different_result": 65,
+        "execution_error": 1,
+        "length": 1,
+        "validation_error": 21
+      },
+      "effective_updates": 15,
+      "generated": 256,
+      "generated_tokens": 10712,
+      "generation_peak_reserved": 12878610432,
+      "generation_tokens_per_second": 23.966127615934592,
+      "groups": {
+        "active": 23,
+        "all_correct": 29,
+        "all_wrong": 10,
+        "disputed_candidate": 2
+      },
+      "positive_advantage_per_10k_tokens": 42.008961911874536,
+      "positive_advantage_slots": 45,
+      "positive_slots": 168,
+      "seconds_per_effective_update": 32.87094404566669,
+      "update_peak_reserved": 12503220224
+    },
+    "1.1": {
+      "active_by_source": {
+        "bird": 8,
+        "spider": 7,
+        "synsql": 5
+      },
+      "active_per_10k_tokens": 18.042399639152006,
+      "candidate_status": {
+        "correct": 156,
+        "different_result": 65,
+        "length": 3,
+        "validation_error": 32
+      },
+      "effective_updates": 12,
+      "generated": 256,
+      "generated_tokens": 11085,
+      "generation_peak_reserved": 12878610432,
+      "generation_tokens_per_second": 23.62773193153913,
+      "groups": {
+        "active": 20,
+        "all_correct": 26,
+        "all_wrong": 16,
+        "disputed_candidate": 2
+      },
+      "positive_advantage_per_10k_tokens": 41.497519170049614,
+      "positive_advantage_slots": 46,
+      "positive_slots": 156,
+      "seconds_per_effective_update": 42.2227904760833,
+      "update_peak_reserved": 10238296064
+    }
+  }
+}

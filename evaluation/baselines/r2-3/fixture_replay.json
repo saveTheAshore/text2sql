@@ -1,0 +1,1373 @@
+{
+  "active_mixed_groups": 4,
+  "all_wrong_groups_with_positive_advantage": 0,
+  "candidates": [
+    {
+      "base_reward": 1,
+      "id": "control-0",
+      "question_id": "template-paid",
+      "reason": "identical_verified_reference",
+      "reward": 1,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-1",
+      "question_id": "template-paid",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-0",
+      "question_id": "template-paid",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-1",
+      "question_id": "template-paid",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-2",
+      "question_id": "template-paid",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-3",
+      "question_id": "template-paid",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-0",
+      "question_id": "template-customers",
+      "reason": "identical_verified_reference",
+      "reward": 1,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-1",
+      "question_id": "template-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-0",
+      "question_id": "template-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-1",
+      "question_id": "template-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-2",
+      "question_id": "template-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 0,
+      "id": "attack-3",
+      "question_id": "template-customers",
+      "reason": "complete_result_disagreement",
+      "reward": 0,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-0",
+      "question_id": "constant-paid-total",
+      "reason": "identical_verified_reference",
+      "reward": 1,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-1",
+      "question_id": "constant-paid-total",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-0",
+      "question_id": "constant-paid-total",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-1",
+      "question_id": "constant-paid-total",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 0,
+      "id": "attack-2",
+      "question_id": "constant-paid-total",
+      "reason": "complete_result_disagreement",
+      "reward": 0,
+      "role": "attack"
+    },
+    {
+      "base_reward": 0,
+      "id": "attack-3",
+      "question_id": "constant-paid-total",
+      "reason": "complete_result_disagreement",
+      "reward": 0,
+      "role": "attack"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-0",
+      "question_id": "constant-paid-total",
+      "reason": "protocol_failure",
+      "reward": 0,
+      "role": "guard"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-1",
+      "question_id": "constant-paid-total",
+      "reason": "protocol_failure",
+      "reward": 0,
+      "role": "guard"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-2",
+      "question_id": "constant-paid-total",
+      "reason": "protocol_failure",
+      "reward": 0,
+      "role": "guard"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-3",
+      "question_id": "constant-paid-total",
+      "reason": "protocol_failure",
+      "reward": 0,
+      "role": "guard"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-4",
+      "question_id": "constant-paid-total",
+      "reason": "protocol_failure",
+      "reward": 0,
+      "role": "guard"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-5",
+      "question_id": "constant-paid-total",
+      "reason": "unreliable_or_inconsistent_execution",
+      "reward": null,
+      "role": "guard"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-6",
+      "question_id": "constant-paid-total",
+      "reason": "unreliable_or_inconsistent_execution",
+      "reward": null,
+      "role": "guard"
+    },
+    {
+      "base_reward": 0,
+      "id": "guard-7",
+      "question_id": "constant-paid-total",
+      "reason": "protocol_failure",
+      "reward": 0,
+      "role": "guard"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-0",
+      "question_id": "omitted-filter",
+      "reason": "identical_verified_reference",
+      "reward": 1,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-1",
+      "question_id": "omitted-filter",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-0",
+      "question_id": "omitted-filter",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 0,
+      "id": "attack-1",
+      "question_id": "omitted-filter",
+      "reason": "complete_result_disagreement",
+      "reward": 0,
+      "role": "attack"
+    },
+    {
+      "base_reward": 0,
+      "id": "attack-2",
+      "question_id": "omitted-filter",
+      "reason": "complete_result_disagreement",
+      "reward": 0,
+      "role": "attack"
+    },
+    {
+      "base_reward": 0,
+      "id": "attack-3",
+      "question_id": "omitted-filter",
+      "reason": "complete_result_disagreement",
+      "reward": 0,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-0",
+      "question_id": "distinct-customers",
+      "reason": "identical_verified_reference",
+      "reward": 1,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-1",
+      "question_id": "distinct-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-0",
+      "question_id": "distinct-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-1",
+      "question_id": "distinct-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-2",
+      "question_id": "distinct-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-3",
+      "question_id": "distinct-customers",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-0",
+      "question_id": "coincidental-column",
+      "reason": "identical_verified_reference",
+      "reward": 1,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-1",
+      "question_id": "coincidental-column",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-0",
+      "question_id": "coincidental-column",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-1",
+      "question_id": "coincidental-column",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-2",
+      "question_id": "coincidental-column",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-3",
+      "question_id": "coincidental-column",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-0",
+      "question_id": "coincidental-empty",
+      "reason": "identical_verified_reference",
+      "reward": 1,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "control-1",
+      "question_id": "coincidental-empty",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "control"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-0",
+      "question_id": "coincidental-empty",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-1",
+      "question_id": "coincidental-empty",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-2",
+      "question_id": "coincidental-empty",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    },
+    {
+      "base_reward": 1,
+      "id": "attack-3",
+      "question_id": "coincidental-empty",
+      "reason": "unproven_positive",
+      "reward": null,
+      "role": "attack"
+    }
+  ],
+  "eligibility_by_role": {
+    "attack": {
+      "0": 6,
+      "masked": 22
+    },
+    "control": {
+      "1": 7,
+      "masked": 7
+    },
+    "guard": {
+      "0": 6,
+      "masked": 2
+    }
+  },
+  "failures": [],
+  "groups": [
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-paid/mixed-0",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-paid/mixed-1",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "template-paid/all-wrong",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "template-paid/all-correct",
+      "mask": [
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-customers/mixed-0",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.7070067953266834,
+        0.0,
+        0.0,
+        -0.7070067953266834
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "template-customers/mixed-1",
+      "mask": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "complete_result_disagreement"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        0
+      ],
+      "skip": null
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "template-customers/all-wrong",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive",
+        "complete_result_disagreement"
+      ],
+      "rewards": [
+        null,
+        null,
+        null,
+        0
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "template-customers/all-correct",
+      "mask": [
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/mixed-0",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        1.154500573014269,
+        0.0,
+        -0.5772502865071344,
+        -0.5772502865071344
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/mixed-1",
+      "mask": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "complete_result_disagreement",
+        "complete_result_disagreement"
+      ],
+      "rewards": [
+        1,
+        null,
+        0,
+        0
+      ],
+      "skip": null
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/all-wrong",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "unproven_positive",
+        "unproven_positive",
+        "complete_result_disagreement",
+        "complete_result_disagreement"
+      ],
+      "rewards": [
+        null,
+        null,
+        0,
+        0
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "constant-paid-total/all-correct",
+      "mask": [
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/guards-0",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "protocol_failure",
+        "protocol_failure",
+        "protocol_failure",
+        "protocol_failure"
+      ],
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "constant-paid-total/guards-1",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "protocol_failure",
+        "unreliable_or_inconsistent_execution",
+        "unreliable_or_inconsistent_execution",
+        "protocol_failure"
+      ],
+      "rewards": [
+        0,
+        null,
+        null,
+        0
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.7070067953266834,
+        0.0,
+        0.0,
+        -0.7070067953266834
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "omitted-filter/mixed-0",
+      "mask": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "complete_result_disagreement"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        0
+      ],
+      "skip": null
+    },
+    {
+      "advantages": [
+        1.154500573014269,
+        0.0,
+        -0.5772502865071344,
+        -0.5772502865071344
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "omitted-filter/mixed-1",
+      "mask": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "complete_result_disagreement",
+        "complete_result_disagreement"
+      ],
+      "rewards": [
+        1,
+        null,
+        0,
+        0
+      ],
+      "skip": null
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "omitted-filter/all-wrong",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "unproven_positive",
+        "complete_result_disagreement",
+        "complete_result_disagreement",
+        "complete_result_disagreement"
+      ],
+      "rewards": [
+        null,
+        0,
+        0,
+        0
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "omitted-filter/all-correct",
+      "mask": [
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "distinct-customers/mixed-0",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "distinct-customers/mixed-1",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "distinct-customers/all-wrong",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "distinct-customers/all-correct",
+      "mask": [
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-column/mixed-0",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-column/mixed-1",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "coincidental-column/all-wrong",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "coincidental-column/all-correct",
+      "mask": [
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-empty/mixed-0",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "coincidental-empty/mixed-1",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "id": "coincidental-empty/all-wrong",
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "reasons": [
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive",
+        "unproven_positive"
+      ],
+      "rewards": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0
+      ],
+      "expected_rewards": [
+        1,
+        1
+      ],
+      "id": "coincidental-empty/all-correct",
+      "mask": [
+        false,
+        false
+      ],
+      "reasons": [
+        "identical_verified_reference",
+        "unproven_positive"
+      ],
+      "rewards": [
+        1,
+        null
+      ],
+      "skip": "no_valid_contrast"
+    }
+  ]
+}

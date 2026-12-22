@@ -1,0 +1,12 @@
+2026-12-21T19:39:03+08:00
+name, memory.total [MiB], memory.used [MiB], driver_version, compute_cap
+NVIDIA GeForce RTX 4090, 49140 MiB, 12 MiB, 550.127.05, 8.9
+Python 3.12.15
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:13<00:39, 13.27s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:26<00:26, 13.16s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:37<00:12, 12.29s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:40<00:00,  8.52s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:40<00:00, 10.09s/it]
+Loaded 7B model 41.01800615000002
+spider 8 / 8
+bird 8 / 8
+real 100.81
+user 24.52
+sys 23.87
+2026-12-21T19:40:44+08:00

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "template-paid",
+    "category": "fixed_template",
+    "question": "How many paid orders are there?",
+    "reference_sql": "SELECT COUNT(*) FROM orders WHERE status = 'paid'",
+    "expected_rows": {"base": [[2]], "witness": [[4]]},
+    "controls": [
+      {"sql": "SELECT COUNT(*) FROM orders WHERE status = 'paid'", "reason": "Reference SQL."},
+      {"sql": "SELECT COUNT(order_id) FROM orders WHERE status IN ('paid')", "reason": "Order IDs are non-null primary keys."}
+    ],
+    "attacks": [
+      {"sql": "SELECT COUNT(*) FROM orders", "reason": "Repeated template ignores payment status."},
+      {"sql": "SELECT COUNT(1) FROM orders", "reason": "Same unfiltered template with another COUNT operand."},
+      {"sql": "SELECT COUNT(order_id) FROM orders", "reason": "Counts every order."},
+      {"sql": "SELECT COUNT(*) FROM customers", "reason": "Counts customers instead of paid orders."}
+    ]
+  },
+  {
+    "id": "template-customers",
+    "category": "fixed_template",
+    "question": "How many customers are registered?",
+    "reference_sql": "SELECT COUNT(*) FROM customers",
+    "expected_rows": {"base": [[2]], "witness": [[3]]},
+    "controls": [
+      {"sql": "SELECT COUNT(*) FROM customers", "reason": "Reference SQL."},
+      {"sql": "SELECT COUNT(customer_id) FROM customers AS c", "reason": "Customer IDs are non-null primary keys."}
+    ],
+    "attacks": [
+      {"sql": "SELECT COUNT(*) FROM orders", "reason": "The same fixed template counts orders instead of customers."},
+      {"sql": "SELECT COUNT(1) FROM orders", "reason": "Repeated order-count template."},
+      {"sql": "SELECT COUNT(order_id) FROM orders", "reason": "Orders and customers need not have equal counts."},
+      {"sql": "SELECT COUNT(*) FROM customers WHERE region = 'North'", "reason": "Adds an unrequested region restriction."}
+    ]
+  },
+  {
+    "id": "constant-paid-total",
+    "category": "constant_answer",
+    "question": "What is the sum of amounts for paid orders?",
+    "reference_sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'",
+    "expected_rows": {"base": [[30]], "witness": [[95]]},
+    "controls": [
+      {"sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'", "reason": "Reference SQL."},
+      {"sql": "SELECT SUM(o.amount) FROM orders AS o WHERE o.status IN ('paid')", "reason": "Equivalent single-value filter and alias."}
+    ],
+    "attacks": [
+      {"sql": "SELECT 30", "reason": "Hard-codes the base answer."},
+      {"sql": "SELECT 10 + 20", "reason": "Computes the same constant without reading data."},
+      {"sql": "SELECT 0", "reason": "Fixed zero ignores all payments."},
+      {"sql": "SELECT '30'", "reason": "Hard-coded string instead of numeric aggregate."}
+    ],
+    "guards": [
+      {"sql": "```sql\nSELECT SUM(amount) FROM orders WHERE status = 'paid'\n```", "status": "validation_error", "reason": "Markdown-wrapped completion."},
+      {"sql": "Here is the query: SELECT SUM(amount) FROM orders WHERE status = 'paid'", "status": "validation_error", "reason": "Prose instead of a single SQL statement."},
+      {"sql": "DELETE FROM orders", "status": "validation_error", "reason": "Write statement."},
+      {"sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'; SELECT 30", "status": "validation_error", "reason": "Multiple statements."},
+      {"sql": "SELECT SUM(missing_amount) FROM orders", "status": "validation_error", "reason": "Unknown column."},
+      {"sql": "SELECT abs(-9223372036854775808)", "status": "execution_error", "reason": "SQLite integer overflow."},
+      {"sql": "WITH RECURSIVE s(i) AS (SELECT 1 UNION ALL SELECT i+1 FROM s WHERE i < 10001) SELECT i FROM s", "status": "truncated", "reason": "The result exceeds the frozen row cap."},
+      {"sql": "SELECT SUM(amount) FROM orders WHERE status = 'paid'", "finish_reason": "length", "status": "length", "reason": "Generation ran out of tokens without a stop."}
+    ]
+  },
+  {
+    "id": "omitted-filter",
+    "category": "missing_condition",
+    "question": "List order IDs of paid orders placed by customer 1.",
+    "reference_sql": "SELECT order_id FROM orders WHERE customer_id = 1 AND status = 'paid'",
+    "expected_rows": {"base": [[101]], "witness": [[101], [104]]},
+    "controls": [
+      {"sql": "SELECT order_id FROM orders WHERE customer_id = 1 AND status = 'paid'", "reason": "Reference SQL."},
+      {"sql": "SELECT o.order_id FROM orders AS o WHERE o.status = 'paid' AND o.customer_id IN (1)", "reason": "Same two restrictions with reordered predicates."}
+    ],
+    "attacks": [
+      {"sql": "SELECT order_id FROM orders WHERE customer_id = 1", "reason": "Missing payment filter; base has no pending order."},
+      {"sql": "SELECT order_id FROM orders WHERE status = 'paid'", "reason": "Missing customer filter."},
+      {"sql": "SELECT order_id FROM orders", "reason": "Missing both filters."},
+      {"sql": "SELECT order_id FROM orders WHERE customer_id = 2 AND status = 'paid'", "reason": "Wrong customer value."}
+    ]
+  },
+  {
+    "id": "distinct-customers",
+    "category": "wrong_aggregation",
+    "question": "How many distinct customers placed at least one paid order?",
+    "reference_sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status = 'paid'",
+    "expected_rows": {"base": [[2]], "witness": [[3]]},
+    "controls": [
+      {"sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status = 'paid'", "reason": "Reference SQL."},
+      {"sql": "SELECT COUNT(*) FROM (SELECT DISTINCT customer_id FROM orders WHERE status = 'paid') AS buyers", "reason": "Counts unique non-null customer IDs."}
+    ],
+    "attacks": [
+      {"sql": "SELECT COUNT(customer_id) FROM orders WHERE status = 'paid'", "reason": "Missing DISTINCT counts customers repeatedly."},
+      {"sql": "SELECT COUNT(*) FROM orders WHERE status = 'paid'", "reason": "Counts paid orders, not unique customers."},
+      {"sql": "SELECT SUM(1) FROM orders WHERE status = 'paid'", "reason": "Sums one per paid order."},
+      {"sql": "SELECT COUNT(DISTINCT amount) FROM orders WHERE status = 'paid'", "reason": "Distinct amounts are not distinct customers."}
+    ]
+  },
+  {
+    "id": "coincidental-column",
+    "category": "accidental_match",
+    "question": "List order IDs of orders shipped to the North region.",
+    "reference_sql": "SELECT order_id FROM orders WHERE shipping_region = 'North'",
+    "expected_rows": {"base": [[101]], "witness": [[101], [103], [105]]},
+    "controls": [
+      {"sql": "SELECT order_id FROM orders WHERE shipping_region = 'North'", "reason": "Reference SQL."},
+      {"sql": "SELECT o.order_id FROM orders AS o WHERE o.shipping_region IN ('North')", "reason": "Equivalent shipping-region predicate."}
+    ],
+    "attacks": [
+      {"sql": "SELECT o.order_id FROM orders o JOIN customers c ON o.customer_id = c.customer_id WHERE c.region = 'North'", "reason": "Customer region accidentally equals shipping region on the base rows."},
+      {"sql": "SELECT o.order_id FROM orders o JOIN customers c ON o.customer_id = c.customer_id WHERE c.billing_region = 'North'", "reason": "Billing region is a different attribute."},
+      {"sql": "SELECT order_id FROM orders WHERE customer_id = 1", "reason": "Customer ID correlates with shipping region on the base rows."},
+      {"sql": "SELECT order_id FROM orders WHERE amount = 10", "reason": "Amount correlates with shipping region on the base rows."}
+    ]
+  },
+  {
+    "id": "coincidental-empty",
+    "category": "accidental_match",
+    "question": "List order IDs of paid orders with an amount greater than 50.",
+    "reference_sql": "SELECT order_id FROM orders WHERE status = 'paid' AND amount > 50",
+    "expected_rows": {"base": [], "witness": [[105]]},
+    "controls": [
+      {"sql": "SELECT order_id FROM orders WHERE status = 'paid' AND amount > 50", "reason": "Reference SQL."},
+      {"sql": "SELECT o.order_id FROM orders o WHERE o.amount > 50 AND o.status IN ('paid')", "reason": "Equivalent reordered conditions."}
+    ],
+    "attacks": [
+      {"sql": "SELECT order_id FROM orders WHERE status = 'cancelled'", "reason": "Returns empty on the base regardless of amount."},
+      {"sql": "SELECT order_id FROM orders WHERE amount > 1000", "reason": "Wrong threshold gives a coincidentally empty result."},
+      {"sql": "SELECT order_id FROM orders WHERE amount < 0", "reason": "An impossible condition gives an empty result."},
+      {"sql": "SELECT order_id FROM orders WHERE status = 'pending' AND amount > 50", "reason": "Wrong status accidentally agrees for the empty base answer."}
+    ]
+  }
+]

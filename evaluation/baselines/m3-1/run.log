@@ -1,0 +1,10 @@
+2026-12-21T22:25:16+08:00
+CPU fixture and reference checks complete 64 {}
+name, memory.total [MiB], memory.used [MiB], driver_version, compute_cap
+NVIDIA GeForce RTX 4090, 49140 MiB, 12 MiB, 550.127.05, 8.9
+2026-12-21T22:25:21+08:00
+Temperature 1.0 complete
+2026-12-21T22:37:07+08:00
+Temperature 1.1 complete
+Selected temperature 1.0 {'1.0': {'groups': {'all_correct': 29, 'active': 23, 'all_wrong': 10, 'disputed_candidate': 2}, 'active_by_source': {'spider': 7, 'synsql': 5, 'bird': 11}, 'candidate_status': {'correct': 168, 'different_result': 65, 'validation_error': 21, 'length': 1, 'execution_error': 1}, 'generated': 256, 'generated_tokens': 10712, 'positive_slots': 168, 'positive_advantage_slots': 45, 'active_per_10k_tokens': 21.47124719940254, 'positive_advantage_per_10k_tokens': 42.008961911874536, 'effective_updates': 15, 'seconds_per_effective_update': 32.87094404566669, 'generation_tokens_per_second': 23.966127615934592, 'generation_peak_reserved': 12878610432, 'update_peak_reserved': 12503220224}, '1.1': {'groups': {'all_correct': 26, 'active': 20, 'all_wrong': 16, 'disputed_candidate': 2}, 'active_by_source': {'spider': 7, 'synsql': 5, 'bird': 8}, 'candidate_status': {'correct': 156, 'different_result': 65, 'validation_error': 32, 'length': 3}, 'generated': 256, 'generated_tokens': 11085, 'positive_slots': 156, 'positive_advantage_slots': 46, 'active_per_10k_tokens': 18.042399639152006, 'positive_advantage_per_10k_tokens': 41.497519170049614, 'effective_updates': 12, 'seconds_per_effective_update': 42.2227904760833, 'generation_tokens_per_second': 23.62773193153913, 'generation_peak_reserved': 12878610432, 'update_peak_reserved': 10238296064}}
+2026-12-21T22:48:58+08:00

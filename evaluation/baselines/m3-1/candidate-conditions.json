@@ -1,0 +1,68 @@
+{
+  "json_index:2140": {
+    "database": "synsql/apparel_sizing_and_measurement_data_management_584403",
+    "parameters": [
+      "2023-09-01"
+    ],
+    "rows": [
+      [
+        1
+      ]
+    ],
+    "sql": "SELECT COUNT(*) FROM size_analysis WHERE size_id = 0 AND report_date = ?"
+  },
+  "json_index:2252": {
+    "database": "synsql/apparel_sizing_and_measurement_data_management_584403",
+    "parameters": [],
+    "rows": [
+      [
+        0
+      ]
+    ],
+    "sql": "SELECT COUNT(*) FROM products p LEFT JOIN products_reviews pr ON p.product_id = pr.product_id WHERE pr.product_id IS NULL"
+  },
+  "json_index:2657": {
+    "database": "synsql/social_media_post_analysis_and_sentiment_detection",
+    "parameters": [],
+    "rows": [
+      [
+        0
+      ]
+    ],
+    "sql": "SELECT COUNT(*) FROM post_likes WHERE like_id IS NULL"
+  },
+  "json_index:4351": {
+    "database": "synsql/apparel_sizing_and_measurement_standards_462492",
+    "parameters": [],
+    "rows": [
+      [
+        0
+      ]
+    ],
+    "sql": "SELECT COUNT(*) FROM (SELECT size_label FROM sizes GROUP BY size_label HAVING COUNT(*) > 1)"
+  },
+  "train_index:00711": {
+    "database": "bird/trains",
+    "parameters": [
+      "west"
+    ],
+    "rows": [
+      [
+        0
+      ]
+    ],
+    "sql": "SELECT COUNT(*) FROM trains WHERE direction = ? AND id IS NULL"
+  },
+  "train_index:00814": {
+    "database": "bird/social_media",
+    "parameters": [
+      "tw-682712873332805633"
+    ],
+    "rows": [
+      [
+        1
+      ]
+    ],
+    "sql": "SELECT COUNT(*) FROM twitter WHERE TweetID = ?"
+  }
+}

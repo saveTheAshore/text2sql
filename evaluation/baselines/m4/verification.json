@@ -1,0 +1,82 @@
+{
+  "archived_score_replay": {
+    "e1_a5000": {
+      "bird": {
+        "changed": [
+          {
+            "rescore_status": "different_result",
+            "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:07924",
+            "score_status": "timeout"
+          },
+          {
+            "rescore_status": "correct",
+            "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:07950",
+            "score_status": "timeout"
+          }
+        ],
+        "rescore_bird_correct": 216,
+        "rescore_correct": 206,
+        "rescore_executable": 472
+      },
+      "spider": {
+        "changed": [],
+        "rescore_correct": 814,
+        "rescore_executable": 1000
+      }
+    },
+    "e2": {
+      "bird": {
+        "changed": [],
+        "rescore_bird_correct": 221,
+        "rescore_correct": 212,
+        "rescore_executable": 472
+      },
+      "spider": {
+        "changed": [],
+        "rescore_correct": 815,
+        "rescore_executable": 1002
+      }
+    },
+    "e3": {
+      "bird": {
+        "changed": [
+          {
+            "rescore_status": "timeout",
+            "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:07924",
+            "score_status": "different_result"
+          }
+        ],
+        "rescore_bird_correct": 215,
+        "rescore_correct": 206,
+        "rescore_executable": 471
+      },
+      "spider": {
+        "changed": [],
+        "rescore_correct": 811,
+        "rescore_executable": 1002
+      }
+    }
+  },
+  "archived_score_rows_verified": 12352,
+  "freeze_sha256": "b070480d834918c3c18ec4279fa276a4e30cdaf19f12f118c90c07972161a7e1",
+  "matches_server_summary_byte_for_byte": true,
+  "net_correct_by_comparison": {
+    "e1_minus_e0": {
+      "bird": 13,
+      "spider": 16
+    },
+    "e2_minus_e1": {
+      "bird": 7,
+      "spider": 1
+    },
+    "e3_minus_e2": {
+      "bird": -6,
+      "spider": -4
+    }
+  },
+  "questions_per_split": {
+    "bird": 512,
+    "spider": 1032
+  },
+  "summary_sha256": "23312665af46432333f28cc1f37c673841ee0d53d8c9393ff3aefe172f0ec181"
+}

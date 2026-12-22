@@ -1,0 +1,17 @@
+{
+  "adaptive_sampling": false,
+  "avoided_generation_candidates": 512,
+  "avoided_max_new_tokens": 131072,
+  "fixed_grpo": false,
+  "fixture_checks_pass": true,
+  "historical_optimistic_count_checks": {
+    "mixed_databases": false,
+    "mixed_questions": false,
+    "positive_sample_pool": false
+  },
+  "independent_blind_audit": "not_run",
+  "independent_databases": 0,
+  "original_r1_6_gate_pass": false,
+  "reason": "insufficient_independent_bird_databases",
+  "reward_correction": false
+}

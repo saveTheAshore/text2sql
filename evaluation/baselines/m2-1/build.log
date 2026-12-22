@@ -1,0 +1,23 @@
+2026-12-21T20:18:52+08:00
+3.12.15 3.53.1 {'transformers': '4.53.3', 'sqlglot': '27.0.0', 'tokenizers': '0.21.4'}
+Verified 228 training SQLite snapshots
+grpo spider {'partition': 'feedback', 'candidates': 1550, 'included': 600, 'candidate_difficulty': {'basic': 438, 'intermediate': 729, 'complex': 383}, 'requested': {'basic': 160, 'intermediate': 280, 'complex': 160}, 'selected_difficulty': {'basic': 160, 'intermediate': 280, 'complex': 160}, 'excluded': {'duplicate_grpo_sql': 147, 'ast_roundtrip': 7, 'outside_quota': 796}}
+grpo bird {'partition': 'bird_train/train', 'candidates': 3093, 'included': 600, 'candidate_difficulty': {'basic': 340, 'intermediate': 1805, 'complex': 948}, 'requested': {'basic': 96, 'intermediate': 320, 'complex': 184}, 'selected_difficulty': {'basic': 96, 'intermediate': 320, 'complex': 184}, 'excluded': {'reference_truncated': 5, 'reference_validation_error': 5, 'outside_quota': 2483}}
+grpo synsql {'partition': 'synsql/grpo', 'candidates': 320, 'included': 308, 'candidate_difficulty': {'basic': 40, 'intermediate': 46, 'complex': 234}, 'requested': {'basic': 40, 'intermediate': 46, 'complex': 234}, 'selected_difficulty': {'basic': 40, 'intermediate': 46, 'complex': 222}, 'excluded': {'target_length': 12, 'outside_quota': 0}}
+grpo: 1508 rows, 461b1a557ff1dddf430c29b5e584893cecc5eef51a4941588b9d8e01f930fba9
+sft spider {'partition': 'sft', 'candidates': 5352, 'included': 4000, 'candidate_difficulty': {'basic': 1351, 'intermediate': 2403, 'complex': 1519}, 'requested': {'basic': 1250, 'intermediate': 1750, 'complex': 1000}, 'selected_difficulty': {'basic': 1250, 'intermediate': 1750, 'complex': 1000}, 'excluded': {'protected_database_overlap': 79, 'outside_quota': 1273}}
+sft bird {'partition': 'bird_train/train', 'candidates': 3093, 'included': 1800, 'candidate_difficulty': {'basic': 244, 'intermediate': 1485, 'complex': 764}, 'requested': {'basic': 200, 'intermediate': 1000, 'complex': 600}, 'selected_difficulty': {'basic': 200, 'intermediate': 1000, 'complex': 600}, 'excluded': {'grpo_id_or_question_overlap': 600, 'reference_truncated': 18, 'reference_validation_error': 10, 'runtime_dependent_sql': 4, 'reference_timeout': 2, 'outside_quota': 659}}
+sft synsql {'partition': 'synsql/sft', 'candidates': 800, 'included': 773, 'candidate_difficulty': {'basic': 95, 'intermediate': 150, 'complex': 555}, 'requested': {'basic': 95, 'intermediate': 150, 'complex': 555}, 'selected_difficulty': {'basic': 95, 'intermediate': 150, 'complex': 528}, 'excluded': {'target_length': 25, 'not_single_query': 2, 'outside_quota': 0}}
+sft: 6573 rows, e617f6370457a46cd36d8b719b0229877a6525d4cf2d1714a349b2fe3bf96d4a
+real 175.84
+user 163.03
+sys 12.72
+Verified 228 training SQLite snapshots
+grpo: 1508 rows, 461b1a557ff1dddf430c29b5e584893cecc5eef51a4941588b9d8e01f930fba9
+sft: 6573 rows, e617f6370457a46cd36d8b719b0229877a6525d4cf2d1714a349b2fe3bf96d4a
+real 163.24
+user 152.75
+sys 11.08
+Training loader rows verified: 6573
+2026-12-21T20:24:35+08:00
+2026-12-21T20:24:35+08:00

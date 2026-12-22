@@ -1,0 +1,39 @@
+{
+  "adaptive_sampling": false,
+  "audit": {
+    "confirmed_equivalent_negative_advantage_mass": 0.4999000199960008,
+    "confirmed_wrong_positive_advantage_mass": 4.731150979497408,
+    "flagged_positives": 6,
+    "mixed_databases": 10,
+    "mixed_questions": 28,
+    "mixed_questions_with_flagged_positive_advantage": 8,
+    "mixed_verdicts_by_advantage": {
+      "equivalent_negative": 1,
+      "equivalent_positive": 33,
+      "model_error_negative": 63,
+      "model_error_positive": 4,
+      "reference_error_positive": 4,
+      "unresolved_negative": 3,
+      "unresolved_positive": 4
+    },
+    "passes_fixed_gate": false,
+    "reviewed_executable_negatives": {
+      "model_error": 47,
+      "reference_error": 1,
+      "unresolved": 2
+    },
+    "reviewed_mixed_questions": 28,
+    "reviewed_negative_advantage_mass": 44.08005887546464,
+    "reviewed_positive_advantage_mass": 44.08005887546466,
+    "reviewed_positives": {
+      "equivalent": 44,
+      "model_error": 1,
+      "reference_error": 3,
+      "unresolved": 2
+    }
+  },
+  "fixed_grpo": false,
+  "judgments_sha256": "2616a6f5bf32eae77eb213f7829434ec387d22b0243968eddd2976913a45c305",
+  "reward_correction": false,
+  "score_summary_sha256": "b35c468ebb313d2dceb4f7099bbbfe02f832817caa4f60ec3041346834bc7990"
+}

@@ -1,0 +1,369 @@
+{
+  "size_limit_bytes": 134217728,
+  "build_seconds_limit": 25,
+  "databases": [
+    {
+      "db_id": "bird/address",
+      "source_sha256": "cc75a98289fc6998bb0cc314306b92277f23c97000ef3f2bd0d8b220cb1e8771",
+      "source_bytes": 26550272,
+      "positive_questions": 5,
+      "positive_candidates": 13,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 475,
+          "mutations": 128996,
+          "variant_orphans_pruned": 101560,
+          "variant_sha256": "2e3e44211a4453be2aacf4bd2723c57b470efd3ad0a6ba112e3b20094e8890b9",
+          "candidate_checks": {
+            "match": 13
+          },
+          "cpu_seconds": 0.31147900000000006
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 475,
+          "mutations": 56,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "d35a66cf89662cc1a1d4f2d1c145e7d3bd3f221eda2960af499a0a4d5cf3b954",
+          "candidate_checks": {
+            "match": 13
+          },
+          "cpu_seconds": 0.24575600000000009
+        }
+      ]
+    },
+    {
+      "db_id": "bird/airline",
+      "source_sha256": "50308a01c2467df9370ce6ee45595c97af2a06b73e195f52444406d4cdad08a8",
+      "source_bytes": 122699776,
+      "positive_questions": 1,
+      "positive_candidates": 1,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 0,
+          "mutations": 354759,
+          "variant_orphans_pruned": 242750,
+          "variant_sha256": "a1038c06607b443436bdd8c8344f023fc9333058c555cceffcfb868cb16513f6",
+          "candidate_checks": {
+            "match": 1
+          },
+          "cpu_seconds": 0.9015039999999999
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 0,
+          "mutations": 14,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "f96c8ee431a142cc28f2efd0f3679784f851a0276ac174b52a945939b4ef1539",
+          "candidate_checks": {
+            "match": 1
+          },
+          "cpu_seconds": 0.7917989999999997
+        }
+      ]
+    },
+    {
+      "db_id": "bird/authors",
+      "source_sha256": "72f3c288aab05bcfdeae92dbb419e6d8468f63c7b36813b09ea1be2b9956b72f",
+      "source_bytes": 616001536,
+      "positive_questions": 3,
+      "positive_candidates": 9,
+      "attempts": [],
+      "skip_reason": "source exceeds variant size budget"
+    },
+    {
+      "db_id": "bird/bike_share_1",
+      "source_sha256": "3d6918cb16405c1a5f483182d5effbe00c6e07d14f950b1843ec28ad8991246b",
+      "source_bytes": 5209406464,
+      "positive_questions": 4,
+      "positive_candidates": 11,
+      "attempts": [],
+      "skip_reason": "source exceeds variant size budget"
+    },
+    {
+      "db_id": "bird/cs_semester",
+      "source_sha256": "c6b199692b7169678682ad9e327762d0a0cafff1ac8f3d61505c7b2fed28b5eb",
+      "source_bytes": 36864,
+      "positive_questions": 4,
+      "positive_candidates": 13,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 8,
+          "mutations": 93,
+          "variant_orphans_pruned": 60,
+          "variant_sha256": "e95acb425bccc90d97e45876c8106c161579dbb271dd52babdc097fd02762915",
+          "candidate_checks": {
+            "match": 13
+          },
+          "cpu_seconds": 0.01741400000000004
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 8,
+          "mutations": 16,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "248190885383861098455c9377aecc3093ee9267767f88f165497a4dce574080",
+          "candidate_checks": {
+            "match": 12,
+            "difference": 1
+          },
+          "cpu_seconds": 0.017039999999999722
+        }
+      ]
+    },
+    {
+      "db_id": "bird/donor",
+      "source_sha256": "b7012d018662e149011e4e010563ecfe7d2a7472ab2d29524fea886f81a97e35",
+      "source_bytes": 4497768448,
+      "positive_questions": 2,
+      "positive_candidates": 7,
+      "attempts": [],
+      "skip_reason": "source exceeds variant size budget"
+    },
+    {
+      "db_id": "bird/music_tracker",
+      "source_sha256": "7c2444428e987218e2ce0655e489448dac95cec1225ba965183f09961034038f",
+      "source_bytes": 15204352,
+      "positive_questions": 2,
+      "positive_candidates": 5,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 0,
+          "mutations": 118500,
+          "variant_orphans_pruned": 16807,
+          "variant_sha256": "840eb93ce873a98ef4808dfc1952920e6706fc523c8bde85ee0957920575d4f0",
+          "candidate_checks": {
+            "match": 5
+          },
+          "cpu_seconds": 0.17064699999999977
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 0,
+          "mutations": 6,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "41227d8b59ad8bef90c12ab2945fcec9c8582ef3fe7fc8fd454688e483b666ca",
+          "candidate_checks": {
+            "match": 5
+          },
+          "cpu_seconds": 0.1661999999999999
+        }
+      ]
+    },
+    {
+      "db_id": "bird/sales",
+      "source_sha256": "632673acfed3a90241f8992324755fdd5304d282fe26a97db551bab7dfafce8a",
+      "source_bytes": 130338816,
+      "positive_questions": 6,
+      "positive_candidates": 30,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 295041,
+          "mutations": 3220232,
+          "variant_orphans_pruned": 2783219,
+          "variant_sha256": "421109e6c9e8c99368401da164085fd065030236f017bddfcdca7186345111f6",
+          "candidate_checks": {
+            "match": 30
+          },
+          "cpu_seconds": 6.578674
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 295041,
+          "mutations": 9,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "c524464bfb2db0caea839d411acc3c7c57a13ce973426caa3e21f736fc788c7e",
+          "candidate_checks": {
+            "match": 28,
+            "difference": 2
+          },
+          "cpu_seconds": 10.672868
+        }
+      ]
+    },
+    {
+      "db_id": "bird/shipping",
+      "source_sha256": "a6b4af6401c43aeb7f678ba18e3ebc5ba8708d4a98674be6095e3d9863f4f259",
+      "source_bytes": 131072,
+      "positive_questions": 3,
+      "positive_candidates": 9,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 0,
+          "mutations": 841,
+          "variant_orphans_pruned": 433,
+          "variant_sha256": "17f3d2c85ff82c6547a59329a488e3267b77b4eaeca5a2e1f0a3713847d118a2",
+          "candidate_checks": {
+            "match": 9
+          },
+          "cpu_seconds": 0.015601000000000198
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 0,
+          "mutations": 20,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "d4726f38744b3675b92bc81d23a5684a15870a4ed7dcf12e14cead4004b28287",
+          "candidate_checks": {
+            "match": 9
+          },
+          "cpu_seconds": 0.0153839999999974
+        }
+      ]
+    },
+    {
+      "db_id": "bird/shooting",
+      "source_sha256": "9d96c60a9ef532f6c02b942ac5691eda753937324ddedd2dae7a131185cae82b",
+      "source_bytes": 180224,
+      "positive_questions": 1,
+      "positive_candidates": 2,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 0,
+          "mutations": 405,
+          "variant_orphans_pruned": 161,
+          "variant_sha256": "5f71340a0e209cae1247d9352047d2ce2d65a5ae8df789fda267be9efbd7099b",
+          "candidate_checks": {
+            "match": 2
+          },
+          "cpu_seconds": 0.004122999999999877
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 0,
+          "mutations": 12,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "6f837407d810d47d8d604350385b9b7645a73370c9630776a239ed1e0871cc43",
+          "candidate_checks": {
+            "match": 2
+          },
+          "cpu_seconds": 0.004072000000000742
+        }
+      ]
+    },
+    {
+      "db_id": "bird/simpson_episodes",
+      "source_sha256": "777172b55c622b0106dc4e0a03a1c1af61a0413d0a358f40e6210b8f0ca64f4d",
+      "source_bytes": 753664,
+      "positive_questions": 2,
+      "positive_candidates": 5,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 2,
+          "mutations": 2772,
+          "variant_orphans_pruned": 1904,
+          "variant_sha256": "f9e58b5c8dae6625025fc6934685c0d83119528084a2ddb0dbe0f1068ce47f02",
+          "candidate_checks": {
+            "match": 5
+          },
+          "cpu_seconds": 0.015373000000000303
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 2,
+          "mutations": 16,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "e07065ae54dcde4e1e060043bd2fdc753d9419c32a261115274c0b9aeb3ca5aa",
+          "candidate_checks": {
+            "match": 5
+          },
+          "cpu_seconds": 0.013968999999999454
+        }
+      ]
+    },
+    {
+      "db_id": "bird/university",
+      "source_sha256": "295afab81225bea2df72f5b779e4da0b6c5fb691ff8f7e9f448ed20e54555e18",
+      "source_bytes": 630784,
+      "positive_questions": 6,
+      "positive_candidates": 33,
+      "attempts": [
+        {
+          "rule": "slice",
+          "seed": 42,
+          "source_orphans_pruned": 0,
+          "mutations": 16019,
+          "variant_orphans_pruned": 15650,
+          "variant_sha256": "590be4ae09928c840ba279d61942adb0191b941fa3f8d263866bab8b63f86086",
+          "candidate_checks": {
+            "match": 33
+          },
+          "cpu_seconds": 0.05438999999999794
+        },
+        {
+          "rule": "edge_repeat",
+          "seed": 43,
+          "source_orphans_pruned": 0,
+          "mutations": 11,
+          "variant_orphans_pruned": 0,
+          "variant_sha256": "928074d656c5a9f653b96831886040f06c6b949c382a7c73b09be0780be5afdb",
+          "candidate_checks": {
+            "match": 33
+          },
+          "cpu_seconds": 0.045434000000000196
+        }
+      ]
+    }
+  ],
+  "demotions": [
+    {
+      "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:00874",
+      "candidate_index": 2,
+      "db_id": "bird/cs_semester",
+      "rule": "edge_repeat",
+      "seed": 43,
+      "reference_result_sha256": "eda821e57eb1304bf4f081fa959a8e2c0d97e6ca40d60eca1fad5296f2d15634",
+      "candidate_result_sha256": "213629ec8bf893b1ee4647487329175c88210a1b815e22413500f2a134fa6244",
+      "reference_rows": 1,
+      "candidate_rows": 1
+    },
+    {
+      "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:05417",
+      "candidate_index": 0,
+      "db_id": "bird/sales",
+      "rule": "edge_repeat",
+      "seed": 43,
+      "reference_result_sha256": "8e539743308e2e52cea0e4e9a399d78cce6c859d5c20295b16d567d95d699134",
+      "candidate_result_sha256": "224ccbb563c298134ed99e6707e4e0a6150671a8c76f48e00fa428f3f5884998",
+      "reference_rows": 21,
+      "candidate_rows": 22
+    },
+    {
+      "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:05417",
+      "candidate_index": 3,
+      "db_id": "bird/sales",
+      "rule": "edge_repeat",
+      "seed": 43,
+      "reference_result_sha256": "8e539743308e2e52cea0e4e9a399d78cce6c859d5c20295b16d567d95d699134",
+      "candidate_result_sha256": "224ccbb563c298134ed99e6707e4e0a6150671a8c76f48e00fa428f3f5884998",
+      "reference_rows": 21,
+      "candidate_rows": 22
+    }
+  ],
+  "cpu_seconds": 20.151494999999997,
+  "wall_seconds": 20.347433208007715
+}

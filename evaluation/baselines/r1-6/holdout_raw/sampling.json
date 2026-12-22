@@ -1,0 +1,41 @@
+{
+  "freeze_sha256": "9e69991ddf07caace82b034ac78198fa7160ca96a15edc141188d87c500ccdb8",
+  "sampling": {
+    "batch_offset": 16,
+    "batch_size": 8,
+    "generation": {
+      "do_sample": true,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "max_new_tokens": 256,
+      "num_beams": 1,
+      "num_return_sequences": 6,
+      "pad_token_id": 151643,
+      "repetition_penalty": 1.0,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0
+    },
+    "inputs_sha256": "293ad669b4eb49d22b2aa1117159308d7e2b6f6a1170e574ea0a294fe869c8fc",
+    "ordered_prompt_sha256": "731d6542b153620f7b78aa96e8cefaaac0a2081d839a85d4f2c8704e04280f94",
+    "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b",
+    "seed": 42,
+    "shared_worker_sha256": "d9377e368a2ebae73140eac063c6bda4f3307903a34ab48f522185864491992e",
+    "worker_sha256": "74219751beec3eb0ffd240bb5e845b149227fa34f133cff6c1bb357e1442863c"
+  },
+  "selected_start": {
+    "adapter": "training/runs/sft-42/adapter",
+    "adapter_config_sha256": "42b13bc0ef54355fafa0ef348422e9c1f9f80e9ced657abb928faa719782e0b3",
+    "adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5",
+    "model": "Qwen2.5-Coder-3B-Instruct",
+    "name": "sft-42",
+    "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+    "weights_sha256": {
+      "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+      "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+      "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+    }
+  }
+}

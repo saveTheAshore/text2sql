@@ -1,0 +1,6 @@
+2026-12-21T21:26:08+08:00
+Verified E1 adapter, 6,573 unique training rows, 1,644 effective updates and SwanLab
+2026-12-21T21:34:03+08:00
+spider 793 809 {'both_correct': 744, 'both_wrong': 174, 'regressed': 49, 'improved': 65}
+bird 197 210 {'both_correct': 160, 'both_wrong': 265, 'improved': 50, 'regressed': 37}
+2026-12-21T21:35:46+08:00

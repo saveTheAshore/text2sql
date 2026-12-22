@@ -1,0 +1,40 @@
+{
+  "active_per_10k_tokens": 16.59549045206116,
+  "active_per_gpu_hour": 82.6623489699079,
+  "batches": 29,
+  "candidate_status": {
+    "correct": 631,
+    "different_result": 239,
+    "execution_error": 7,
+    "length": 5,
+    "truncated": 3,
+    "validation_error": 127
+  },
+  "effective_updates": 28,
+  "empty_batches": 1,
+  "generated": 1012,
+  "generated_tokens": 45193,
+  "groups": {
+    "active": 75,
+    "all_correct": 103,
+    "all_wrong": 55,
+    "disputed_candidate": 20,
+    "reference_unavailable": 3
+  },
+  "initial": {
+    "active": 28,
+    "questions": 116,
+    "tokens": 20184
+  },
+  "refill": {
+    "active": 47,
+    "questions": 140,
+    "tokens": 25009
+  },
+  "refill_token_fraction": 0.5533821609541301,
+  "target_met_batches": 4,
+  "training_command_gpu_hours": 0.9739527777777778,
+  "training_command_gpu_hours_per_active_group": 0.012986037037037037,
+  "training_loop_gpu_hours": 0.9073054532638885,
+  "training_loop_gpu_hours_per_active_group": 0.012097406043518513
+}

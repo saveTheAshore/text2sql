@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "model": "Qwen2.5-Coder-3B-Instruct",
+  "group": "sft-42",
+  "adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5",
+  "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b",
+  "inputs_sha256": "149f821d80aee5c1e077e237174fcc292cc8bc61f1edd074ead59bd4ec519a45",
+  "ordered_inputs_sha256": "c2c2375a09a9af05054a3c4b1c124e8da8f86e9c6fa514b6f2c11c32f0271582",
+  "selection_seed": 42,
+  "questions": 128,
+  "candidates_per_question": 6,
+  "batch_size": 8,
+  "generation": {
+    "do_sample": true,
+    "num_beams": 1,
+    "num_return_sequences": 6,
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.0,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "pad_token_id": 151643,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0
+  },
+  "dtype": "bfloat16",
+  "device": "NVIDIA GeForce RTX 3090",
+  "cuda": "12.6",
+  "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "weights_sha256": {
+    "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+    "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+    "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+  },
+  "packages": {
+    "torch": "2.7.1",
+    "transformers": "4.53.3",
+    "peft": "0.16.0"
+  },
+  "worker_sha256": "d9377e368a2ebae73140eac063c6bda4f3307903a34ab48f522185864491992e",
+  "candidate_sha256": "2ee75f1cdfc4ec716ee7d41be5e20b46cd518f512c43bed0d953ede1a1d3c1e3",
+  "seconds": 233.13702580599988,
+  "peak_allocated": 11843797504
+}

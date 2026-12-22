@@ -1,0 +1,182 @@
+{"review_id": "blind-000", "verdict": "equivalent", "reason": "ATT_CLASS_ID is the class primary key. Repeating its join preserves the row multiplicity of the per-attribute request."}
+{"review_id": "blind-001", "verdict": "model_error", "reason": "Returns payment amount as well as name, and thresholds aggregated payments rather than individual amounts."}
+{"review_id": "blind-002", "verdict": "equivalent", "reason": "Frozen Episode has a unique earliest air_date for episode 1; Credit role and Person ID produce the intended performer for that episode."}
+{"review_id": "blind-003", "verdict": "unresolved", "reason": "Row-wise averages, averaging monthly aggregates, and dividing yearly total by 12 are different. The benchmark wording does not fix which monthly statistic is intended."}
+{"review_id": "blind-004", "verdict": "model_error", "reason": "All awards for Julia Roberts match the nomination on this database because she has only one award row. Omitting the Nominee predicate could return wins."}
+{"review_id": "blind-005", "verdict": "equivalent", "reason": "Looks up beverage category and returns product names."}
+{"review_id": "blind-006", "verdict": "model_error", "reason": "There are 1,005 NULL IBU records. Ascending SQLite order can choose an unmeasured beer and LIMIT 1 suppresses ties."}
+{"review_id": "blind-007", "verdict": "equivalent", "reason": "Joins product supplier and restricts country to Finland."}
+{"review_id": "blind-008", "verdict": "equivalent", "reason": "Filters indicator and year and returns the distinct country codes."}
+{"review_id": "blind-009", "verdict": "equivalent", "reason": "The exact award match in this snapshot is a nomination and returns the titled episode. The Reference SQL interprets this named event as that record."}
+{"review_id": "blind-010", "verdict": "model_error", "reason": "The exact stored condition literal is Otitis media, with uppercase O. This literal drops those records and lacks distinctness."}
+{"review_id": "blind-011", "verdict": "equivalent", "reason": "Frozen Episode has a unique earliest air_date for episode 1; Credit role and Person ID produce the intended performer for that episode."}
+{"review_id": "blind-012", "verdict": "model_error", "reason": "Uses price to rank coins, whereas the data has a dedicated cmc_rank field."}
+{"review_id": "blind-013", "verdict": "model_error", "reason": "Counts distinct roles and treats Nominated as a credit flag."}
+{"review_id": "blind-014", "verdict": "model_error", "reason": "Orders coin IDs and does not filter the requested trading date."}
+{"review_id": "blind-015", "verdict": "model_error", "reason": "Denominator counts distinct customers instead of orders in 1996."}
+{"review_id": "blind-016", "verdict": "equivalent", "reason": "Returns category name and description for the requested product."}
+{"review_id": "blind-017", "verdict": "equivalent", "reason": "Returns the set of language rows associated with Belize's country code."}
+{"review_id": "blind-018", "verdict": "model_error", "reason": "The country column is LifeExpectancy, not lifexp."}
+{"review_id": "blind-019", "verdict": "model_error", "reason": "Uses a greater-than comparison instead of exact depth."}
+{"review_id": "blind-020", "verdict": "model_error", "reason": "Returns all relation fields rather than the predicate class."}
+{"review_id": "blind-021", "verdict": "reference_error", "reason": "Whitestone has one player with four Most Valuable Player award records. The reference tests Houston instead, while the candidate uses a nonexistent exact MVP label."}
+{"review_id": "blind-022", "verdict": "model_error", "reason": "Procedures records use ISO dates, and the candidate's slash literal misses the requested procedure."}
+{"review_id": "blind-023", "verdict": "model_error", "reason": "Adds a GDP filter even though only presence of an indicator name and the year are specified."}
+{"review_id": "blind-024", "verdict": "model_error", "reason": "Selects methodology without returning the Series topic and accompanying description."}
+{"review_id": "blind-025", "verdict": "model_error", "reason": "Uses office email rather than employee email."}
+{"review_id": "blind-026", "verdict": "model_error", "reason": "The language table stores ca for Catalan, so the Catalan literal fails to select the language row."}
+{"review_id": "blind-027", "verdict": "model_error", "reason": "The country name field in the reference is ShortName. CountryCode returns an identifier rather than a requested name."}
+{"review_id": "blind-028", "verdict": "equivalent", "reason": "Returns country names with vital registration marked Yes."}
+{"review_id": "blind-029", "verdict": "equivalent", "reason": "Country table maps Belize to BLZ, so the direct code filter selects its languages."}
+{"review_id": "blind-030", "verdict": "equivalent", "reason": "Looks up name by product ID."}
+{"review_id": "blind-031", "verdict": "model_error", "reason": "Uses office email rather than employee email."}
+{"review_id": "blind-032", "verdict": "model_error", "reason": "Counts target payments instead of dividing target amount by total payment amount in 2004."}
+{"review_id": "blind-033", "verdict": "equivalent", "reason": "Sums order-line price times quantity with the specified customer and date."}
+{"review_id": "blind-034", "verdict": "model_error", "reason": "Players stores birthCity, not birthplace. The canonical award literal is Most Valuable Player."}
+{"review_id": "blind-035", "verdict": "model_error", "reason": "Returns sample IDs rather than object class IDs; transportation is not the exact class label."}
+{"review_id": "blind-036", "verdict": "equivalent", "reason": "Reads the stored occurrences for the word."}
+{"review_id": "blind-037", "verdict": "model_error", "reason": "USA describes the players' birth country in this question; this query substitutes an unsupported league predicate."}
+{"review_id": "blind-038", "verdict": "model_error", "reason": "Constrains both words to the same ID and omits gregorio."}
+{"review_id": "blind-039", "verdict": "model_error", "reason": "Region Europe does not identify Baltic Countries."}
+{"review_id": "blind-040", "verdict": "model_error", "reason": "All 11 credit rows for Park Dietz are true in this snapshot, but counting the person's credit records without checking credited would also count uncredited roles."}
+{"review_id": "blind-041", "verdict": "model_error", "reason": "Chooses four highest-ranked dates, without requiring fifth place."}
+{"review_id": "blind-042", "verdict": "equivalent", "reason": "Frozen Episode has a unique earliest air_date for episode 1; Credit role and Person ID produce the intended performer for that episode."}
+{"review_id": "blind-043", "verdict": "equivalent", "reason": "The join, label and year match the requested codes, preserving one indicator row per country even where two country rows use the same Alpha2Code."}
+{"review_id": "blind-044", "verdict": "equivalent", "reason": "Counts object classes."}
+{"review_id": "blind-045", "verdict": "model_error", "reason": "Uses category labels as description literals rather than the provided goods description."}
+{"review_id": "blind-046", "verdict": "model_error", "reason": "Adds circulating and total supply, double-counting circulating coins when included in total."}
+{"review_id": "blind-047", "verdict": "equivalent", "reason": "Returns the predicate via the relation's class ID and the ordered object pair."}
+{"review_id": "blind-048", "verdict": "equivalent", "reason": "Uses product's supplier ID to project contact name."}
+{"review_id": "blind-049", "verdict": "equivalent", "reason": "Filters individual payment amount and groups by customer name."}
+{"review_id": "blind-050", "verdict": "equivalent", "reason": "Reads stored occurrences for the word."}
+{"review_id": "blind-051", "verdict": "equivalent", "reason": "Email is only in employees, so the unqualified email with these two tables is unambiguous and correct."}
+{"review_id": "blind-052", "verdict": "equivalent", "reason": "Joins product supplier and restricts country to Finland."}
+{"review_id": "blind-053", "verdict": "equivalent", "reason": "Looks up beverage category and returns product names."}
+{"review_id": "blind-054", "verdict": "model_error", "reason": "The candidate equates winning with any game win, and can count award entries from the wrong season or league. The reference uses STL and NBA team seasons but also leaves award type unfiltered."}
+{"review_id": "blind-055", "verdict": "model_error", "reason": "Counts lexical rows rather than reading the stored occurrence count."}
+{"review_id": "blind-056", "verdict": "equivalent", "reason": "The region is stored as Baltic Countries, and the added Europe predicate matches the scope."}
+{"review_id": "blind-057", "verdict": "equivalent", "reason": "The class table has 300 class IDs and 300 distinct class labels. Counting named classes expresses the requested unit here."}
+{"review_id": "blind-058", "verdict": "model_error", "reason": "All 11 credit rows for Park Dietz are true in this snapshot, but counting the person's credit records without checking credited would also count uncredited roles."}
+{"review_id": "blind-059", "verdict": "equivalent", "reason": "Reads stored occurrences for the word."}
+{"review_id": "blind-060", "verdict": "equivalent", "reason": "One episode is titled Disciple in the corpus; there are two distinct matching keywords."}
+{"review_id": "blind-061", "verdict": "model_error", "reason": "There are 1,005 NULL IBU records. The ascending LIMIT 1 can pick an unmeasured beer and excludes possible ties."}
+{"review_id": "blind-062", "verdict": "unresolved", "reason": "The reason code occurs in several clinical tables. The question does not identify encounters or careplans, and independent semantic review is unavailable."}
+{"review_id": "blind-063", "verdict": "model_error", "reason": "IMG_REL exposes pred_class_id; pred_class is in PRED_CLASSES, so the query needs the lookup."}
+{"review_id": "blind-064", "verdict": "equivalent", "reason": "Sums the word counts of the two exact titles using a same-page join."}
+{"review_id": "blind-065", "verdict": "model_error", "reason": "Averages relation object identifiers rather than counts of objects per image."}
+{"review_id": "blind-066", "verdict": "model_error", "reason": "Uses a distinct or invalid draft year field for the join rather than joining draftYear to the team season."}
+{"review_id": "blind-067", "verdict": "model_error", "reason": "Uses MSRP rather than actual order line sale price."}
+{"review_id": "blind-068", "verdict": "model_error", "reason": "Arena alone does not identify the STL team and the query misses the winning award filter."}
+{"review_id": "blind-069", "verdict": "model_error", "reason": "Reads page-join rows with the human name Catal\u00e0. The language table stores the code ca and the total pages directly."}
+{"review_id": "blind-070", "verdict": "model_error", "reason": "Uses the unrelated ShipVia comparison instead of counting Madrid orders among all 1996 orders."}
+{"review_id": "blind-071", "verdict": "model_error", "reason": "Treats ale style as brewery name and inverts the requested proportion."}
+{"review_id": "blind-072", "verdict": "model_error", "reason": "Motorcycles is the productLine; filtering exact productName excludes the motorcycle products."}
+{"review_id": "blind-073", "verdict": "equivalent", "reason": "The exact award match in this snapshot is a nomination and returns the titled episode. The reference interprets the named event as that record."}
+{"review_id": "blind-074", "verdict": "model_error", "reason": "Omits the category name."}
+{"review_id": "blind-075", "verdict": "model_error", "reason": "Intersects languages across separate rows and adds official status and an unsupported region label."}
+{"review_id": "blind-076", "verdict": "equivalent", "reason": "Returns unique country names for complete vital registration."}
+{"review_id": "blind-077", "verdict": "model_error", "reason": "Filters arena and stint rather than specified team, NBA and winning award."}
+{"review_id": "blind-078", "verdict": "model_error", "reason": "Joins by the wrong draft date field instead of matching draft.draftYear to the team's 1998 season."}
+{"review_id": "blind-079", "verdict": "reference_error", "reason": "One Whitestone player won Most Valuable Player. This query filters a different award and counts appearances. The reference independently uses the wrong birthCity Houston and returns 0."}
+{"review_id": "blind-080", "verdict": "equivalent", "reason": "Returns patient of the most recent condition start for hypertension if stored description matches."}
+{"review_id": "blind-081", "verdict": "unresolved", "reason": "The reference lists language rows with duplicates across countries. The prompt asks for languages and leaves output multiplicity unclear."}
+{"review_id": "blind-082", "verdict": "model_error", "reason": "Projects a words field from word rows rather than the page word count."}
+{"review_id": "blind-083", "verdict": "model_error", "reason": "Reads order-line price and quantity from orders and uses unrelated customer/contact filters."}
+{"review_id": "blind-084", "verdict": "model_error", "reason": "Double joins language rows and weights countries by the number of language entries."}
+{"review_id": "blind-085", "verdict": "equivalent", "reason": "One episode is titled Disciple in the corpus; there are two distinct matching keywords."}
+{"review_id": "blind-086", "verdict": "equivalent", "reason": "Uses product's supplier ID to project contact name."}
+{"review_id": "blind-087", "verdict": "model_error", "reason": "Drops nonofficial languages used in Europe."}
+{"review_id": "blind-088", "verdict": "model_error", "reason": "Incorrectly joins salesperson IDs to office codes and ties employees to customers."}
+{"review_id": "blind-089", "verdict": "model_error", "reason": "Tests tag string equals 3 rather than counting tag elements."}
+{"review_id": "blind-090", "verdict": "model_error", "reason": "Computes average alcohol by volume rather than share of beers or styles."}
+{"review_id": "blind-091", "verdict": "model_error", "reason": "The schema has transport-related object labels, but no generic transportation row for the proposed lookup."}
+{"review_id": "blind-092", "verdict": "model_error", "reason": "The region is stored as Baltic Countries and the question does not restrict to official languages."}
+{"review_id": "blind-093", "verdict": "equivalent", "reason": "Reads stored occurrences for the word."}
+{"review_id": "blind-094", "verdict": "reference_error", "reason": "CountryCode PHL correctly identifies cities in the Philippines. The reference compares PHL to the city name and returns zero."}
+{"review_id": "blind-095", "verdict": "model_error", "reason": "Selects best Peercoin rank, not the date or dates when its rank equals five."}
+{"review_id": "blind-096", "verdict": "equivalent", "reason": "Returns the containing country's form of government for Manila."}
+{"review_id": "blind-097", "verdict": "model_error", "reason": "Uses maximum possible supply instead of total amount in existence."}
+{"review_id": "blind-098", "verdict": "model_error", "reason": "Extra product join repeats the same category details."}
+{"review_id": "blind-099", "verdict": "equivalent", "reason": "Reads page word count for the specified revision."}
+{"review_id": "blind-100", "verdict": "model_error", "reason": "Adds a series join with an unqualified shared indicator field, rather than directly joining Country to Indicators for that year and name."}
+{"review_id": "blind-101", "verdict": "model_error", "reason": "Selects the episode number rather than the titled episode requested by the reference interpretation."}
+{"review_id": "blind-102", "verdict": "model_error", "reason": "Pattern neither counts comma-separated tags correctly nor checks exact cardinality."}
+{"review_id": "blind-103", "verdict": "model_error", "reason": "Does not compute the difference of team winning rates between years."}
+{"review_id": "blind-104", "verdict": "model_error", "reason": "Treats fewest votes as lowest enjoyment and returns only one episode."}
+{"review_id": "blind-105", "verdict": "model_error", "reason": "Omits the request's 1998 filter."}
+{"review_id": "blind-106", "verdict": "unresolved", "reason": "Eleven distinct classes occur across 17 attributes. The question may ask for per-attribute classes or distinct class names. The reference uses 17 rows and a second independent review is unavailable."}
+{"review_id": "blind-107", "verdict": "model_error", "reason": "Counts matching titles rather than summing their word counts."}
+{"review_id": "blind-108", "verdict": "model_error", "reason": "Uses MSRP and productName, rather than actual line value for the motorcycles product line."}
+{"review_id": "blind-109", "verdict": "equivalent", "reason": "Joins team and draft rows by team ID and matching draftYear, and filters 1998, round 1, and pick 12."}
+{"review_id": "blind-110", "verdict": "model_error", "reason": "Confuses image ID with object sample IDs and omits filtering the requested image."}
+{"review_id": "blind-111", "verdict": "model_error", "reason": "Treats the customer as the product vendor and omits count."}
+{"review_id": "blind-112", "verdict": "model_error", "reason": "Uses unsupported contact and shipment criteria and omits check count."}
+{"review_id": "blind-113", "verdict": "equivalent", "reason": "Returns category name and description for the requested product."}
+{"review_id": "blind-114", "verdict": "model_error", "reason": "Uses unrelated credit-limit logic and omits dates and count."}
+{"review_id": "blind-115", "verdict": "equivalent", "reason": "There is one occurrence-count record for que gregorio, and it contains 8; the language join identifies that record and LIMIT 1 preserves it here."}
+{"review_id": "blind-116", "verdict": "model_error", "reason": "Uses intersection on unrelated franchise IDs and omits NBA winning award."}
+{"review_id": "blind-117", "verdict": "reference_error", "reason": "Four of the 152 orders in 1996 were from Madrid, approximately 2.63 percent. The frozen reference records NULL. The candidate also computes the wrong denominator and happens to earn positive reward."}
+{"review_id": "blind-118", "verdict": "model_error", "reason": "The river table's Sea field models the estuary; the proposed geo_river join does not implement it."}
+{"review_id": "blind-119", "verdict": "unresolved", "reason": "The query correctly lists the four checks, as the reference does, but omits the separately requested count. Compound output interpretation remains unresolved without independent review."}
+{"review_id": "blind-120", "verdict": "model_error", "reason": "Adds title, filters an actor's purported person role and omits nomination."}
+{"review_id": "blind-121", "verdict": "model_error", "reason": "Omits daily prices and uses the first eight available dates rather than the requested interval."}
+{"review_id": "blind-122", "verdict": "model_error", "reason": "Hypertension has code 38341003, not the proposed text literal."}
+{"review_id": "blind-123", "verdict": "model_error", "reason": "volume_24h is already the trading volume value used by the reference. Multiplying again by price changes the measure."}
+{"review_id": "blind-124", "verdict": "model_error", "reason": "The stored status is Nominee rather than Nominated."}
+{"review_id": "blind-125", "verdict": "equivalent", "reason": "Returns distinct customer names on payments above 50,000."}
+{"review_id": "blind-126", "verdict": "equivalent", "reason": "Reads stored occurrences for the word."}
+{"review_id": "blind-127", "verdict": "model_error", "reason": "Returns country names rather than years and uses latest indicator year rather than footnote years."}
+{"review_id": "blind-128", "verdict": "equivalent", "reason": "Looks up name by product ID."}
+{"review_id": "blind-129", "verdict": "model_error", "reason": "Returns a role instead of the person and uses unrelated award and episode conditions."}
+{"review_id": "blind-130", "verdict": "model_error", "reason": "References line price and quantity on orders instead of orderdetails."}
+{"review_id": "blind-131", "verdict": "equivalent", "reason": "Reads page word count for the specified revision."}
+{"review_id": "blind-132", "verdict": "reference_error", "reason": "Whitestone has one player with four Most Valuable Player award records. The reference tests Houston instead, while the candidate uses a nonexistent exact MVP label."}
+{"review_id": "blind-133", "verdict": "unresolved", "reason": "Returns episode ID for the exact named award while the reference returns title. The prompt does not make the requested identifier explicit."}
+{"review_id": "blind-134", "verdict": "equivalent", "reason": "Reads stored occurrences for the word."}
+{"review_id": "blind-135", "verdict": "model_error", "reason": "Uses a case-mismatched condition name and an extra prefix instead of the expected first and last names."}
+{"review_id": "blind-136", "verdict": "model_error", "reason": "Omits the Peercoin filter."}
+{"review_id": "blind-137", "verdict": "model_error", "reason": "The stored status is Nominee, not Y."}
+{"review_id": "blind-138", "verdict": "model_error", "reason": "Supplies year as part of the indicator title and omits the separate year predicate."}
+{"review_id": "blind-139", "verdict": "equivalent", "reason": "Sums reported word counts for the two exact titles."}
+{"review_id": "blind-140", "verdict": "unresolved", "reason": "Counts corpus occurrences by word rather than using page metadata. It may count a different token population; the question leaves this unresolved."}
+{"review_id": "blind-141", "verdict": "unresolved", "reason": "Returns a description via the encounter date, consistent on this snapshot, but the requested procedure date and patient prefix are not enforced. Distinguishing an intentional date interpretation needs another reviewer."}
+{"review_id": "blind-142", "verdict": "equivalent", "reason": "Reads stored occurrences for the word."}
+{"review_id": "blind-143", "verdict": "unresolved", "reason": "Reference also retains duplicate language rows across countries. The prompt leaves deduplication unclear and no independent review is available."}
+{"review_id": "blind-144", "verdict": "equivalent", "reason": "Uses river.Sea and matches the identified sea by exact depth, consistent with the declared geography."}
+{"review_id": "blind-145", "verdict": "model_error", "reason": "Uses the name Catal\u00e0 rather than the stored language code ca."}
+{"review_id": "blind-146", "verdict": "model_error", "reason": "Tests region Europe rather than continent."}
+{"review_id": "blind-147", "verdict": "model_error", "reason": "Adds payment amounts to the requested names."}
+{"review_id": "blind-148", "verdict": "model_error", "reason": "Averages object sample IDs rather than object counts per image."}
+{"review_id": "blind-149", "verdict": "model_error", "reason": "Reads word-level values, using substring title matching instead of summing page word counts for the exact titles."}
+{"review_id": "blind-150", "verdict": "model_error", "reason": "Adds an official-language restriction that excludes the countries where Arabic is spoken without official status."}
+{"review_id": "blind-151", "verdict": "model_error", "reason": "Returns an office code rather than employeeNumber and filters the nonmatching country label United States rather than USA."}
+{"review_id": "blind-152", "verdict": "model_error", "reason": "Filters an unrelated Director role and treats a name as a person identifier."}
+{"review_id": "blind-153", "verdict": "model_error", "reason": "Uses assumed country AW rather than resolving Alpha2Code 1A, and joins on countryname instead of verified country key."}
+{"review_id": "blind-154", "verdict": "equivalent", "reason": "Returns the class label for each associated attribute, matching the per-attribute scope."}
+{"review_id": "blind-155", "verdict": "model_error", "reason": "The candidate only lists names. The question explicitly requests the count as well and the reference returns both."}
+{"review_id": "blind-156", "verdict": "model_error", "reason": "Aruba's stored Alpha2Code-like country reference for Footnotes comes from the Country table, not a usable ARU country code in this query."}
+{"review_id": "blind-157", "verdict": "model_error", "reason": "Counts biword records rather than using stored occurrence values."}
+{"review_id": "blind-158", "verdict": "equivalent", "reason": "Averages life expectancy for all countries associated with Arabic."}
+{"review_id": "blind-159", "verdict": "model_error", "reason": "Reads order-line values from orders, and uses a slash date literal."}
+{"review_id": "blind-160", "verdict": "model_error", "reason": "IMG_REL exposes pred_class_id; pred_class is in PRED_CLASSES, so the query needs the lookup."}
+{"review_id": "blind-161", "verdict": "model_error", "reason": "Multiplies ABV by 52 without a stated conversion or volume calculation."}
+{"review_id": "blind-162", "verdict": "model_error", "reason": "Returns per-image counts without averaging."}
+{"review_id": "blind-163", "verdict": "model_error", "reason": "Misuses nested aggregates and lacks total 1996 order denominator."}
+{"review_id": "blind-164", "verdict": "model_error", "reason": "Uses an income group rather than South Asia and rows rather than countries."}
+{"review_id": "blind-165", "verdict": "model_error", "reason": "Does not filter specified footnote series and attaches unrelated indicator rows."}
+{"review_id": "blind-166", "verdict": "model_error", "reason": "Adds an unsupported procedure-description filter and uses encounter date."}
+{"review_id": "blind-167", "verdict": "equivalent", "reason": "There is one episode titled Disciple and the episode's two keyword rows have non-null labels."}
+{"review_id": "blind-168", "verdict": "model_error", "reason": "The stored credited flag is lowercase false and the question does not impose an extra crew-category criterion."}
+{"review_id": "blind-169", "verdict": "equivalent", "reason": "Looks up both words and returns recorded biword occurrence counts."}
+{"review_id": "blind-170", "verdict": "equivalent", "reason": "Returns the class label for each associated attribute instance as requested, preserving repeated labels across attributes."}
+{"review_id": "blind-171", "verdict": "model_error", "reason": "Projects encounter description instead of procedure description and uses unverified date format."}
+{"review_id": "blind-172", "verdict": "equivalent", "reason": "Looks up name by product ID."}
+{"review_id": "blind-173", "verdict": "model_error", "reason": "The established river field is Sea, not EstuarySea."}
+{"review_id": "blind-174", "verdict": "model_error", "reason": "Hypertension has code 38341003, not 2388."}
+{"review_id": "blind-175", "verdict": "model_error", "reason": "Filters names beginning Plane, rather than Planes product line and counting orders."}
+{"review_id": "blind-176", "verdict": "equivalent", "reason": "Returns footnote years linked to Aruba and the requested series."}
+{"review_id": "blind-177", "verdict": "model_error", "reason": "The country name needed here is ShortName, not countryname."}
+{"review_id": "blind-178", "verdict": "model_error", "reason": "Subtracts inside the year predicate and uses a different country literal."}
+{"review_id": "blind-179", "verdict": "equivalent", "reason": "There is one episode titled Disciple and the episode's two keyword rows have non-null labels."}
+{"review_id": "blind-180", "verdict": "model_error", "reason": "Hypertension has code 38341003, not HTN."}
+{"review_id": "blind-181", "verdict": "equivalent", "reason": "Returns the containing country's form of government for Manila."}

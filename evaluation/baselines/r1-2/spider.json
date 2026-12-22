@@ -1,0 +1,712 @@
+{
+  "blind_audit": {
+    "absolute_advantage_by_reward_verdict_sign": {
+      "reward_0_equivalent_zero": 0.0,
+      "reward_0_model_error_negative": 17.42490385800163,
+      "reward_0_model_error_zero": 0.0,
+      "reward_0_reference_error_zero": 0.0,
+      "reward_0_unresolved_negative": 0.8658754297607016,
+      "reward_0_unresolved_zero": 0.0,
+      "reward_1_equivalent_positive": 5.730951019489409,
+      "reward_1_equivalent_zero": 0.0,
+      "reward_1_model_error_positive": 1.3657754497567025,
+      "reward_1_model_error_zero": 0.0,
+      "reward_1_reference_error_positive": 0.9998000399920016,
+      "reward_1_unresolved_positive": 2.499500099980004,
+      "reward_1_unresolved_zero": 0.0
+    },
+    "audited_candidates": 100,
+    "counts_by_reward_verdict_sign": {
+      "reward_0_equivalent_zero": 2,
+      "reward_0_model_error_negative": 21,
+      "reward_0_model_error_zero": 20,
+      "reward_0_reference_error_zero": 2,
+      "reward_0_unresolved_negative": 1,
+      "reward_0_unresolved_zero": 4,
+      "reward_1_equivalent_positive": 6,
+      "reward_1_equivalent_zero": 32,
+      "reward_1_model_error_positive": 2,
+      "reward_1_model_error_zero": 3,
+      "reward_1_reference_error_positive": 2,
+      "reward_1_unresolved_positive": 3,
+      "reward_1_unresolved_zero": 2
+    },
+    "questions_with_confirmed_false_positive": 4
+  },
+  "halves": {
+    "diagnostic": {
+      "all": {
+        "all_correct_2": 35,
+        "all_correct_4": 29,
+        "all_correct_6": 24,
+        "all_wrong_2": 22,
+        "all_wrong_4": 12,
+        "all_wrong_6": 9,
+        "both_wrong_incomplete": 12,
+        "both_wrong_same_result": 6,
+        "execution_trigger": 4,
+        "mixed_2": 7,
+        "mixed_4": 23,
+        "mixed_6": 31,
+        "positive_candidates_2": 77,
+        "positive_candidates_4": 160,
+        "positive_candidates_6": 244,
+        "questions": 64,
+        "trigger_to_mixed_6": 1
+      },
+      "by_database": {
+        "spider/cre_Docs_and_Epenses": {
+          "all_correct_2": 4,
+          "all_correct_4": 4,
+          "all_correct_6": 3,
+          "mixed_6": 1,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 16,
+          "positive_candidates_6": 23,
+          "questions": 4
+        },
+        "spider/cre_Theme_park": {
+          "all_correct_2": 4,
+          "all_correct_4": 3,
+          "all_correct_6": 2,
+          "mixed_4": 1,
+          "mixed_6": 2,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 14,
+          "positive_candidates_6": 20,
+          "questions": 4
+        },
+        "spider/customers_campaigns_ecommerce": {
+          "all_correct_2": 3,
+          "all_correct_4": 2,
+          "all_correct_6": 1,
+          "mixed_2": 2,
+          "mixed_4": 3,
+          "mixed_6": 4,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 15,
+          "positive_candidates_6": 22,
+          "questions": 5
+        },
+        "spider/department_management": {
+          "all_correct_2": 3,
+          "all_correct_4": 3,
+          "all_correct_6": 3,
+          "all_wrong_2": 1,
+          "all_wrong_4": 1,
+          "all_wrong_6": 1,
+          "execution_trigger": 1,
+          "positive_candidates_2": 6,
+          "positive_candidates_4": 12,
+          "positive_candidates_6": 18,
+          "questions": 4,
+          "trigger_to_mixed_6": 0
+        },
+        "spider/game_injury": {
+          "all_correct_2": 3,
+          "all_correct_4": 1,
+          "all_correct_6": 1,
+          "all_wrong_2": 2,
+          "all_wrong_4": 1,
+          "all_wrong_6": 1,
+          "both_wrong_incomplete": 2,
+          "mixed_4": 3,
+          "mixed_6": 3,
+          "positive_candidates_2": 6,
+          "positive_candidates_4": 10,
+          "positive_candidates_6": 17,
+          "questions": 5
+        },
+        "spider/insurance_and_eClaims": {
+          "all_correct_2": 2,
+          "all_correct_4": 1,
+          "all_correct_6": 1,
+          "all_wrong_2": 1,
+          "both_wrong_same_result": 1,
+          "mixed_2": 1,
+          "mixed_4": 3,
+          "mixed_6": 3,
+          "positive_candidates_2": 5,
+          "positive_candidates_4": 11,
+          "positive_candidates_6": 18,
+          "questions": 4
+        },
+        "spider/local_govt_mdm": {
+          "all_wrong_2": 5,
+          "all_wrong_4": 3,
+          "all_wrong_6": 3,
+          "both_wrong_incomplete": 3,
+          "both_wrong_same_result": 1,
+          "execution_trigger": 1,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 0,
+          "positive_candidates_4": 2,
+          "positive_candidates_6": 3,
+          "questions": 5,
+          "trigger_to_mixed_6": 0
+        },
+        "spider/news_report": {
+          "all_correct_2": 3,
+          "all_correct_4": 2,
+          "all_correct_6": 2,
+          "all_wrong_2": 1,
+          "all_wrong_4": 1,
+          "both_wrong_incomplete": 1,
+          "mixed_4": 1,
+          "mixed_6": 2,
+          "positive_candidates_2": 6,
+          "positive_candidates_4": 10,
+          "positive_candidates_6": 17,
+          "questions": 4
+        },
+        "spider/party_host": {
+          "all_correct_2": 3,
+          "all_correct_4": 3,
+          "all_correct_6": 3,
+          "all_wrong_2": 1,
+          "all_wrong_4": 1,
+          "both_wrong_same_result": 1,
+          "mixed_2": 1,
+          "mixed_4": 1,
+          "mixed_6": 2,
+          "positive_candidates_2": 7,
+          "positive_candidates_4": 14,
+          "positive_candidates_6": 22,
+          "questions": 5
+        },
+        "spider/phone_1": {
+          "all_correct_2": 2,
+          "all_correct_4": 2,
+          "all_correct_6": 2,
+          "all_wrong_2": 2,
+          "all_wrong_4": 1,
+          "all_wrong_6": 1,
+          "both_wrong_incomplete": 2,
+          "mixed_2": 1,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 5,
+          "positive_candidates_4": 12,
+          "positive_candidates_6": 17,
+          "questions": 5
+        },
+        "spider/soccer_1": {
+          "all_correct_2": 1,
+          "all_correct_4": 1,
+          "all_correct_6": 1,
+          "all_wrong_2": 3,
+          "all_wrong_4": 3,
+          "all_wrong_6": 3,
+          "both_wrong_incomplete": 1,
+          "both_wrong_same_result": 1,
+          "execution_trigger": 1,
+          "positive_candidates_2": 2,
+          "positive_candidates_4": 4,
+          "positive_candidates_6": 6,
+          "questions": 4,
+          "trigger_to_mixed_6": 0
+        },
+        "spider/store_1": {
+          "all_correct_2": 1,
+          "all_correct_4": 1,
+          "all_correct_6": 1,
+          "all_wrong_2": 3,
+          "both_wrong_incomplete": 2,
+          "both_wrong_same_result": 1,
+          "mixed_2": 1,
+          "mixed_4": 4,
+          "mixed_6": 4,
+          "positive_candidates_2": 3,
+          "positive_candidates_4": 11,
+          "positive_candidates_6": 17,
+          "questions": 5
+        },
+        "spider/tracking_orders": {
+          "all_correct_2": 3,
+          "all_correct_4": 3,
+          "all_correct_6": 3,
+          "all_wrong_2": 1,
+          "both_wrong_incomplete": 1,
+          "mixed_2": 1,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 7,
+          "positive_candidates_4": 16,
+          "positive_candidates_6": 24,
+          "questions": 5
+        },
+        "spider/wine_1": {
+          "all_correct_2": 3,
+          "all_correct_4": 3,
+          "all_correct_6": 1,
+          "all_wrong_2": 2,
+          "all_wrong_4": 1,
+          "both_wrong_same_result": 1,
+          "execution_trigger": 1,
+          "mixed_4": 1,
+          "mixed_6": 4,
+          "positive_candidates_2": 6,
+          "positive_candidates_4": 13,
+          "positive_candidates_6": 20,
+          "questions": 5,
+          "trigger_to_mixed_6": 1
+        }
+      },
+      "by_difficulty": {
+        "basic": {
+          "all_correct_2": 10,
+          "all_correct_4": 9,
+          "all_correct_6": 7,
+          "all_wrong_2": 2,
+          "all_wrong_4": 1,
+          "both_wrong_same_result": 2,
+          "databases": 9,
+          "mixed_2": 1,
+          "mixed_4": 3,
+          "mixed_6": 6,
+          "positive_candidates_2": 21,
+          "positive_candidates_4": 42,
+          "positive_candidates_6": 63,
+          "questions": 13
+        },
+        "complex": {
+          "all_correct_2": 9,
+          "all_correct_4": 6,
+          "all_correct_6": 6,
+          "all_wrong_2": 9,
+          "all_wrong_4": 6,
+          "all_wrong_6": 5,
+          "both_wrong_incomplete": 5,
+          "both_wrong_same_result": 2,
+          "databases": 13,
+          "execution_trigger": 2,
+          "mixed_2": 2,
+          "mixed_4": 8,
+          "mixed_6": 9,
+          "positive_candidates_2": 20,
+          "positive_candidates_4": 40,
+          "positive_candidates_6": 67,
+          "questions": 20,
+          "trigger_to_mixed_6": 0
+        },
+        "intermediate": {
+          "all_correct_2": 16,
+          "all_correct_4": 14,
+          "all_correct_6": 11,
+          "all_wrong_2": 11,
+          "all_wrong_4": 5,
+          "all_wrong_6": 4,
+          "both_wrong_incomplete": 7,
+          "both_wrong_same_result": 2,
+          "databases": 14,
+          "execution_trigger": 2,
+          "mixed_2": 4,
+          "mixed_4": 12,
+          "mixed_6": 16,
+          "positive_candidates_2": 36,
+          "positive_candidates_4": 78,
+          "positive_candidates_6": 114,
+          "questions": 31,
+          "trigger_to_mixed_6": 1
+        }
+      },
+      "oracle": {
+        "generated_tokens": 8115,
+        "max_mixed_groups": 31,
+        "minimum_tokens_by_mixed_count": {
+          "7": 7349,
+          "8": 7131,
+          "9": 7029,
+          "10": 6956,
+          "11": 6887,
+          "12": 6840,
+          "13": 6799,
+          "14": 6761,
+          "15": 6740,
+          "16": 6725,
+          "17": 6736,
+          "18": 6771,
+          "19": 6807,
+          "20": 6862,
+          "21": 6936,
+          "22": 7023,
+          "23": 7114,
+          "24": 7223,
+          "25": 7337,
+          "26": 7454,
+          "27": 7585,
+          "28": 7720,
+          "29": 7862,
+          "30": 8115,
+          "31": 8463
+        },
+        "mixed_groups": 30,
+        "per_10000_tokens": 36.96857670979667
+      },
+      "target_from_fixed_and_random": 32.24675779880827
+    },
+    "holdout": {
+      "all": {
+        "all_correct_2": 50,
+        "all_correct_4": 45,
+        "all_correct_6": 42,
+        "all_wrong_2": 5,
+        "all_wrong_4": 3,
+        "all_wrong_6": 3,
+        "both_wrong_incomplete": 3,
+        "both_wrong_same_result": 2,
+        "mixed_2": 9,
+        "mixed_4": 16,
+        "mixed_6": 19,
+        "positive_candidates_2": 109,
+        "positive_candidates_4": 213,
+        "positive_candidates_6": 318,
+        "questions": 64
+      },
+      "by_database": {
+        "spider/aircraft": {
+          "all_correct_2": 3,
+          "all_correct_4": 3,
+          "all_correct_6": 3,
+          "mixed_2": 1,
+          "mixed_4": 1,
+          "mixed_6": 1,
+          "positive_candidates_2": 7,
+          "positive_candidates_4": 15,
+          "positive_candidates_6": 23,
+          "questions": 4
+        },
+        "spider/behavior_monitoring": {
+          "all_correct_2": 5,
+          "all_correct_4": 4,
+          "all_correct_6": 2,
+          "mixed_4": 1,
+          "mixed_6": 3,
+          "positive_candidates_2": 10,
+          "positive_candidates_4": 19,
+          "positive_candidates_6": 26,
+          "questions": 5
+        },
+        "spider/cre_Doc_Tracking_DB": {
+          "all_correct_2": 4,
+          "all_correct_4": 3,
+          "all_correct_6": 3,
+          "mixed_4": 1,
+          "mixed_6": 1,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 15,
+          "positive_candidates_6": 22,
+          "questions": 4
+        },
+        "spider/customers_card_transactions": {
+          "all_correct_2": 3,
+          "all_correct_4": 2,
+          "all_correct_6": 2,
+          "all_wrong_2": 2,
+          "all_wrong_4": 1,
+          "all_wrong_6": 1,
+          "both_wrong_incomplete": 2,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 6,
+          "positive_candidates_4": 12,
+          "positive_candidates_6": 19,
+          "questions": 5
+        },
+        "spider/election_representative": {
+          "all_correct_2": 4,
+          "all_correct_4": 4,
+          "all_correct_6": 4,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 16,
+          "positive_candidates_6": 24,
+          "questions": 4
+        },
+        "spider/flight_1": {
+          "all_correct_2": 4,
+          "all_correct_4": 4,
+          "all_correct_6": 4,
+          "mixed_2": 1,
+          "mixed_4": 1,
+          "mixed_6": 1,
+          "positive_candidates_2": 9,
+          "positive_candidates_4": 18,
+          "positive_candidates_6": 27,
+          "questions": 5
+        },
+        "spider/hr_1": {
+          "all_correct_2": 3,
+          "all_correct_4": 3,
+          "all_correct_6": 3,
+          "mixed_2": 2,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 15,
+          "positive_candidates_6": 23,
+          "questions": 5
+        },
+        "spider/inn_1": {
+          "all_correct_2": 3,
+          "all_correct_4": 3,
+          "all_correct_6": 3,
+          "mixed_2": 2,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 15,
+          "positive_candidates_6": 22,
+          "questions": 5
+        },
+        "spider/music_1": {
+          "all_correct_2": 2,
+          "all_correct_4": 2,
+          "all_correct_6": 2,
+          "all_wrong_2": 2,
+          "all_wrong_4": 1,
+          "all_wrong_6": 1,
+          "both_wrong_same_result": 2,
+          "mixed_2": 1,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 5,
+          "positive_candidates_4": 10,
+          "positive_candidates_6": 14,
+          "questions": 5
+        },
+        "spider/music_2": {
+          "all_correct_2": 5,
+          "all_correct_4": 5,
+          "all_correct_6": 4,
+          "mixed_6": 1,
+          "positive_candidates_2": 10,
+          "positive_candidates_4": 20,
+          "positive_candidates_6": 29,
+          "questions": 5
+        },
+        "spider/race_track": {
+          "all_correct_2": 4,
+          "all_correct_4": 4,
+          "all_correct_6": 4,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 16,
+          "positive_candidates_6": 24,
+          "questions": 4
+        },
+        "spider/roller_coaster": {
+          "all_correct_2": 4,
+          "all_correct_4": 4,
+          "all_correct_6": 4,
+          "all_wrong_2": 1,
+          "all_wrong_4": 1,
+          "all_wrong_6": 1,
+          "both_wrong_incomplete": 1,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 16,
+          "positive_candidates_6": 24,
+          "questions": 5
+        },
+        "spider/scientist_1": {
+          "all_correct_2": 4,
+          "all_correct_4": 2,
+          "all_correct_6": 2,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 8,
+          "positive_candidates_4": 14,
+          "positive_candidates_6": 22,
+          "questions": 4
+        },
+        "spider/voter_2": {
+          "all_correct_2": 2,
+          "all_correct_4": 2,
+          "all_correct_6": 2,
+          "mixed_2": 2,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 6,
+          "positive_candidates_4": 12,
+          "positive_candidates_6": 19,
+          "questions": 4
+        }
+      },
+      "by_difficulty": {
+        "basic": {
+          "all_correct_2": 9,
+          "all_correct_4": 9,
+          "all_correct_6": 9,
+          "databases": 6,
+          "mixed_2": 2,
+          "mixed_4": 2,
+          "mixed_6": 2,
+          "positive_candidates_2": 20,
+          "positive_candidates_4": 39,
+          "positive_candidates_6": 58,
+          "questions": 11
+        },
+        "complex": {
+          "all_correct_2": 13,
+          "all_correct_4": 11,
+          "all_correct_6": 10,
+          "all_wrong_2": 4,
+          "all_wrong_4": 3,
+          "all_wrong_6": 3,
+          "both_wrong_incomplete": 2,
+          "both_wrong_same_result": 2,
+          "databases": 11,
+          "mixed_2": 4,
+          "mixed_4": 7,
+          "mixed_6": 8,
+          "positive_candidates_2": 30,
+          "positive_candidates_4": 58,
+          "positive_candidates_6": 86,
+          "questions": 21
+        },
+        "intermediate": {
+          "all_correct_2": 28,
+          "all_correct_4": 25,
+          "all_correct_6": 23,
+          "all_wrong_2": 1,
+          "both_wrong_incomplete": 1,
+          "databases": 14,
+          "mixed_2": 3,
+          "mixed_4": 7,
+          "mixed_6": 9,
+          "positive_candidates_2": 59,
+          "positive_candidates_4": 116,
+          "positive_candidates_6": 174,
+          "questions": 32
+        }
+      },
+      "oracle": {
+        "generated_tokens": 5695,
+        "max_mixed_groups": 19,
+        "minimum_tokens_by_mixed_count": {
+          "9": 5073,
+          "10": 5017,
+          "11": 4971,
+          "12": 4930,
+          "13": 4978,
+          "14": 5057,
+          "15": 5153,
+          "16": 5262,
+          "17": 5388,
+          "18": 5535,
+          "19": 5695
+        },
+        "mixed_groups": 19,
+        "per_10000_tokens": 33.362598770851626
+      },
+      "target_from_fixed_and_random": 28.725314183123878
+    }
+  },
+  "inputs": {
+    "data/bird_train.lock.json": "4dc9496645460e0400e3d8e009caa5848a53835f79b34012fe217585b8933fed",
+    "docs/experiments/difficulty.md": "81f69a8baf64d041e7924c7a850b812353c3808ad2e6679bb1dcaec879048dbb",
+    "evaluation/baselines/pt3-2/manifest.json": "9c9f25bf07570754ba6659e5f98b1815907478f261afc4982823893379135db7",
+    "evaluation/baselines/pt3-3/diagnostic.json": "ac6a52c47370e4d097e7abc23be92a82ea61d4d9d47a10a6d0dc23393bde45e8",
+    "evaluation/baselines/pt3-3/holdout.json": "7fffc2d717bc1391044a14adaefd713d8adb7d64aa0ab20620e18532398acf45",
+    "posttrain/pt3.lock.json": "f90d72faf50db59f94fc95dfa009fa49ed528c5089f68d813af01c266d9f662d",
+    "posttrain/r1_spider.py": "d388c078addef857194eec42a6598b520b8f03b0cb3e4e19768f02b4d86ad5b3",
+    "posttrain/spider.lock.json": "f1a32284341bd197f425bcda7c1301647ea4c8c43322cafbe20b697f4e3b390d"
+  },
+  "ordering_exclusions": {
+    "by_database": {
+      "spider/aircraft": {
+        "matched_twice": 7
+      },
+      "spider/behavior_monitoring": {
+        "matched_twice": 14
+      },
+      "spider/cre_Doc_Tracking_DB": {
+        "matched_twice": 4
+      },
+      "spider/cre_Docs_and_Epenses": {
+        "matched_twice": 4
+      },
+      "spider/cre_Theme_park": {
+        "matched_twice": 5
+      },
+      "spider/customers_campaigns_ecommerce": {
+        "matched_twice": 2
+      },
+      "spider/customers_card_transactions": {
+        "matched_twice": 6
+      },
+      "spider/department_management": {
+        "matched_twice": 2
+      },
+      "spider/election_representative": {
+        "matched_twice": 5
+      },
+      "spider/flight_1": {
+        "matched_twice": 14
+      },
+      "spider/game_injury": {
+        "matched_twice": 3
+      },
+      "spider/hr_1": {
+        "matched_twice": 2
+      },
+      "spider/inn_1": {
+        "matched_twice": 9
+      },
+      "spider/insurance_and_eClaims": {
+        "matched_twice": 5
+      },
+      "spider/local_govt_mdm": {
+        "matched_twice": 2
+      },
+      "spider/music_1": {
+        "matched_twice": 17
+      },
+      "spider/news_report": {
+        "matched_twice": 6
+      },
+      "spider/party_host": {
+        "matched_twice": 5
+      },
+      "spider/phone_1": {
+        "matched_twice": 4
+      },
+      "spider/race_track": {
+        "matched_twice": 4
+      },
+      "spider/roller_coaster": {
+        "matched_twice": 5
+      },
+      "spider/scientist_1": {
+        "matched_twice": 4
+      },
+      "spider/soccer_1": {
+        "matched_twice": 2
+      },
+      "spider/store_1": {
+        "matched_twice": 15
+      },
+      "spider/tracking_orders": {
+        "matched_twice": 7
+      },
+      "spider/voter_2": {
+        "matched_twice": 3
+      },
+      "spider/wine_1": {
+        "matched_twice": 10
+      }
+    },
+    "by_difficulty": {
+      "basic": 68,
+      "complex": 7,
+      "intermediate": 91
+    },
+    "features": {
+      "limit": 117,
+      "order": 166
+    },
+    "questions": 166,
+    "replay": {
+      "matched_twice": 166
+    }
+  }
+}

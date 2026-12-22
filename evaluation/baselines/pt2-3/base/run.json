@@ -1,0 +1,37 @@
+{
+  "group": "base",
+  "adapter_sha256": null,
+  "inputs_sha256": "213009e952dd6cef85773196d035011a7e14c12f6f36f37f80f21636c7bf5a34",
+  "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "weights_sha256": {
+    "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+    "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39",
+    "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"
+  },
+  "tokens_sha256": "06895ed5888bd7857e0e128096eccdc26e9348e712263f22fcfcb701212bba09",
+  "batch_size": 32,
+  "decode": {
+    "do_sample": false,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.0,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "pad_token_id": 151643
+  },
+  "dtype": "bfloat16",
+  "device": "NVIDIA RTX A5000",
+  "packages": {
+    "torch": "2.7.1",
+    "transformers": "4.53.3",
+    "peft": "0.16.0"
+  },
+  "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b",
+  "worker_sha256": "8568406e21e9ce9265ecf8d6b610ff7f08272c4b4c6749bddfcce95c62e6bfca",
+  "load_seconds": 2.5939563559995804,
+  "generation_seconds": 148.62338824699964,
+  "peak_allocated": 9978382848
+}

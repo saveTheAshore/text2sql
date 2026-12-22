@@ -1,0 +1,466 @@
+{
+  "annotation_sha256": "abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520",
+  "archive_bytes": 8919543554,
+  "archive_sha256": "66e9e3115b59559554013aa3b124156249f30437a6b4e4f96de3d2dfb5ae8cbc",
+  "excluded_databases": {},
+  "excluded_rows": {
+    "duplicate_question": 13,
+    "duplicate_sql_in_database": 110,
+    "external_question_overlap": 3
+  },
+  "input_rows": 9428,
+  "license": "CC-BY-SA-4.0",
+  "reference_sets": {
+    "data/processed/bird.jsonl": "dd30d882e4b038b29b2e9b10f8e5ccc5602f43664c46bc2bc1fb2c9b71e2d94f",
+    "data/processed/spider.jsonl": "57e0a82ff7c4a084968b7505761317917adb031458d19de765ac00d5e9cfb5c3"
+  },
+  "seed": 42,
+  "snapshots": {
+    "address": {
+      "bytes": 26550272,
+      "path": "data/raw/bird/train/databases/address.sqlite",
+      "sha256": "cc75a98289fc6998bb0cc314306b92277f23c97000ef3f2bd0d8b220cb1e8771"
+    },
+    "airline": {
+      "bytes": 122699776,
+      "path": "data/raw/bird/train/databases/airline.sqlite",
+      "sha256": "50308a01c2467df9370ce6ee45595c97af2a06b73e195f52444406d4cdad08a8"
+    },
+    "app_store": {
+      "bytes": 18018304,
+      "path": "data/raw/bird/train/databases/app_store.sqlite",
+      "sha256": "5abf267faa3c2b25f1b23c0a82bca1ca7b65368b84b16be2a6e7228168a681ef"
+    },
+    "authors": {
+      "bytes": 616001536,
+      "path": "data/raw/bird/train/databases/authors.sqlite",
+      "sha256": "72f3c288aab05bcfdeae92dbb419e6d8468f63c7b36813b09ea1be2b9956b72f"
+    },
+    "beer_factory": {
+      "bytes": 991232,
+      "path": "data/raw/bird/train/databases/beer_factory.sqlite",
+      "sha256": "3cf815ded995e8bec52d59b4763f8229054556f171a4eeb7b53f86535b94bc19"
+    },
+    "bike_share_1": {
+      "bytes": 5209406464,
+      "path": "data/raw/bird/train/databases/bike_share_1.sqlite",
+      "sha256": "3d6918cb16405c1a5f483182d5effbe00c6e07d14f950b1843ec28ad8991246b"
+    },
+    "book_publishing_company": {
+      "bytes": 184320,
+      "path": "data/raw/bird/train/databases/book_publishing_company.sqlite",
+      "sha256": "b493a54214d7b224a6f2b9b22b0f651c98f0c345a91cdec10b94825d4d897f4d"
+    },
+    "books": {
+      "bytes": 4337664,
+      "path": "data/raw/bird/train/databases/books.sqlite",
+      "sha256": "8b34bb9752cb1550a622945e1b814b5978cd9435a00ab037c2758b552a7f856e"
+    },
+    "car_retails": {
+      "bytes": 487424,
+      "path": "data/raw/bird/train/databases/car_retails.sqlite",
+      "sha256": "a5c434b67cd62c8e35721dfb462405b8750fee684e9d005f79bcc23bacdb1bf5"
+    },
+    "cars": {
+      "bytes": 135168,
+      "path": "data/raw/bird/train/databases/cars.sqlite",
+      "sha256": "0338e4d6f3c7bb90748b6a1971c0d18f301166b77f2ca9984c197a0f20d7f67e"
+    },
+    "chicago_crime": {
+      "bytes": 66723840,
+      "path": "data/raw/bird/train/databases/chicago_crime.sqlite",
+      "sha256": "dfd081c54e79be5e980d16c8f0dd8403a82946073f2f061936fa18fb8ad69161"
+    },
+    "citeseer": {
+      "bytes": 7430144,
+      "path": "data/raw/bird/train/databases/citeseer.sqlite",
+      "sha256": "2590117d0545f92aec1651f1bc063bd5897755eaadfd56aaf0c105a81e616e32"
+    },
+    "codebase_comments": {
+      "bytes": 4497768448,
+      "path": "data/raw/bird/train/databases/codebase_comments.sqlite",
+      "sha256": "e4b25e8c72a79cc4142deab8c81c0c6bfd1294ae7014d518d55b7a3e8faff0a8"
+    },
+    "coinmarketcap": {
+      "bytes": 1508139008,
+      "path": "data/raw/bird/train/databases/coinmarketcap.sqlite",
+      "sha256": "ff179a460968f85bc7b0836a50d6c3dd3e5002be7990fb9e2bfa88213803a0f2"
+    },
+    "college_completion": {
+      "bytes": 71217152,
+      "path": "data/raw/bird/train/databases/college_completion.sqlite",
+      "sha256": "f60afb45836644ef4d6311882afd985e3d2320ee26a097fe5a706f880df6507e"
+    },
+    "computer_student": {
+      "bytes": 45056,
+      "path": "data/raw/bird/train/databases/computer_student.sqlite",
+      "sha256": "617669575dff24ed08efacf95e05bb53347f2d895f053faa2dcbcd047b27a513"
+    },
+    "cookbook": {
+      "bytes": 1220608,
+      "path": "data/raw/bird/train/databases/cookbook.sqlite",
+      "sha256": "bff5b9b84f633be89f7954eb4067e246f4ba7441ad4ffb33374ca8a8efe206da"
+    },
+    "craftbeer": {
+      "bytes": 442368,
+      "path": "data/raw/bird/train/databases/craftbeer.sqlite",
+      "sha256": "127bad8fbd45772d66f81aa3935e5b957eaeccce104ec3e933ff156efea168ea"
+    },
+    "cs_semester": {
+      "bytes": 36864,
+      "path": "data/raw/bird/train/databases/cs_semester.sqlite",
+      "sha256": "c6b199692b7169678682ad9e327762d0a0cafff1ac8f3d61505c7b2fed28b5eb"
+    },
+    "disney": {
+      "bytes": 258048,
+      "path": "data/raw/bird/train/databases/disney.sqlite",
+      "sha256": "0356fc508607fa20da3c94dc785705f05a4b8a9455bb4ac02fb1271fe3bd5c25"
+    },
+    "donor": {
+      "bytes": 4497768448,
+      "path": "data/raw/bird/train/databases/donor.sqlite",
+      "sha256": "b7012d018662e149011e4e010563ecfe7d2a7472ab2d29524fea886f81a97e35"
+    },
+    "european_football_1": {
+      "bytes": 11907072,
+      "path": "data/raw/bird/train/databases/european_football_1.sqlite",
+      "sha256": "1a7c2e8e0868a3c61f0cf6dc936483b31e05d86226400273280a5975c5fc99d5"
+    },
+    "food_inspection": {
+      "bytes": 5021696,
+      "path": "data/raw/bird/train/databases/food_inspection.sqlite",
+      "sha256": "c76a6576ba7fe150e12b64a9eefa0ad418b10449f771f91830a87319e34f64c1"
+    },
+    "food_inspection_2": {
+      "bytes": 216940544,
+      "path": "data/raw/bird/train/databases/food_inspection_2.sqlite",
+      "sha256": "f07515ff7c40c1944b35858fee8a5b6c19a6df2a46699fff853b1ce29299df65"
+    },
+    "genes": {
+      "bytes": 1527808,
+      "path": "data/raw/bird/train/databases/genes.sqlite",
+      "sha256": "726f142a9281a90cb36a6969b08be51d03a7ba2a58d30dfa02bdb766993fe6b5"
+    },
+    "hockey": {
+      "bytes": 6893568,
+      "path": "data/raw/bird/train/databases/hockey.sqlite",
+      "sha256": "2987cba3921e2544fcd4603eccf5ff97b17f63103d8feb6fb908d55eb5bd9ba2"
+    },
+    "human_resources": {
+      "bytes": 28672,
+      "path": "data/raw/bird/train/databases/human_resources.sqlite",
+      "sha256": "9cc6021a63b07908765954f922f86c4f335706a54b956e7c401f8f0c23aaa6f2"
+    },
+    "ice_hockey_draft": {
+      "bytes": 1028096,
+      "path": "data/raw/bird/train/databases/ice_hockey_draft.sqlite",
+      "sha256": "4b297d4b7f8c0ff3b751a4017c4d2355aa8eeb11159cf258600995a56f53bf18"
+    },
+    "image_and_language": {
+      "bytes": 138891264,
+      "path": "data/raw/bird/train/databases/image_and_language.sqlite",
+      "sha256": "e2fde5486e977b4fde2097bbfbb789be5950753872a3707956b946c92080d0f1"
+    },
+    "language_corpus": {
+      "bytes": 2383298560,
+      "path": "data/raw/bird/train/databases/language_corpus.sqlite",
+      "sha256": "826e913eb22387a8b4a59da8ba6e7e539ea0d288565b2da5b0ec708baffb7d15"
+    },
+    "law_episode": {
+      "bytes": 548864,
+      "path": "data/raw/bird/train/databases/law_episode.sqlite",
+      "sha256": "164ae73150ba2f081931fcca583aafc51f319c239eab3e0005ac1a08e6f95fc7"
+    },
+    "legislator": {
+      "bytes": 3485696,
+      "path": "data/raw/bird/train/databases/legislator.sqlite",
+      "sha256": "7fb0b945de2e21967c6f857325a42c727ef486e9f283520e2337c2ff08efdf4c"
+    },
+    "mental_health_survey": {
+      "bytes": 18276352,
+      "path": "data/raw/bird/train/databases/mental_health_survey.sqlite",
+      "sha256": "677194717340a10ed4ec490297d695b6bb7614e928bedc81d4753bb13d47433c"
+    },
+    "menu": {
+      "bytes": 272371712,
+      "path": "data/raw/bird/train/databases/menu.sqlite",
+      "sha256": "d38ef4f6982d34a536bb169e4af9b31f6b97d3959048f4fc1bdd5f9e15462d08"
+    },
+    "mondial_geo": {
+      "bytes": 2113536,
+      "path": "data/raw/bird/train/databases/mondial_geo.sqlite",
+      "sha256": "02e71c23c27973be373e0c110600b4f12c77904c7594f3e345310511fe8b8d63"
+    },
+    "movie": {
+      "bytes": 1568768,
+      "path": "data/raw/bird/train/databases/movie.sqlite",
+      "sha256": "4d87ad371470f07af926e4bbca2784aed9a643935dd6e6a00d8009aad1816547"
+    },
+    "movie_3": {
+      "bytes": 6356992,
+      "path": "data/raw/bird/train/databases/movie_3.sqlite",
+      "sha256": "af79f59f94e64e43fb0bb6a8fdc6e6d3a2017aec9dfcb5519bc840d16e01871f"
+    },
+    "movie_platform": {
+      "bytes": 4311130112,
+      "path": "data/raw/bird/train/databases/movie_platform.sqlite",
+      "sha256": "cd03bfa8c12445c40f46dcd69811d02fa3df917fbe54f4d886ac0f149c4004a9"
+    },
+    "movielens": {
+      "bytes": 85786624,
+      "path": "data/raw/bird/train/databases/movielens.sqlite",
+      "sha256": "7c0f4f556f28e787eef6ed52ad2745f05124302c9405a977643ceb5f190ee431"
+    },
+    "movies_4": {
+      "bytes": 13070336,
+      "path": "data/raw/bird/train/databases/movies_4.sqlite",
+      "sha256": "65bdaa5265e5d84fc97cc22eb977bff86755c7d07f2f607d7bb3d9e36046afcd"
+    },
+    "music_platform_2": {
+      "bytes": 1554345984,
+      "path": "data/raw/bird/train/databases/music_platform_2.sqlite",
+      "sha256": "5267beadeb3928665704da6b5f265400b4821988404666ce337b35203a8f9a09"
+    },
+    "music_tracker": {
+      "bytes": 15204352,
+      "path": "data/raw/bird/train/databases/music_tracker.sqlite",
+      "sha256": "7c2444428e987218e2ce0655e489448dac95cec1225ba965183f09961034038f"
+    },
+    "olympics": {
+      "bytes": 18145280,
+      "path": "data/raw/bird/train/databases/olympics.sqlite",
+      "sha256": "c34a94838914a78f62c2989b729907aa9f58cd45b93567ab211a8a840957e074"
+    },
+    "professional_basketball": {
+      "bytes": 6668288,
+      "path": "data/raw/bird/train/databases/professional_basketball.sqlite",
+      "sha256": "11bc18807f9209e4fae852695907c77961a208639e25b59def05802c9f0b8839"
+    },
+    "public_review_platform": {
+      "bytes": 65339392,
+      "path": "data/raw/bird/train/databases/public_review_platform.sqlite",
+      "sha256": "d87fa4bbcb2d5daec149330d5c47378b2c669222e616bfe2c04cc3624e7ad4ba"
+    },
+    "regional_sales": {
+      "bytes": 2277376,
+      "path": "data/raw/bird/train/databases/regional_sales.sqlite",
+      "sha256": "9820888505c30dfd913738265ddb9150bf1c33a93e1b236313964ada98423a0c"
+    },
+    "restaurant": {
+      "bytes": 806912,
+      "path": "data/raw/bird/train/databases/restaurant.sqlite",
+      "sha256": "39dbaf39bf244e1062e50d3be9dfd952320bd12e8471a58ae93db6ff83d57504"
+    },
+    "retail_complains": {
+      "bytes": 25133056,
+      "path": "data/raw/bird/train/databases/retail_complains.sqlite",
+      "sha256": "03dce545a321d5564f5ac1ccd123bd5948c90ef7b56253fea534e11235cbe8bc"
+    },
+    "retail_world": {
+      "bytes": 65536,
+      "path": "data/raw/bird/train/databases/retail_world.sqlite",
+      "sha256": "90ac33a038f95e9f2fae7ed4782b3bbe5e65ee94b7df5422915a745419f77d33"
+    },
+    "retails": {
+      "bytes": 1027735552,
+      "path": "data/raw/bird/train/databases/retails.sqlite",
+      "sha256": "2021fa97598a34216fbdbe604817c7d5bfdb15819da55aabdbd68ab04e4e3d78"
+    },
+    "sales": {
+      "bytes": 130338816,
+      "path": "data/raw/bird/train/databases/sales.sqlite",
+      "sha256": "632673acfed3a90241f8992324755fdd5304d282fe26a97db551bab7dfafce8a"
+    },
+    "sales_in_weather": {
+      "bytes": 464236544,
+      "path": "data/raw/bird/train/databases/sales_in_weather.sqlite",
+      "sha256": "470eb5d25cd281042ef3ced349c2a2fbd7a6c16122a037f5ca391d4bac8a8f89"
+    },
+    "shakespeare": {
+      "bytes": 12029952,
+      "path": "data/raw/bird/train/databases/shakespeare.sqlite",
+      "sha256": "c9557c1bafa039c420d8b87d5407f90d0a8c99f24f9129f9ea6b39024f0c788d"
+    },
+    "shipping": {
+      "bytes": 131072,
+      "path": "data/raw/bird/train/databases/shipping.sqlite",
+      "sha256": "a6b4af6401c43aeb7f678ba18e3ebc5ba8708d4a98674be6095e3d9863f4f259"
+    },
+    "shooting": {
+      "bytes": 180224,
+      "path": "data/raw/bird/train/databases/shooting.sqlite",
+      "sha256": "9d96c60a9ef532f6c02b942ac5691eda753937324ddedd2dae7a131185cae82b"
+    },
+    "simpson_episodes": {
+      "bytes": 753664,
+      "path": "data/raw/bird/train/databases/simpson_episodes.sqlite",
+      "sha256": "777172b55c622b0106dc4e0a03a1c1af61a0413d0a358f40e6210b8f0ca64f4d"
+    },
+    "soccer_2016": {
+      "bytes": 17170432,
+      "path": "data/raw/bird/train/databases/soccer_2016.sqlite",
+      "sha256": "84651eed21dbfae9f36a15697a5df81f3cb6ad78740f7301096e99dd7c4c06d5"
+    },
+    "social_media": {
+      "bytes": 69132288,
+      "path": "data/raw/bird/train/databases/social_media.sqlite",
+      "sha256": "5b085c690554b800656b847cd170411bf0a0e26840c106c3f0813b1107d4f78f"
+    },
+    "software_company": {
+      "bytes": 342118400,
+      "path": "data/raw/bird/train/databases/software_company.sqlite",
+      "sha256": "21b00d9d2b3bf20af55597c5e844223340ae35efb034797b34100681827e2ca2"
+    },
+    "student_loan": {
+      "bytes": 307200,
+      "path": "data/raw/bird/train/databases/student_loan.sqlite",
+      "sha256": "8dac8a8757e66599716907071ebdfb20bfd1d06b90d9cecc945dd5a040a0f3b6"
+    },
+    "superstore": {
+      "bytes": 6631424,
+      "path": "data/raw/bird/train/databases/superstore.sqlite",
+      "sha256": "6090a5d5214c49b4eb41ab793e87c370bf54973febe6a017d569c6d0c245ab77"
+    },
+    "synthea": {
+      "bytes": 38637568,
+      "path": "data/raw/bird/train/databases/synthea.sqlite",
+      "sha256": "7803821b0e4f7e88dfb89461d85d3c6e0e4cfe31a9c6fd979d07fa5b735bffd4"
+    },
+    "talkingdata": {
+      "bytes": 1903886336,
+      "path": "data/raw/bird/train/databases/talkingdata.sqlite",
+      "sha256": "a195526a8824c48ebdb1f0e5ddf5019d467a377022d52bda6b886936b09c1a50"
+    },
+    "trains": {
+      "bytes": 5070848,
+      "path": "data/raw/bird/train/databases/trains.sqlite",
+      "sha256": "5ff21e3769ac341aec4b58d8c3e2fc5215688958cc2c0a82132223eeb124d724"
+    },
+    "university": {
+      "bytes": 630784,
+      "path": "data/raw/bird/train/databases/university.sqlite",
+      "sha256": "295afab81225bea2df72f5b779e4da0b6c5fb691ff8f7e9f448ed20e54555e18"
+    },
+    "video_games": {
+      "bytes": 2547712,
+      "path": "data/raw/bird/train/databases/video_games.sqlite",
+      "sha256": "d45a2b2e9014c1bac97ab0a94ca71a3d17632f046e48e3766134d01f5e155641"
+    },
+    "works_cycles": {
+      "bytes": 114724864,
+      "path": "data/raw/bird/train/databases/works_cycles.sqlite",
+      "sha256": "5a5968b86a2de3cf521294eca7cdc54887830b765e8ca7ab0b103d0f1d7daf1b"
+    },
+    "world": {
+      "bytes": 253952,
+      "path": "data/raw/bird/train/databases/world.sqlite",
+      "sha256": "813faade795b875f6d46cf81d9651e2400524b414a407aa9d473aa9a8c142861"
+    },
+    "world_development_indicators": {
+      "bytes": 2451682304,
+      "path": "data/raw/bird/train/databases/world_development_indicators.sqlite",
+      "sha256": "363cacb7b42219c8bad1b4b7a092107f3b2466852bc47d1aab34d34cae040c0c"
+    }
+  },
+  "splits": {
+    "dev": {
+      "by_database": {
+        "bird/book_publishing_company": 73,
+        "bird/chicago_crime": 187,
+        "bird/food_inspection": 82,
+        "bird/food_inspection_2": 137,
+        "bird/genes": 23,
+        "bird/mental_health_survey": 50,
+        "bird/movielens": 98,
+        "bird/music_platform_2": 69,
+        "bird/olympics": 162,
+        "bird/public_review_platform": 380,
+        "bird/sales_in_weather": 78,
+        "bird/shakespeare": 110,
+        "bird/soccer_2016": 256,
+        "bird/software_company": 74
+      },
+      "meets_minimum": true,
+      "rows": 1779,
+      "sha256": "7a6c3abe35f4da421693eec4168df41b3c4a06bcbde6b3b8157c21c44088fd12"
+    },
+    "diagnostic": {
+      "by_database": {
+        "bird/address": 150,
+        "bird/airline": 92,
+        "bird/authors": 174,
+        "bird/bike_share_1": 113,
+        "bird/cs_semester": 110,
+        "bird/donor": 159,
+        "bird/music_tracker": 45,
+        "bird/retail_complains": 168,
+        "bird/sales": 105,
+        "bird/shipping": 106,
+        "bird/shooting": 28,
+        "bird/simpson_episodes": 208,
+        "bird/university": 143
+      },
+      "meets_minimum": true,
+      "rows": 1601,
+      "sha256": "44e3dc66faa36b930e49b008ffcf64bb61aec58ea3e633f360bcb33fd7b1268f"
+    },
+    "holdout": {
+      "by_database": {
+        "bird/car_retails": 126,
+        "bird/coinmarketcap": 48,
+        "bird/craftbeer": 6,
+        "bird/image_and_language": 137,
+        "bird/language_corpus": 130,
+        "bird/law_episode": 113,
+        "bird/legislator": 174,
+        "bird/mondial_geo": 291,
+        "bird/professional_basketball": 156,
+        "bird/retail_world": 359,
+        "bird/superstore": 116,
+        "bird/synthea": 185,
+        "bird/world": 97,
+        "bird/world_development_indicators": 156
+      },
+      "meets_minimum": true,
+      "rows": 2094,
+      "sha256": "a5ed5d599e41f060eb9ecf4ccc15ba02cc228385335017f57d18c70164b4b95c"
+    },
+    "train": {
+      "by_database": {
+        "bird/app_store": 63,
+        "bird/beer_factory": 129,
+        "bird/books": 192,
+        "bird/cars": 83,
+        "bird/citeseer": 19,
+        "bird/codebase_comments": 124,
+        "bird/college_completion": 76,
+        "bird/computer_student": 72,
+        "bird/cookbook": 65,
+        "bird/disney": 113,
+        "bird/european_football_1": 57,
+        "bird/hockey": 204,
+        "bird/human_resources": 58,
+        "bird/ice_hockey_draft": 84,
+        "bird/menu": 107,
+        "bird/movie": 46,
+        "bird/movie_3": 312,
+        "bird/movie_platform": 167,
+        "bird/movies_4": 158,
+        "bird/regional_sales": 163,
+        "bird/restaurant": 115,
+        "bird/retails": 242,
+        "bird/social_media": 76,
+        "bird/student_loan": 190,
+        "bird/talkingdata": 202,
+        "bird/trains": 39,
+        "bird/video_games": 199,
+        "bird/works_cycles": 473
+      },
+      "meets_minimum": true,
+      "rows": 3828,
+      "sha256": "9d43c9b5ba363ddd474b761fe1cc685cd5c645df93064d254315398b2f04b49e"
+    }
+  },
+  "url": "https://bird-bench.oss-cn-beijing.aliyuncs.com/train.zip",
+  "version": 1
+}

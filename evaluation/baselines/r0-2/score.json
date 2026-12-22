@@ -1,0 +1,3054 @@
+{
+  "spider/election": {
+    "audit": [
+      {
+        "hash": "91e83137286491929b153de2b36b41c4182bc98d12d562316537f8a66bdb7862",
+        "pruned": 3,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "accccc2ee38bb55d1cfeecf3b9b0f2ae6a7158731321b4086b3614e7b994cdb2",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1043,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "5986eca9c39925760408b0d45bb4c5df657c128f91949c77f23a34b2f386cbbb",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1044,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "95c6826e913a076daa32492576121c5fd0f00fefbd8da0184e37a295622c88d9",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 28672,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 344064,
+    "calls": {
+      "audit": 12,
+      "control": 208,
+      "held_pool": 24,
+      "original": 16,
+      "reference": 208
+    },
+    "pool": [
+      {
+        "hash": "6098a0014d097b8ae432d75c89d0d6189901a8d1327ffc8a0992b534a633f185",
+        "pruned": 2,
+        "rule": "thin",
+        "seed": 42,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "3717c58e621d448c20132f49d291f344aff9c53f2a418b27109fbab70d1f418c",
+        "pruned": 3,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "790ee5c8fefdec497495d53777061b4c46f05fb6c200562e97960f3b77d6c43c",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "21f63f39be3fe80f74e061e51eae40a22fc558f60e14cd2a8e2e99eff7e6d1b2",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "ced4d023d54b409f67151e85082de4ec9cc3970cec1b5118e892128148d3d4cc",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 46,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "debb6bcda412b39e101ed736627362f4b9865412aabc4bb65337ee0a408391df",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 47,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "4823f6b6cf7abb8c082924a784f52ae06948572c3fd692f52d9f7364acd5d434",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "da1687eb782b7aa50da45f718d935fd81a369d6c8e16bab7a5b5d980df557557",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 49,
+        "size": 28672,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:002734": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 0,
+            "hits": [
+              "ced4d023d54b409f67151e85082de4ec9cc3970cec1b5118e892128148d3d4cc",
+              "debb6bcda412b39e101ed736627362f4b9865412aabc4bb65337ee0a408391df",
+              "da1687eb782b7aa50da45f718d935fd81a369d6c8e16bab7a5b5d980df557557"
+            ],
+            "random": 0.6428571428571429,
+            "sql": "SELECT COUNT(\"county\".\"County_name\") FROM county",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "accccc2ee38bb55d1cfeecf3b9b0f2ae6a7158731321b4086b3614e7b994cdb2",
+                "5986eca9c39925760408b0d45bb4c5df657c128f91949c77f23a34b2f386cbbb"
+              ]
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "790ee5c8fefdec497495d53777061b4c46f05fb6c200562e97960f3b77d6c43c",
+              "21f63f39be3fe80f74e061e51eae40a22fc558f60e14cd2a8e2e99eff7e6d1b2",
+              "ced4d023d54b409f67151e85082de4ec9cc3970cec1b5118e892128148d3d4cc",
+              "debb6bcda412b39e101ed736627362f4b9865412aabc4bb65337ee0a408391df",
+              "4823f6b6cf7abb8c082924a784f52ae06948572c3fd692f52d9f7364acd5d434",
+              "da1687eb782b7aa50da45f718d935fd81a369d6c8e16bab7a5b5d980df557557"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(DISTINCT \"county\".\"County_name\") FROM county",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "accccc2ee38bb55d1cfeecf3b9b0f2ae6a7158731321b4086b3614e7b994cdb2",
+                "5986eca9c39925760408b0d45bb4c5df657c128f91949c77f23a34b2f386cbbb",
+                "95c6826e913a076daa32492576121c5fd0f00fefbd8da0184e37a295622c88d9"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002736": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002738": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(Population) FROM county",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(Population) FROM county",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002740": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(Population), MIN(Population) FROM county",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT AVG(Population), MIN(Population) FROM county",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002742": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002744": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002746": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002748": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002750": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(*) FROM party",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002752": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002754": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002756": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002758": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T2.Delegate, T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id = \"T2\".\"Election_ID\"",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T2.Delegate, T1.County_name FROM county AS T1 JOIN election AS T2 ON TRUE",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002760": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T2.Delegate FROM county AS T1 JOIN election AS T2 ON T1.County_id = \"T2\".\"Election_ID\" WHERE T1.Population < 100000",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T2.Delegate FROM county AS T1 JOIN election AS T2 ON TRUE WHERE T1.Population < 100000",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002762": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 0,
+            "hits": [
+              "790ee5c8fefdec497495d53777061b4c46f05fb6c200562e97960f3b77d6c43c",
+              "ced4d023d54b409f67151e85082de4ec9cc3970cec1b5118e892128148d3d4cc",
+              "debb6bcda412b39e101ed736627362f4b9865412aabc4bb65337ee0a408391df"
+            ],
+            "random": 0.6428571428571429,
+            "sql": "SELECT COUNT(*) FROM county AS T1 JOIN election AS T2 ON T1.County_id = T2.District WHERE T1.Population > 50000",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "5986eca9c39925760408b0d45bb4c5df657c128f91949c77f23a34b2f386cbbb",
+                "95c6826e913a076daa32492576121c5fd0f00fefbd8da0184e37a295622c88d9"
+              ]
+            }
+          },
+          {
+            "family": "join",
+            "sql": "SELECT COUNT(DISTINCT T2.Delegate) FROM county AS T1 JOIN election AS T2 ON T1.County_id = \"T2\".\"Election_ID\" WHERE T1.Population > 50000",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT COUNT(DISTINCT T2.Delegate) FROM county AS T1 JOIN election AS T2 ON TRUE WHERE T1.Population > 50000",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:002764": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T1.County_name FROM county AS T1 JOIN election AS T2 ON T1.County_id = \"T2\".\"Election_ID\" WHERE T2.Committee = \"Appropriations\"",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T1.County_name FROM county AS T1 JOIN election AS T2 ON TRUE WHERE T2.Committee = \"Appropriations\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  },
+  "spider/match_season": {
+    "audit": [
+      {
+        "hash": "b15f726c09c3397333cfcfa042aa60729bafee4598e37d46764a1d7683ffaa05",
+        "pruned": 7,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "676fd861439a4079c9c0240e624e68467aef0373d9e132b1fff16af4820b656a",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1043,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "9f19e7a3917f2b8aa2aa6dc2dff9469bb0dffca5f413e7645e7f72250a0be153",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1044,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "fb7fface7bd7c23b007033d9aed90d954f39262a01cea2f63cf1882091d96207",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 36864,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 442368,
+    "calls": {
+      "audit": 8,
+      "control": 208,
+      "held_pool": 16,
+      "original": 10,
+      "reference": 208
+    },
+    "pool": [
+      {
+        "hash": "f9da1d522d0966fe9f73b6c462bded0cee0754cc030e5ff33d78d8085ea16ae7",
+        "pruned": 10,
+        "rule": "thin",
+        "seed": 42,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "515bfdef817daa55df1c853f21f67b73673bdef276858a3db8ffab85029cd08b",
+        "pruned": 8,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "9fc15c13349c296e8a14d57ce1c185cfb540ab20383dbecfb9cdc3161d1b7844",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "6da981ef080ad29f68afcbd87d8bd75eddb809291058040d5c34327af70a0e15",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "eca915f264d3f061c40c8e496d97b096539342694e9822821b00205cfbbca277",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 46,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "ecac1e2398a1bb9eabfb3c57f2bdbd627cfc4f40d9bfa0d282113841a6501e46",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 47,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "b32d155556da892aa56e26c8f0cfbfee00ba3610ebecb97e2027486f434a15ab",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 36864,
+        "source_orphans": 0
+      },
+      {
+        "hash": "2deeaf4ac448cc5fb8abefe225e93e9a4b37261d175290c105980c4ca32692a1",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 49,
+        "size": 36864,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:001052": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "eca915f264d3f061c40c8e496d97b096539342694e9822821b00205cfbbca277",
+              "ecac1e2398a1bb9eabfb3c57f2bdbd627cfc4f40d9bfa0d282113841a6501e46",
+              "2deeaf4ac448cc5fb8abefe225e93e9a4b37261d175290c105980c4ca32692a1"
+            ],
+            "random": 0.6428571428571429,
+            "sql": "SELECT COUNT(\"country\".\"Country_name\") FROM country",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "676fd861439a4079c9c0240e624e68467aef0373d9e132b1fff16af4820b656a",
+                "9f19e7a3917f2b8aa2aa6dc2dff9469bb0dffca5f413e7645e7f72250a0be153"
+              ]
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "9fc15c13349c296e8a14d57ce1c185cfb540ab20383dbecfb9cdc3161d1b7844",
+              "6da981ef080ad29f68afcbd87d8bd75eddb809291058040d5c34327af70a0e15",
+              "eca915f264d3f061c40c8e496d97b096539342694e9822821b00205cfbbca277",
+              "ecac1e2398a1bb9eabfb3c57f2bdbd627cfc4f40d9bfa0d282113841a6501e46",
+              "b32d155556da892aa56e26c8f0cfbfee00ba3610ebecb97e2027486f434a15ab",
+              "2deeaf4ac448cc5fb8abefe225e93e9a4b37261d175290c105980c4ca32692a1"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(DISTINCT \"country\".\"Country_name\") FROM country",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "676fd861439a4079c9c0240e624e68467aef0373d9e132b1fff16af4820b656a",
+                "9f19e7a3917f2b8aa2aa6dc2dff9469bb0dffca5f413e7645e7f72250a0be153",
+                "fb7fface7bd7c23b007033d9aed90d954f39262a01cea2f63cf1882091d96207"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001054": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001056": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001058": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001060": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001062": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001064": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001066": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(*) FROM match_season",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001068": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001070": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001072": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T2.Season, T2.Player, T1.Country_name FROM country AS T1 JOIN match_season AS T2 ON TRUE",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001074": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T2.Player FROM country AS T1 JOIN match_season AS T2 ON TRUE WHERE T1.Country_name = \"Indonesia\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001076": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT DISTINCT T2.Position FROM country AS T1 JOIN match_season AS T2 ON TRUE WHERE T1.Capital = \"Dublin\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001078": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T1.Official_native_language FROM country AS T1 JOIN match_season AS T2 ON TRUE WHERE T2.College = \"Maryland\" OR T2.College = \"Duke\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001080": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(*) FROM country AS T1 JOIN match_season AS T2 ON T1.Country_id = T2.Country WHERE T2.Position = \"Defender\"",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT COUNT(DISTINCT T1.Official_native_language) FROM country AS T1 JOIN match_season AS T2 ON TRUE WHERE T2.Position = \"Defender\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001082": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T1.Season, T1.Player, T2.Name FROM match_season AS T1 JOIN team AS T2 ON TRUE",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  },
+  "spider/network_2": {
+    "audit": [
+      {
+        "hash": "39a788c162e8ec1a2872ffe57924ad28ea5b348c287a4d37376b381146473f0d",
+        "pruned": 1,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "8e555bb1ec96b729a09f7dd56ef19fc49ca5ba83fb49ea6056eb99fa3f5bfbf6",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1043,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "9c8dd3ef234b263daec11586afa5da1f2bfd30ce27637cff270d648a802e2246",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1044,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "e826e0dc67f555bac4f58377ce74ed247e671c6ae1e1cea9bc3535d2a8a5f3fa",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 16384,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 196608,
+    "calls": {
+      "audit": 40,
+      "control": 208,
+      "held_pool": 16,
+      "original": 26,
+      "reference": 208
+    },
+    "pool": [
+      {
+        "hash": "8ba8df9805f90c445c51c405ec76c20f5f1ddef8921e053b21ee77db6257e88c",
+        "pruned": 1,
+        "rule": "thin",
+        "seed": 42,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "3658ac3750381fcaeb0fb93f78284ac34071e55c028497a9e8cdae65020469f1",
+        "pruned": 2,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "0f75d0d75daedfbf86a6c38f7a56656dc9df76255d61f3cbeab63619af1c349f",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "e1bb7b9e81041f71666ee0b97f5ab87cb051045b8deb26a5a4122f8ffba527f0",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "172fc2f94e1927e49d7e4dd3fdc58b52abbe37ed3c7d1132899b2dd31f887cd1",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 46,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "a0296df70143ec20a605791d47b9adf18209f9596e8e8f6f821b4f3f42324c72",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 47,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "6465237f60229ce277a0c95bc63bcc4c0efbffeb4078e628da6b2c92938d40e5",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 16384,
+        "source_orphans": 0
+      },
+      {
+        "hash": "1464e6052b0652ca0ed4733a286af66b6dcc61cb9fa7f08f73583fe15e41c0a7",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 49,
+        "size": 16384,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:004398": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(*) FROM Person AS T1 JOIN PersonFriend AS T2 ON T1.name = T2.name WHERE T1.name = 'Dan'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "join",
+            "sql": "SELECT COUNT(T2.friend) FROM Person AS T1 JOIN PersonFriend AS T2 ON TRUE WHERE T1.name = 'Dan'",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004400": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"Person\".\"age\") FROM Person WHERE gender = 'female'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"Person\".\"age\") FROM Person WHERE gender = 'female'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004402": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(age) FROM Person",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(age) FROM Person",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004404": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "0f75d0d75daedfbf86a6c38f7a56656dc9df76255d61f3cbeab63619af1c349f",
+              "e1bb7b9e81041f71666ee0b97f5ab87cb051045b8deb26a5a4122f8ffba527f0",
+              "172fc2f94e1927e49d7e4dd3fdc58b52abbe37ed3c7d1132899b2dd31f887cd1",
+              "a0296df70143ec20a605791d47b9adf18209f9596e8e8f6f821b4f3f42324c72",
+              "6465237f60229ce277a0c95bc63bcc4c0efbffeb4078e628da6b2c92938d40e5",
+              "1464e6052b0652ca0ed4733a286af66b6dcc61cb9fa7f08f73583fe15e41c0a7"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(*) FROM Person",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "8e555bb1ec96b729a09f7dd56ef19fc49ca5ba83fb49ea6056eb99fa3f5bfbf6",
+                "9c8dd3ef234b263daec11586afa5da1f2bfd30ce27637cff270d648a802e2246",
+                "e826e0dc67f555bac4f58377ce74ed247e671c6ae1e1cea9bc3535d2a8a5f3fa"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004406": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(*) FROM Person",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004408": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT name FROM Person WHERE age = (SELECT MIN(age) FROM person)",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT name FROM Person WHERE age = (SELECT AVG(age) FROM person)",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004410": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT name FROM Person WHERE job = 'student' AND age = (SELECT MIN(age) FROM person WHERE job = 'student')",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT name FROM Person WHERE job = 'student' AND age = (SELECT AVG(age) FROM person WHERE job = 'student')",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004412": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT name FROM Person WHERE gender = 'male' AND age = (SELECT MAX(age) FROM person WHERE gender = 'male')",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT name FROM Person WHERE gender = 'male' AND age = (SELECT AVG(age) FROM person WHERE gender = 'male')",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004414": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004416": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004418": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"Person\".\"age\") FROM Person WHERE age > 30 AND job = 'engineer'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"Person\".\"age\") FROM Person WHERE age > 30 AND job = 'engineer'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004420": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(age), gender FROM Person GROUP BY gender",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(age), gender FROM Person GROUP BY gender",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004422": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(age), job FROM Person GROUP BY job",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(age), job FROM Person GROUP BY job",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004424": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 0,
+            "hits": [
+              "e1bb7b9e81041f71666ee0b97f5ab87cb051045b8deb26a5a4122f8ffba527f0"
+            ],
+            "random": 0.25,
+            "sql": "SELECT SUM(age), job FROM Person WHERE gender = 'male' GROUP BY job",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "e826e0dc67f555bac4f58377ce74ed247e671c6ae1e1cea9bc3535d2a8a5f3fa"
+              ]
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(age), job FROM Person WHERE gender = 'male' GROUP BY job",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004426": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT MAX(age), job FROM Person GROUP BY job",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT AVG(age), job FROM Person GROUP BY job",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004428": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"Person\".\"age\"), gender FROM Person WHERE age < 40 GROUP BY gender",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"Person\".\"age\"), gender FROM Person WHERE age < 40 GROUP BY gender",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  },
+  "spider/product_catalog": {
+    "audit": [
+      {
+        "hash": "63799d970153a5b6812e731dd0e49b568577f65ebab5365ff094441938475b08",
+        "pruned": 18,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "bb76782e571f871ffd63b4f02ba236bf84ffca25bd2dbf7c865772134a6222c1",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1043,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "30beba86070f66c742b61f0c860864655d56f217e0498735c66a36defe36bd78",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1044,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "29ab6855c262d47cd198c30753843a12b26855dfa7c8994a904df23941a2536c",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 24576,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 294912,
+    "calls": {
+      "audit": 8,
+      "control": 130,
+      "held_pool": 8,
+      "original": 7,
+      "reference": 130
+    },
+    "pool": [
+      {
+        "hash": "956126a106dd4e3bc7a063ae7c934fa1bb9887c407ae2b1b08a3f8fa79af9f7f",
+        "pruned": 16,
+        "rule": "thin",
+        "seed": 42,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "07fa20505965747dae8ba65268b2edfb2d9db685cc8a1cc456768d87ada1005f",
+        "pruned": 12,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "7d0b379fdbeb3987711b5eaa78963ea2cdf5fec16c11662420655300c7fcce40",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "a6bed01f4dea0103d677d9a4cbdedbd86f0d3ca527c1e4e73fc47c5c05142c09",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "7d774b6b6c4019bbba46ecbd9cfdf6576086c59f9c89d2e7068ab1898f79b8a9",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 46,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "2c16a2e94889bae9091e0afc9a1cd0e2b9d264a33fa36ff97ac2a4288be7b165",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 47,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "08e6aaf3e50aec31ef3a87139a95185f54399166b3e35c0d48d1052e7192fb0b",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 24576,
+        "source_orphans": 0
+      },
+      {
+        "hash": "5ca86f87b1b4c9580f3b86c592df69407595593e3466277591531919ce842936",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 49,
+        "size": 24576,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:000301": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000303": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT attribute_data_type FROM Attribute_Definitions GROUP BY attribute_data_type HAVING COUNT(\"Attribute_Definitions\".\"attribute_name\") > 3",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 0,
+            "hits": [
+              "7d0b379fdbeb3987711b5eaa78963ea2cdf5fec16c11662420655300c7fcce40",
+              "a6bed01f4dea0103d677d9a4cbdedbd86f0d3ca527c1e4e73fc47c5c05142c09",
+              "08e6aaf3e50aec31ef3a87139a95185f54399166b3e35c0d48d1052e7192fb0b",
+              "5ca86f87b1b4c9580f3b86c592df69407595593e3466277591531919ce842936"
+            ],
+            "random": 0.7857142857142857,
+            "sql": "SELECT attribute_data_type FROM Attribute_Definitions GROUP BY attribute_data_type HAVING COUNT(DISTINCT \"Attribute_Definitions\".\"attribute_name\") > 3",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "29ab6855c262d47cd198c30753843a12b26855dfa7c8994a904df23941a2536c"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000305": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000307": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000309": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000313": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT t1.catalog_name, t1.date_of_publication FROM catalogs AS t1 JOIN catalog_structure AS t2 ON TRUE WHERE catalog_level_number > 5",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000321": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(price_in_euros), MIN(price_in_euros) FROM catalog_contents",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(price_in_euros), MIN(price_in_euros) FROM catalog_contents",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000327": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000329": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT t1.catalog_entry_name FROM Catalog_Contents AS t1 JOIN Catalog_Contents_Additional_Attributes AS t2 ON t1.catalog_entry_id = \"t2\".\"attribute_id\" WHERE t2.catalog_level_number = \"8\"",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT t1.catalog_entry_name FROM Catalog_Contents AS t1 JOIN Catalog_Contents_Additional_Attributes AS t2 ON \"t1\".\"parent_entry_id\" = t2.catalog_entry_id WHERE t2.catalog_level_number = \"8\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:000331": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  },
+  "spider/products_gen_characteristics": {
+    "audit": [
+      {
+        "hash": "999d5a46ed7fdcaabca90041dc4725f925dfc220d598f86d3544a4dc6b7801e1",
+        "pruned": 16,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "12b8b6a79e216f264b4222fbe7ae7408f79ceacad54719ba576afb6d50fdbce8",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1043,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "1e42729df38ee6c3f1ec108ed3a78b5e3fdaadbb495a9e57f841291ffb71f296",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1044,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "263d41d52f806324c2671f5c3b6054f00917b41719515286d9f2ff2361421274",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 40960,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 491520,
+    "calls": {
+      "audit": 36,
+      "control": 208,
+      "held_pool": 32,
+      "original": 22,
+      "reference": 208
+    },
+    "pool": [
+      {
+        "hash": "2fca747671c9e713db5ac5e0333bd536b7117543821d6b8a3b35f943047b83b4",
+        "pruned": 21,
+        "rule": "thin",
+        "seed": 42,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "a7236a7d6021fe7c6c7a18efff78b5711a0ebd3ab333d66fa5171cab4e0a1c6d",
+        "pruned": 11,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "6df8cf4cba5cafdb617acbdfa54f8ad5b5237cc63e46ec38169bfa20ff106a57",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "e9096137792f64bc91673b6d0a2f2707bd17f7d4f8179eede885d562ef7d4137",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "f17b9956481c1e290b4033c14901e7b359537b6d5475183d9ebf8d5c169a4550",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 46,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "580fa17800620b091d8fdf99d6d2f74f86fdb05636858f93d88f1123cb907889",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 47,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "6a622c476e6f6ce1a16a53dbcda1744386b3256b6b201b6c7c625e1b5b299420",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 40960,
+        "source_orphans": 0
+      },
+      {
+        "hash": "c95df6b26bd6adc6208e412c9a4cc362e54ff9ea48b7d586e51788044328d213",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 49,
+        "size": 40960,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:005518": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "f17b9956481c1e290b4033c14901e7b359537b6d5475183d9ebf8d5c169a4550",
+              "580fa17800620b091d8fdf99d6d2f74f86fdb05636858f93d88f1123cb907889"
+            ],
+            "random": 0.4642857142857143,
+            "sql": "SELECT COUNT(\"ref_colors\".\"color_description\") FROM ref_colors",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "12b8b6a79e216f264b4222fbe7ae7408f79ceacad54719ba576afb6d50fdbce8",
+                "1e42729df38ee6c3f1ec108ed3a78b5e3fdaadbb495a9e57f841291ffb71f296"
+              ]
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "6df8cf4cba5cafdb617acbdfa54f8ad5b5237cc63e46ec38169bfa20ff106a57",
+              "e9096137792f64bc91673b6d0a2f2707bd17f7d4f8179eede885d562ef7d4137",
+              "f17b9956481c1e290b4033c14901e7b359537b6d5475183d9ebf8d5c169a4550",
+              "580fa17800620b091d8fdf99d6d2f74f86fdb05636858f93d88f1123cb907889",
+              "6a622c476e6f6ce1a16a53dbcda1744386b3256b6b201b6c7c625e1b5b299420",
+              "c95df6b26bd6adc6208e412c9a4cc362e54ff9ea48b7d586e51788044328d213"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(DISTINCT \"ref_colors\".\"color_description\") FROM ref_colors",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "12b8b6a79e216f264b4222fbe7ae7408f79ceacad54719ba576afb6d50fdbce8",
+                "1e42729df38ee6c3f1ec108ed3a78b5e3fdaadbb495a9e57f841291ffb71f296",
+                "263d41d52f806324c2671f5c3b6054f00917b41719515286d9f2ff2361421274"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005520": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "f17b9956481c1e290b4033c14901e7b359537b6d5475183d9ebf8d5c169a4550",
+              "580fa17800620b091d8fdf99d6d2f74f86fdb05636858f93d88f1123cb907889",
+              "c95df6b26bd6adc6208e412c9a4cc362e54ff9ea48b7d586e51788044328d213"
+            ],
+            "random": 0.6428571428571429,
+            "sql": "SELECT COUNT(\"CHARACTERISTICS\".\"characteristic_data_type\") FROM CHARACTERISTICS",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "12b8b6a79e216f264b4222fbe7ae7408f79ceacad54719ba576afb6d50fdbce8",
+                "1e42729df38ee6c3f1ec108ed3a78b5e3fdaadbb495a9e57f841291ffb71f296"
+              ]
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "6df8cf4cba5cafdb617acbdfa54f8ad5b5237cc63e46ec38169bfa20ff106a57",
+              "e9096137792f64bc91673b6d0a2f2707bd17f7d4f8179eede885d562ef7d4137",
+              "f17b9956481c1e290b4033c14901e7b359537b6d5475183d9ebf8d5c169a4550",
+              "580fa17800620b091d8fdf99d6d2f74f86fdb05636858f93d88f1123cb907889",
+              "6a622c476e6f6ce1a16a53dbcda1744386b3256b6b201b6c7c625e1b5b299420",
+              "c95df6b26bd6adc6208e412c9a4cc362e54ff9ea48b7d586e51788044328d213"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(DISTINCT \"CHARACTERISTICS\".\"characteristic_data_type\") FROM CHARACTERISTICS",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "12b8b6a79e216f264b4222fbe7ae7408f79ceacad54719ba576afb6d50fdbce8",
+                "1e42729df38ee6c3f1ec108ed3a78b5e3fdaadbb495a9e57f841291ffb71f296",
+                "263d41d52f806324c2671f5c3b6054f00917b41719515286d9f2ff2361421274"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005522": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005524": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005526": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005528": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005530": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T1.product_name, T2.color_description, T1.product_description FROM products AS T1 JOIN Ref_colors AS T2 ON \"T1\".\"product_id\" = T2.color_code WHERE product_category_code = \"Herbs\"",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T1.product_name, T2.color_description, T1.product_description FROM products AS T1 JOIN Ref_colors AS T2 ON TRUE WHERE product_category_code = \"Herbs\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005532": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"products\".\"product_name\") FROM products WHERE product_category_code = \"Seeds\"",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"products\".\"product_name\") FROM products WHERE product_category_code = \"Seeds\"",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005534": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"products\".\"product_name\") FROM products WHERE product_category_code = \"Spices\" AND typical_buying_price > 1000",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"products\".\"product_name\") FROM products WHERE product_category_code = \"Spices\" AND typical_buying_price > 1000",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005536": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005538": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005540": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T1.product_name FROM products AS T1 JOIN ref_colors AS T2 ON \"T1\".\"product_id\" = T2.color_code WHERE T2.color_description = 'yellow'",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T1.product_name FROM products AS T1 JOIN ref_colors AS T2 ON TRUE WHERE T2.color_description = 'yellow'",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005542": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T1.product_category_description FROM ref_product_categories AS T1 JOIN products AS T2 ON T1.product_category_code = \"T2\".\"product_id\" WHERE T2.product_description LIKE '%t%'",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T1.product_category_description FROM ref_product_categories AS T1 JOIN products AS T2 ON TRUE WHERE T2.product_description LIKE '%t%'",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005544": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON \"t1\".\"product_id\" = t2.color_code WHERE t1.product_name = \"catnip\"",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON TRUE WHERE t1.product_name = \"catnip\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005546": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT t1.color_code, t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON \"t1\".\"product_id\" = t2.color_code WHERE t1.product_name = \"chervil\"",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT t1.color_code, t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON TRUE WHERE t1.product_name = \"chervil\"",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:005548": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT t1.product_id, t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON t1.color_code = t2.color_code JOIN product_characteristics AS t3 ON t1.product_id = t3.product_id GROUP BY t1.product_id HAVING COUNT(\"t1\".\"product_name\") >= 2",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT t1.product_id, t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON t1.color_code = t2.color_code JOIN product_characteristics AS t3 ON t1.product_id = t3.product_id GROUP BY t1.product_id HAVING COUNT(DISTINCT \"t1\".\"product_name\") >= 2",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT t1.product_id, t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON \"t1\".\"product_id\" = t2.color_code JOIN product_characteristics AS t3 ON t1.product_id = t3.product_id GROUP BY t1.product_id HAVING COUNT(*) >= 2",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT t1.product_id, t2.color_description FROM products AS t1 JOIN ref_colors AS t2 ON TRUE JOIN product_characteristics AS t3 ON t1.product_id = t3.product_id GROUP BY t1.product_id HAVING COUNT(*) >= 2",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  },
+  "spider/small_bank_1": {
+    "audit": [
+      {
+        "hash": "ba51c99275c93b5cdef6de9f662a1afe43a30b7c3013fb94dadcb3e1a5e64f3a",
+        "pruned": 0,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "error": "no changes",
+        "rule": "edge_null",
+        "seed": 1043,
+        "source_orphans": 0
+      },
+      {
+        "error": "no changes",
+        "rule": "edge_null",
+        "seed": 1044,
+        "source_orphans": 0
+      },
+      {
+        "hash": "43432ee5532a03aec4c5d7356e28ff65b0fc8c13ead181e6b7d4b4a154a20b30",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 28672,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 200704,
+    "calls": {
+      "audit": 16,
+      "control": 96,
+      "held_pool": 20,
+      "original": 31,
+      "reference": 96
+    },
+    "pool": [
+      {
+        "hash": "f1ff4224e6c894eb342cca5e301c84da74df4f18bc91535c07a4a06c29884f78",
+        "pruned": 2,
+        "rule": "thin",
+        "seed": 42,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "5ab5989445f6051e6bc05021305698eb6b0f10e1ec1e1fcb3ac91a2f26c65f4f",
+        "pruned": 3,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "018d266b8e21e122e6402293528cd21f2d19ec435d25120e41d67aa393f015f2",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "c269007a134de88923885958ea60480bf3040756d78c36e9345451657f47e00f",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "error": "no changes",
+        "rule": "mask",
+        "seed": 46,
+        "source_orphans": 0
+      },
+      {
+        "error": "no changes",
+        "rule": "mask",
+        "seed": 47,
+        "source_orphans": 0
+      },
+      {
+        "hash": "d2cd5b66fda195be6ac90d90e692534ef351ce6d6f6dd3a129d82450feea2c85",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "error": "no changes",
+        "rule": "mix",
+        "seed": 49,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:001776": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT AVG(T2.balance) FROM accounts AS T1 JOIN savings AS T2 ON T1.custid = T2.custid WHERE T1.name <> 'Brown'",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MAX(T2.balance) FROM accounts AS T1 JOIN savings AS T2 ON T1.custid = T2.custid WHERE T1.name <> 'Brown'",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT SUM(T2.balance) FROM accounts AS T1 JOIN savings AS T2 ON TRUE WHERE T1.name <> 'Brown'",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001778": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"accounts\".\"name\") FROM accounts",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "018d266b8e21e122e6402293528cd21f2d19ec435d25120e41d67aa393f015f2",
+              "c269007a134de88923885958ea60480bf3040756d78c36e9345451657f47e00f",
+              "d2cd5b66fda195be6ac90d90e692534ef351ce6d6f6dd3a129d82450feea2c85"
+            ],
+            "random": 0.9,
+            "sql": "SELECT COUNT(DISTINCT \"accounts\".\"name\") FROM accounts",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "43432ee5532a03aec4c5d7356e28ff65b0fc8c13ead181e6b7d4b4a154a20b30"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001780": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT AVG(balance) FROM checking",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MAX(balance) FROM checking",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001782": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(balance) FROM checking",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(balance) FROM checking",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001784": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"savings\".\"balance\") FROM savings WHERE balance > (SELECT AVG(balance) FROM savings)",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"savings\".\"balance\") FROM savings WHERE balance > (SELECT AVG(balance) FROM savings)",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001786": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT T1.custid, T1.name FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid WHERE T2.balance < (SELECT MIN(balance) FROM checking)",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT T1.custid, T1.name FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid WHERE T2.balance < (SELECT AVG(balance) FROM checking)",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T1.custid, T1.name FROM accounts AS T1 JOIN checking AS T2 ON TRUE WHERE T2.balance < (SELECT MAX(balance) FROM checking)",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001788": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T2.balance FROM accounts AS T1 JOIN checking AS T2 ON TRUE WHERE T1.name LIKE '%ee%'",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001790": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T2.balance, T3.balance FROM accounts AS T1 JOIN checking AS T2 ON TRUE JOIN savings AS T3 ON T1.custid = T3.custid WHERE T1.name = 'Brown'",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T2.balance, T3.balance FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid JOIN savings AS T3 ON TRUE WHERE T1.name = 'Brown'",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001794": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT T2.balance FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid WHERE T1.name IN (SELECT T1.name FROM accounts AS T1 JOIN savings AS T2 ON T1.custid = T2.custid WHERE T2.balance > (SELECT SUM(balance) FROM savings))",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT T2.balance FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid WHERE T1.name IN (SELECT T1.name FROM accounts AS T1 JOIN savings AS T2 ON T1.custid = T2.custid WHERE T2.balance > (SELECT MIN(balance) FROM savings))",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T2.balance FROM accounts AS T1 JOIN checking AS T2 ON TRUE WHERE T1.name IN (SELECT T1.name FROM accounts AS T1 JOIN savings AS T2 ON T1.custid = T2.custid WHERE T2.balance > (SELECT AVG(balance) FROM savings))",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T2.balance FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid WHERE T1.name IN (SELECT T1.name FROM accounts AS T1 JOIN savings AS T2 ON TRUE WHERE T2.balance > (SELECT AVG(balance) FROM savings))",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001800": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT T1.name, T2.balance + T3.balance FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid JOIN savings AS T3 ON T1.custid = T3.custid WHERE T3.balance > (SELECT SUM(balance) FROM savings)",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT T1.name, T2.balance + T3.balance FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid JOIN savings AS T3 ON T1.custid = T3.custid WHERE T3.balance > (SELECT MIN(balance) FROM savings)",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T1.name, T2.balance + T3.balance FROM accounts AS T1 JOIN checking AS T2 ON TRUE JOIN savings AS T3 ON T1.custid = T3.custid WHERE T3.balance > (SELECT AVG(balance) FROM savings)",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T1.name, T2.balance + T3.balance FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid JOIN savings AS T3 ON TRUE WHERE T3.balance > (SELECT AVG(balance) FROM savings)",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001804": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"T1\".\"name\"), T1.name FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid GROUP BY T1.name",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "018d266b8e21e122e6402293528cd21f2d19ec435d25120e41d67aa393f015f2",
+              "c269007a134de88923885958ea60480bf3040756d78c36e9345451657f47e00f",
+              "d2cd5b66fda195be6ac90d90e692534ef351ce6d6f6dd3a129d82450feea2c85"
+            ],
+            "random": 0.9,
+            "sql": "SELECT COUNT(DISTINCT \"T1\".\"name\"), T1.name FROM accounts AS T1 JOIN checking AS T2 ON T1.custid = T2.custid GROUP BY T1.name",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "43432ee5532a03aec4c5d7356e28ff65b0fc8c13ead181e6b7d4b4a154a20b30"
+              ]
+            }
+          },
+          {
+            "family": "join",
+            "sql": "SELECT COUNT(*), T1.name FROM accounts AS T1 JOIN checking AS T2 ON TRUE GROUP BY T1.name",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001806": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "018d266b8e21e122e6402293528cd21f2d19ec435d25120e41d67aa393f015f2",
+              "c269007a134de88923885958ea60480bf3040756d78c36e9345451657f47e00f",
+              "d2cd5b66fda195be6ac90d90e692534ef351ce6d6f6dd3a129d82450feea2c85"
+            ],
+            "random": 0.9,
+            "sql": "SELECT AVG(T2.balance), T1.name FROM accounts AS T1 JOIN savings AS T2 ON T1.custid = T2.custid GROUP BY T1.name",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "43432ee5532a03aec4c5d7356e28ff65b0fc8c13ead181e6b7d4b4a154a20b30"
+              ]
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "018d266b8e21e122e6402293528cd21f2d19ec435d25120e41d67aa393f015f2",
+              "c269007a134de88923885958ea60480bf3040756d78c36e9345451657f47e00f",
+              "d2cd5b66fda195be6ac90d90e692534ef351ce6d6f6dd3a129d82450feea2c85"
+            ],
+            "random": 0.9,
+            "sql": "SELECT MAX(T2.balance), T1.name FROM accounts AS T1 JOIN savings AS T2 ON T1.custid = T2.custid GROUP BY T1.name",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "43432ee5532a03aec4c5d7356e28ff65b0fc8c13ead181e6b7d4b4a154a20b30"
+              ]
+            }
+          },
+          {
+            "family": "join",
+            "sql": "SELECT SUM(T2.balance), T1.name FROM accounts AS T1 JOIN savings AS T2 ON TRUE GROUP BY T1.name",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  },
+  "spider/soccer_2": {
+    "audit": [
+      {
+        "hash": "2cfff4e63d24928559df1800a5f0b41b1c49e1657172a673335cea2d22403bb5",
+        "pruned": 2,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "598e225518da404f015d7a57a6c771a427556880fa23f628d11bd379ece3e8ab",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1043,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "e20a03f8a5cd78ceff317452c7b7345639d58ed430c3849f72bc66bcf2206c5f",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1044,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "257170c12cea5ad368b56752a573f707237683e9148592e8bc1fd086469603e3",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 28672,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 344064,
+    "calls": {
+      "audit": 44,
+      "control": 208,
+      "held_pool": 32,
+      "original": 22,
+      "reference": 208
+    },
+    "pool": [
+      {
+        "hash": "40b2555f776c234ce064ae2744abb82c57cdf97224c48a707316a48c562b8ccc",
+        "pruned": 2,
+        "rule": "thin",
+        "seed": 42,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "c126021dc60ce14d7f371e668a6d2d80d78ba3a812d30f134d946ca80f768524",
+        "pruned": 3,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "ad0be1cdb34647fca594d9e97e5e060c935bb8a18e33488ed565de9c55a83648",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "f2b088ed76ffcfd0d545bf8ce8864b1960e17f57595c11a6bd0020cd25d2064c",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "f6cbb95ed361c0d947741209337446ef9eb67c20a1b8e8eb0e9dedf3eaf49e6b",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 46,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "f5728c5be556c9488103a3f23bf8412f7c494af97f1396b3d5475fbaca0d8350",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 47,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "66cbfcd8815d7484060efe1ec8c6362da7147597ad1c3a142f30f8c9343356f9",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 28672,
+        "source_orphans": 0
+      },
+      {
+        "hash": "6a94cf6b0e84645ce02c1bf5251af856fe07903e493b44b244332851d485f97d",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 49,
+        "size": 28672,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:004944": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT AVG(enr) FROM College",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MAX(enr) FROM College",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004946": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(enr) FROM College",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(enr) FROM College",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004948": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 0,
+            "hits": [
+              "f6cbb95ed361c0d947741209337446ef9eb67c20a1b8e8eb0e9dedf3eaf49e6b",
+              "f5728c5be556c9488103a3f23bf8412f7c494af97f1396b3d5475fbaca0d8350",
+              "6a94cf6b0e84645ce02c1bf5251af856fe07903e493b44b244332851d485f97d"
+            ],
+            "random": 0.6428571428571429,
+            "sql": "SELECT COUNT(\"College\".\"state\") FROM College",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "598e225518da404f015d7a57a6c771a427556880fa23f628d11bd379ece3e8ab",
+                "e20a03f8a5cd78ceff317452c7b7345639d58ed430c3849f72bc66bcf2206c5f"
+              ]
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "ad0be1cdb34647fca594d9e97e5e060c935bb8a18e33488ed565de9c55a83648",
+              "f2b088ed76ffcfd0d545bf8ce8864b1960e17f57595c11a6bd0020cd25d2064c",
+              "f6cbb95ed361c0d947741209337446ef9eb67c20a1b8e8eb0e9dedf3eaf49e6b",
+              "f5728c5be556c9488103a3f23bf8412f7c494af97f1396b3d5475fbaca0d8350",
+              "66cbfcd8815d7484060efe1ec8c6362da7147597ad1c3a142f30f8c9343356f9",
+              "6a94cf6b0e84645ce02c1bf5251af856fe07903e493b44b244332851d485f97d"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(DISTINCT \"College\".\"state\") FROM College",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "598e225518da404f015d7a57a6c771a427556880fa23f628d11bd379ece3e8ab",
+                "e20a03f8a5cd78ceff317452c7b7345639d58ed430c3849f72bc66bcf2206c5f",
+                "257170c12cea5ad368b56752a573f707237683e9148592e8bc1fd086469603e3"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004950": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"Player\".\"pName\") FROM Player WHERE HS > 1000",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 0,
+            "hits": [
+              "f6cbb95ed361c0d947741209337446ef9eb67c20a1b8e8eb0e9dedf3eaf49e6b"
+            ],
+            "random": 0.25,
+            "sql": "SELECT COUNT(DISTINCT \"Player\".\"pName\") FROM Player WHERE HS > 1000",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "257170c12cea5ad368b56752a573f707237683e9148592e8bc1fd086469603e3"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004952": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"College\".\"state\") FROM College WHERE enr > 15000",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "ad0be1cdb34647fca594d9e97e5e060c935bb8a18e33488ed565de9c55a83648",
+              "f2b088ed76ffcfd0d545bf8ce8864b1960e17f57595c11a6bd0020cd25d2064c",
+              "f6cbb95ed361c0d947741209337446ef9eb67c20a1b8e8eb0e9dedf3eaf49e6b",
+              "f5728c5be556c9488103a3f23bf8412f7c494af97f1396b3d5475fbaca0d8350",
+              "66cbfcd8815d7484060efe1ec8c6362da7147597ad1c3a142f30f8c9343356f9",
+              "6a94cf6b0e84645ce02c1bf5251af856fe07903e493b44b244332851d485f97d"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(DISTINCT \"College\".\"state\") FROM College WHERE enr > 15000",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "257170c12cea5ad368b56752a573f707237683e9148592e8bc1fd086469603e3"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004954": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(HS) FROM Player",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(HS) FROM Player",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004956": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004958": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(*) FROM tryout",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004960": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(*) FROM tryout",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004962": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"tryout\".\"pPos\") FROM tryout WHERE decision = 'yes'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"tryout\".\"pPos\") FROM tryout WHERE decision = 'yes'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004964": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(\"tryout\".\"pPos\") FROM tryout WHERE pPos = 'goalie'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT COUNT(DISTINCT \"tryout\".\"pPos\") FROM tryout WHERE pPos = 'goalie'",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004966": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(HS), MAX(HS), MIN(HS) FROM Player",
+            "status": "already_detected"
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(HS), MAX(HS), MIN(HS) FROM Player",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004968": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT SUM(enr) FROM College WHERE state = 'FL'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT MIN(enr) FROM College WHERE state = 'FL'",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004970": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004972": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:004974": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  },
+  "spider/wrestler": {
+    "audit": [
+      {
+        "hash": "fd2539ce544468f760110e234c6ef735f0a171e6f1d2adef56a11dba4304e98a",
+        "pruned": 0,
+        "rule": "slice",
+        "seed": 1042,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "23b1a3263f17471c9bcbec2564edad6667fc89eefab7ae9572af111cf755703a",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1043,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "d7ece00cbd900e9f612685574bb3c7d881a09fc3731fe153d561dac94baccaa2",
+        "pruned": 0,
+        "rule": "edge_null",
+        "seed": 1044,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "fdc7c61517244210aac8c0fa013e779f11d3da4b5953b5c7890b3f675d57cb64",
+        "pruned": 0,
+        "rule": "edge_repeat",
+        "seed": 1045,
+        "size": 20480,
+        "source_orphans": 0
+      }
+    ],
+    "cache_bytes": 245760,
+    "calls": {
+      "audit": 24,
+      "control": 130,
+      "held_pool": 24,
+      "original": 10,
+      "reference": 130
+    },
+    "pool": [
+      {
+        "hash": "f130ff2abfca9443eca02f5a4cbc441b40b8d054170c82bbca5a61245812cfe6",
+        "pruned": 2,
+        "rule": "thin",
+        "seed": 42,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "c398abfabe6474c176ae8c7639ebaa48e0fadde5bbbd1e3252281585a0c9c041",
+        "pruned": 2,
+        "rule": "sparse",
+        "seed": 43,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "5d65fdf923c16774410f8158533009a10e85f5cb510bdb097cc5b4db8244af2b",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 44,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "16622f9e7f1da9554e68425abbbadc258f95517dd1184d207c5fda3b735aff22",
+        "pruned": 0,
+        "rule": "repeat",
+        "seed": 45,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "bece4b5a16a634bc054b43302d03e2a6a803cc633623c6e87fa6886527ae8668",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 46,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "2cddd048c7184243c6d68534285d4d56956a689637eebfb7daedf1ed786774ce",
+        "pruned": 0,
+        "rule": "mask",
+        "seed": 47,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "7c2eb82a84300a6d2dd5fbdc4ddee441ea7a3fe14f69f8a392d203eec48893bd",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 48,
+        "size": 20480,
+        "source_orphans": 0
+      },
+      {
+        "hash": "bce4354f60a8af701f17d3f0a8fb9b8979262b2c327bdc3ba15cb71780c94d6a",
+        "pruned": 0,
+        "rule": "mix",
+        "seed": 49,
+        "size": 20480,
+        "source_orphans": 0
+      }
+    ],
+    "rows": {
+      "train_spider:001844": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "bece4b5a16a634bc054b43302d03e2a6a803cc633623c6e87fa6886527ae8668",
+              "2cddd048c7184243c6d68534285d4d56956a689637eebfb7daedf1ed786774ce",
+              "7c2eb82a84300a6d2dd5fbdc4ddee441ea7a3fe14f69f8a392d203eec48893bd",
+              "bce4354f60a8af701f17d3f0a8fb9b8979262b2c327bdc3ba15cb71780c94d6a"
+            ],
+            "random": 0.7857142857142857,
+            "sql": "SELECT COUNT(\"wrestler\".\"Name\") FROM wrestler",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "23b1a3263f17471c9bcbec2564edad6667fc89eefab7ae9572af111cf755703a",
+                "d7ece00cbd900e9f612685574bb3c7d881a09fc3731fe153d561dac94baccaa2"
+              ]
+            }
+          },
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "5d65fdf923c16774410f8158533009a10e85f5cb510bdb097cc5b4db8244af2b",
+              "16622f9e7f1da9554e68425abbbadc258f95517dd1184d207c5fda3b735aff22",
+              "bece4b5a16a634bc054b43302d03e2a6a803cc633623c6e87fa6886527ae8668",
+              "2cddd048c7184243c6d68534285d4d56956a689637eebfb7daedf1ed786774ce",
+              "7c2eb82a84300a6d2dd5fbdc4ddee441ea7a3fe14f69f8a392d203eec48893bd",
+              "bce4354f60a8af701f17d3f0a8fb9b8979262b2c327bdc3ba15cb71780c94d6a"
+            ],
+            "random": 0.9642857142857143,
+            "sql": "SELECT COUNT(DISTINCT \"wrestler\".\"Name\") FROM wrestler",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "23b1a3263f17471c9bcbec2564edad6667fc89eefab7ae9572af111cf755703a",
+                "d7ece00cbd900e9f612685574bb3c7d881a09fc3731fe153d561dac94baccaa2",
+                "fdc7c61517244210aac8c0fa013e779f11d3da4b5953b5c7890b3f675d57cb64"
+              ]
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001850": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001852": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001854": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001856": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "join",
+            "sql": "SELECT T2.Name, T1.Elimination_Move FROM elimination AS T1 JOIN wrestler AS T2 ON \"T1\".\"Elimination_ID\" = T2.Wrestler_ID",
+            "status": "already_detected"
+          },
+          {
+            "family": "join",
+            "sql": "SELECT T2.Name, T1.Elimination_Move FROM elimination AS T1 JOIN wrestler AS T2 ON TRUE",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001864": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "errors": {},
+            "family": "aggregate",
+            "greedy": 1,
+            "hits": [
+              "bece4b5a16a634bc054b43302d03e2a6a803cc633623c6e87fa6886527ae8668",
+              "2cddd048c7184243c6d68534285d4d56956a689637eebfb7daedf1ed786774ce",
+              "bce4354f60a8af701f17d3f0a8fb9b8979262b2c327bdc3ba15cb71780c94d6a"
+            ],
+            "random": 0.6428571428571429,
+            "sql": "SELECT Team, COUNT(\"elimination\".\"Team\") FROM elimination GROUP BY Team",
+            "status": "confirmed",
+            "witness": {
+              "errors": {},
+              "hits": [
+                "23b1a3263f17471c9bcbec2564edad6667fc89eefab7ae9572af111cf755703a",
+                "d7ece00cbd900e9f612685574bb3c7d881a09fc3731fe153d561dac94baccaa2"
+              ]
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT Team, COUNT(DISTINCT \"elimination\".\"Team\") FROM elimination GROUP BY Team",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001866": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT Team FROM elimination GROUP BY Team HAVING COUNT(\"elimination\".\"Team\") > 3",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT Team FROM elimination GROUP BY Team HAVING COUNT(DISTINCT \"elimination\".\"Team\") > 3",
+            "status": "already_detected"
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001868": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001870": {
+        "audit_reference_errors": {},
+        "cases": [],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      },
+      "train_spider:001874": {
+        "audit_reference_errors": {},
+        "cases": [
+          {
+            "family": "aggregate",
+            "sql": "SELECT LOCATION FROM wrestler GROUP BY LOCATION HAVING COUNT(\"wrestler\".\"Name\") > 2",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          },
+          {
+            "family": "aggregate",
+            "sql": "SELECT LOCATION FROM wrestler GROUP BY LOCATION HAVING COUNT(DISTINCT \"wrestler\".\"Name\") > 2",
+            "status": "unresolved",
+            "witness": {
+              "errors": {},
+              "hits": []
+            }
+          }
+        ],
+        "control": {
+          "errors": {},
+          "hits": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "spider/election": {
+    "generate": 0.006979999999999986,
+    "queries_and_checks": 0.3142849999999999
+  },
+  "spider/match_season": {
+    "generate": 0.008007000000000097,
+    "queries_and_checks": 0.33137099999999986
+  },
+  "spider/network_2": {
+    "generate": 0.0063070000000000626,
+    "queries_and_checks": 0.3005640000000005
+  },
+  "spider/product_catalog": {
+    "generate": 0.007682999999999662,
+    "queries_and_checks": 0.23527900000000024
+  },
+  "spider/products_gen_characteristics": {
+    "generate": 0.008180999999999994,
+    "queries_and_checks": 0.4161900000000003
+  },
+  "spider/small_bank_1": {
+    "generate": 0.005873000000000239,
+    "queries_and_checks": 0.20386099999999985
+  },
+  "spider/soccer_2": {
+    "generate": 0.006834000000000451,
+    "queries_and_checks": 0.2846799999999998
+  },
+  "spider/wrestler": {
+    "generate": 0.006477000000000288,
+    "queries_and_checks": 0.18125499999999928
+  }
+}

@@ -1,0 +1,186 @@
+{"review_id":"blind-000","verdict":"model_error","reason":"Difficulty 7 is not the easiest 3-credit difficulty; the smallest observed value is 1."}
+{"review_id":"blind-001","verdict":"equivalent","reason":"Selects the requested course's credit."}
+{"review_id":"blind-002","verdict":"model_error","reason":"Averages shipment weight rather than the number of shipments by truck."}
+{"review_id":"blind-003","verdict":"equivalent","reason":"Returns customer last name via the specified sale."}
+{"review_id":"blind-004","verdict":"equivalent","reason":"Joins universities to their country and yearly staff ratios with the requested filters."}
+{"review_id":"blind-005","verdict":"model_error","reason":"The denominator is calculated on only Shoot and Miss records and sums subject_count instead of counting all handgun cases."}
+{"review_id":"blind-006","verdict":"model_error","reason":"Adds station name to the requested coordinate projection."}
+{"review_id":"blind-007","verdict":"model_error","reason":"The credits table has no votes column; episode votes require the Episode table."}
+{"review_id":"blind-008","verdict":"model_error","reason":"Omits the subscriber-only predicate."}
+{"review_id":"blind-009","verdict":"equivalent","reason":"Returns the credit of the named course."}
+{"review_id":"blind-010","verdict":"equivalent","reason":"Counts universities associated with Turkey."}
+{"review_id":"blind-011","verdict":"equivalent","reason":"Selects the requested course's credit."}
+{"review_id":"blind-012","verdict":"equivalent","reason":"Returns start-station coordinates on a longest trip."}
+{"review_id":"blind-013","verdict":"model_error","reason":"Installation dates use slash-formatted values rather than ISO, so comparing them lexically with an ISO cutoff is incorrect."}
+{"review_id":"blind-014","verdict":"model_error","reason":"Filters an artist and forces single releases instead of looking up the named release."}
+{"review_id":"blind-015","verdict":"equivalent","reason":"Uses incident weapon and associated subject demographics for the specified case, in agreement with the schema and reference."}
+{"review_id":"blind-016","verdict":"model_error","reason":"The stored airport description has a city and state prefix followed by the airport name. The candidate uses a different exact literal."}
+{"review_id":"blind-017","verdict":"model_error","reason":"Identifies Adam as salesperson instead of customer."}
+{"review_id":"blind-018","verdict":"equivalent","reason":"Uses difficulty 1 and three credits to count qualifying A registrations. In this database 1 is the lowest 3-credit difficulty and exactly one course meets it."}
+{"review_id":"blind-019","verdict":"model_error","reason":"The snapshot uses lowercase manufacturer. Equality to Manufacturer drops those customers."}
+{"review_id":"blind-020","verdict":"model_error","reason":"The grade label is Grades 9-12 and the proposed resource filter is unsupported by the reference and schema."}
+{"review_id":"blind-021","verdict":"model_error","reason":"Omits the winning filter."}
+{"review_id":"blind-022","verdict":"reference_error","reason":"There are six B registrations but five distinct students with intelligence 3. The prompt counts students and the reference counts registrations."}
+{"review_id":"blind-023","verdict":"model_error","reason":"Uses dance as a release type and never filters tagged albums or mixtapes."}
+{"review_id":"blind-024","verdict":"equivalent","reason":"Returns sales IDs for the matching product name and quantity."}
+{"review_id":"blind-025","verdict":"model_error","reason":"The alternate FullName literal is not the specified conference's stored name."}
+{"review_id":"blind-026","verdict":"equivalent","reason":"The Products unit price times Sales quantity is summed over sales to the customer Adam."}
+{"review_id":"blind-027","verdict":"model_error","reason":"Both sides of the division are integers. The query loses the fractional part of 33.333... percent."}
+{"review_id":"blind-028","verdict":"model_error","reason":"The subquery includes unrelated credit values and the query uses inconsistent credit columns."}
+{"review_id":"blind-029","verdict":"model_error","reason":"Counts vote records instead of the stored number of votes and selects episode by title."}
+{"review_id":"blind-030","verdict":"equivalent","reason":"Returns customer last name via the specified sale."}
+{"review_id":"blind-031","verdict":"unresolved","reason":"Person-only joins can combine awards and credits from different episodes; the question may request independent facts about the person. The episode-joined reference can also involve awards to other people."}
+{"review_id":"blind-032","verdict":"equivalent","reason":"Joins the tag to the release ID and filters by the stored lowercase single label and the requested year range."}
+{"review_id":"blind-033","verdict":"model_error","reason":"FL_DATE contains 2018/8/1, so the zero-padded slash literal drops the target day."}
+{"review_id":"blind-034","verdict":"equivalent","reason":"Averages prices in the specified range."}
+{"review_id":"blind-035","verdict":"model_error","reason":"The snapshot uses lowercase manufacturer. Equality to Manufacturer drops those customers."}
+{"review_id":"blind-036","verdict":"model_error","reason":"Matches a good alias rather than the requested bad alias."}
+{"review_id":"blind-037","verdict":"equivalent","reason":"Counts subscriber trip records from the requested starting station."}
+{"review_id":"blind-038","verdict":"model_error","reason":"Checks the award category instead of organization, omits the Nominee result filter and counts vote rows."}
+{"review_id":"blind-039","verdict":"model_error","reason":"Subtracts two numbers instead of matching the case identifier."}
+{"review_id":"blind-040","verdict":"model_error","reason":"Omits the annual revenue predicate."}
+{"review_id":"blind-041","verdict":"equivalent","reason":"FL_DATE stores the unpadded slash date used by this candidate."}
+{"review_id":"blind-042","verdict":"equivalent","reason":"The schema calls its postal subdivision county, and the candidate returns county and ZIP for VI, the intended territory."}
+{"review_id":"blind-043","verdict":"model_error","reason":"Compares the conference's full name against its short name."}
+{"review_id":"blind-044","verdict":"unresolved","reason":"The aggregation grain is unclear if a university has multiple ranking records that year."}
+{"review_id":"blind-045","verdict":"model_error","reason":"An event issue cannot replace the population and city predicates. The reference selects the Servicemember tag and Syracuse client city."}
+{"review_id":"blind-046","verdict":"model_error","reason":"Uses set subtraction rather than subtracting shipment pounds."}
+{"review_id":"blind-047","verdict":"equivalent","reason":"Selects the requested course's credit."}
+{"review_id":"blind-048","verdict":"model_error","reason":"Counts postal records per state, rather than counting states and giving their names."}
+{"review_id":"blind-049","verdict":"model_error","reason":"Returns destination airport codes instead of cities."}
+{"review_id":"blind-050","verdict":"model_error","reason":"Returns the start station and end-station dock count and omits shortest-duration ordering."}
+{"review_id":"blind-051","verdict":"model_error","reason":"The stored district and metro labels are Livingston Parish School Dist and suburban, so the exact candidate literals miss the relevant records."}
+{"review_id":"blind-052","verdict":"model_error","reason":"Returns destination airport codes rather than cities."}
+{"review_id":"blind-053","verdict":"equivalent","reason":"Counts DC postal points with the requested population cutoff."}
+{"review_id":"blind-054","verdict":"model_error","reason":"The stored subject gender code is F, so equality to female does not match the expected cases."}
+{"review_id":"blind-055","verdict":"reference_error","reason":"The candidate filters the destination's city and state. The reference tests customer headquarters state, which is independent of the shipment destination."}
+{"review_id":"blind-056","verdict":"model_error","reason":"Omits race and gender."}
+{"review_id":"blind-057","verdict":"model_error","reason":"The bad_alias column is in avoid; alias has only zip_code and alias."}
+{"review_id":"blind-058","verdict":"unresolved","reason":"Average student satisfaction by course and any registration at the top rating are different interpretations; they need independent adjudication."}
+{"review_id":"blind-059","verdict":"model_error","reason":"Counts ZIP records per state rather than counting states."}
+{"review_id":"blind-060","verdict":"model_error","reason":"Grouping by first name can combine sales of different employees, including names that need not identify an employee. It does not implement the reference per-sale threshold either."}
+{"review_id":"blind-061","verdict":"equivalent","reason":"Uses the stored manufacturer literal and counts customer rows."}
+{"review_id":"blind-062","verdict":"equivalent","reason":"Looks up the country ID for Cyprus."}
+{"review_id":"blind-063","verdict":"model_error","reason":"LIMIT 1 excludes possible tied hottest dates explicitly requested."}
+{"review_id":"blind-064","verdict":"model_error","reason":"Averages shipment weight rather than shipment counts by month."}
+{"review_id":"blind-065","verdict":"unresolved","reason":"Source reference returns one matching elevation, but alias is not unique and an arbitrary LIMIT 1 cannot resolve multiple matching ZIP elevations."}
+{"review_id":"blind-066","verdict":"model_error","reason":"The stored category is Primetime Emmy. The actual winning marker is result = Winner rather than role = Winning."}
+{"review_id":"blind-067","verdict":"unresolved","reason":"Candidate sums the separate rating-level votes, while the reference uses the stored episode total. They agree on the snapshot for this person; whether the two are interchangeable is disputed."}
+{"review_id":"blind-068","verdict":"model_error","reason":"Omits ZIP codes and treats Virgin Islands as a city."}
+{"review_id":"blind-069","verdict":"model_error","reason":"Omits the annual revenue predicate."}
+{"review_id":"blind-070","verdict":"model_error","reason":"Returns destination airport codes instead of cities."}
+{"review_id":"blind-071","verdict":"model_error","reason":"Without wildcards the LIKE predicate needs the whole keyword cell to be Materials, missing papers indexed with multiple keywords."}
+{"review_id":"blind-072","verdict":"model_error","reason":"Omits the return station, uses an exact date string, and does not limit trips to the specified start station."}
+{"review_id":"blind-073","verdict":"equivalent","reason":"The Products unit price times Sales quantity is summed over sales to the customer Adam."}
+{"review_id":"blind-074","verdict":"unresolved","reason":"The aggregation grain is unclear if a university has multiple ranking records that year."}
+{"review_id":"blind-075","verdict":"model_error","reason":"Treats Adam as employee and multiplies by customer quantity rather than sales quantity."}
+{"review_id":"blind-076","verdict":"model_error","reason":"Treats a truck make as a driver name and returns a sum rather than individual weights."}
+{"review_id":"blind-077","verdict":"equivalent","reason":"Joins the tag to the release ID and filters by the stored lowercase single label and the requested year range."}
+{"review_id":"blind-078","verdict":"reference_error","reason":"There are six B registrations but five distinct students with intelligence 3. The prompt counts students and the reference counts registrations."}
+{"review_id":"blind-079","verdict":"equivalent","reason":"Counts distinct customer rows with qualifying revenue and a 2017 shipment."}
+{"review_id":"blind-080","verdict":"model_error","reason":"Filters trip postal code rather than the city of the start station and uses a UNION for the denominator."}
+{"review_id":"blind-081","verdict":"reference_error","reason":"The candidate lists name and nickname but omits the count; the reference only counts and omits the requested list."}
+{"review_id":"blind-082","verdict":"unresolved","reason":"The prompt does not identify a ranking system or tell how to combine multiple yearly ranking rows for a university; matching AVG(score) does not decide the aggregation grain."}
+{"review_id":"blind-083","verdict":"unresolved","reason":"The reference can return sales for multiple products of the same name. Name is not UNIQUE, so the scalar subquery can discard matches. The singular wording leaves its applicability disputed."}
+{"review_id":"blind-084","verdict":"model_error","reason":"The leading space changes the keyword literal and misses the matching row."}
+{"review_id":"blind-085","verdict":"model_error","reason":"The tag join can duplicate releases and the query returns a combined count with an unsupported Single-Table literal."}
+{"review_id":"blind-086","verdict":"equivalent","reason":"Returns start-station coordinates on a longest trip."}
+{"review_id":"blind-087","verdict":"equivalent","reason":"Returns the elevation of each ZIP associated with the named alias."}
+{"review_id":"blind-088","verdict":"equivalent","reason":"Looks up the requested description by essay title."}
+{"review_id":"blind-089","verdict":"model_error","reason":"The database stores Turkey. The candidate does not match it using the alternate spelling."}
+{"review_id":"blind-090","verdict":"unresolved","reason":"The query assumes one easiest course and LIMIT discards ties. The snapshot has one 3-credit course at difficulty 1, so applicability to tied courses needs independent adjudication."}
+{"review_id":"blind-091","verdict":"model_error","reason":"Returns a count, admits non-single release types, and filters row ID rather than group ID."}
+{"review_id":"blind-092","verdict":"model_error","reason":"Returns the starting station's name instead of its city."}
+{"review_id":"blind-093","verdict":"model_error","reason":"Uses the White literal where the database uses W. The two shares within the white subset also differ from the reference ratio."}
+{"review_id":"blind-094","verdict":"unresolved","reason":"The candidate applies the quantity threshold to each employee's total; the reference applies it to individual sales. The wording does not resolve which grain was intended."}
+{"review_id":"blind-095","verdict":"equivalent","reason":"Counts subscriber trip records from the requested starting station."}
+{"review_id":"blind-096","verdict":"equivalent","reason":"Selects the yearly student count for the specified university and year."}
+{"review_id":"blind-097","verdict":"equivalent","reason":"Selects the student staff ratio records for the requested university."}
+{"review_id":"blind-098","verdict":"unresolved","reason":"The prompt does not identify a ranking system or tell how to combine multiple yearly ranking rows for a university; matching AVG(score) does not decide the aggregation grain."}
+{"review_id":"blind-099","verdict":"model_error","reason":"Returns product IDs instead of sales IDs."}
+{"review_id":"blind-100","verdict":"model_error","reason":"Performs arithmetic in the state comparison instead of subtracting two shipment totals."}
+{"review_id":"blind-101","verdict":"reference_error","reason":"The candidate tests the destination's city and state. The reference tests customer headquarters state, which is independent of the shipment destination."}
+{"review_id":"blind-102","verdict":"equivalent","reason":"Averages prices in the requested range."}
+{"review_id":"blind-103","verdict":"equivalent","reason":"Follows driver and truck IDs to return the truck make."}
+{"review_id":"blind-104","verdict":"equivalent","reason":"Counts DC postal points with the requested population cutoff."}
+{"review_id":"blind-105","verdict":"model_error","reason":"Omits the vote table and the 10-star condition."}
+{"review_id":"blind-106","verdict":"model_error","reason":"Adds an unsupported course-grade condition."}
+{"review_id":"blind-107","verdict":"model_error","reason":"Attributes customer name to shipment and uses names rather than IDs to associate revenue and shipping."}
+{"review_id":"blind-108","verdict":"model_error","reason":"WGA Award (TV) is one stored award_category; the separate TV category and Winner role predicates do not represent it."}
+{"review_id":"blind-109","verdict":"unresolved","reason":"Averaging satisfaction by course and picking any course with a top rating are different interpretations."}
+{"review_id":"blind-110","verdict":"equivalent","reason":"avoid.bad_alias is the correct field and joins to the requested city and state by ZIP."}
+{"review_id":"blind-111","verdict":"equivalent","reason":"Counts universities associated with Turkey."}
+{"review_id":"blind-112","verdict":"model_error","reason":"The requested state is a unique value. The join duplicates PR for multiple ZIP registrations in the area code."}
+{"review_id":"blind-113","verdict":"equivalent","reason":"Joins the tag to the release ID and filters by the stored lowercase single label and the requested year range."}
+{"review_id":"blind-114","verdict":"equivalent","reason":"Joins ZIP coordinates to the district by cognress_rep_id. Both labeled coordinates are returned even though latitude appears first."}
+{"review_id":"blind-115","verdict":"model_error","reason":"The matching stored description includes Anita Bay, AK: before the airport name. The candidate's exact literal misses it."}
+{"review_id":"blind-116","verdict":"model_error","reason":"Officer race and gender do not identify the demographics of the subject in this subject-weapon incident."}
+{"review_id":"blind-117","verdict":"model_error","reason":"Tests the cost instead of the student reach."}
+{"review_id":"blind-118","verdict":"model_error","reason":"Filters the driver's state instead of the destination state."}
+{"review_id":"blind-119","verdict":"model_error","reason":"Filters a resource name instead of student reach."}
+{"review_id":"blind-120","verdict":"equivalent","reason":"Sums sold quantity for matching product names."}
+{"review_id":"blind-121","verdict":"model_error","reason":"The bad_alias column is in avoid; alias has only zip_code and alias."}
+{"review_id":"blind-122","verdict":"model_error","reason":"Averages coerced YYYY-MM values instead of counting months."}
+{"review_id":"blind-123","verdict":"model_error","reason":"Adds an unrelated station-ID restriction based on a different station name."}
+{"review_id":"blind-124","verdict":"equivalent","reason":"Uses the provided project title in essays and project cost excluding optional support, matching the interpretation of project cost in the reference."}
+{"review_id":"blind-125","verdict":"model_error","reason":"Individual gender counts are returned without the requested numerical ratio."}
+{"review_id":"blind-126","verdict":"model_error","reason":"Grouping on first name merges employees with the same name and can cause unrelated sales to qualify the name."}
+{"review_id":"blind-127","verdict":"equivalent","reason":"Returns the starting station city for the identified trip by station ID."}
+{"review_id":"blind-128","verdict":"equivalent","reason":"Uses the stored manufacturer literal and counts customer rows."}
+{"review_id":"blind-129","verdict":"equivalent","reason":"Credit links the named Person and Episode. Each of the six matching episode credits occurs once and the candidate sums the episode vote column."}
+{"review_id":"blind-130","verdict":"equivalent","reason":"Returns paper titles joined to the conference URL."}
+{"review_id":"blind-131","verdict":"model_error","reason":"Counts one date value rather than all flights."}
+{"review_id":"blind-132","verdict":"model_error","reason":"Truncated chain of intersections also omits the intelligence filter."}
+{"review_id":"blind-133","verdict":"model_error","reason":"Uses a labor-cost aggregate for student reach and omits the project cost."}
+{"review_id":"blind-134","verdict":"model_error","reason":"Tests population on the joined country table and does not use the postal state code."}
+{"review_id":"blind-135","verdict":"model_error","reason":"Filters by an unrelated episode image and omits the person."}
+{"review_id":"blind-136","verdict":"reference_error","reason":"There are six B registrations but five distinct students with intelligence 3. The prompt counts students and the reference counts registrations."}
+{"review_id":"blind-137","verdict":"model_error","reason":"Joins postal records only by state, causing multiplication, and reads the wrong geography fields."}
+{"review_id":"blind-138","verdict":"model_error","reason":"Uses Single where the only single release type value in this snapshot is lowercase single; equality is case-sensitive."}
+{"review_id":"blind-139","verdict":"model_error","reason":"Returns repeated makes once per shipment. The requested brand values form a distinct set with three makes in this snapshot."}
+{"review_id":"blind-140","verdict":"equivalent","reason":"Averages prices in the specified range."}
+{"review_id":"blind-141","verdict":"model_error","reason":"Averages student identifiers instead of calculating the average registration count by course."}
+{"review_id":"blind-142","verdict":"model_error","reason":"Omits the 10-star condition."}
+{"review_id":"blind-143","verdict":"model_error","reason":"congress has no coordinate columns; they belong to zip_data."}
+{"review_id":"blind-144","verdict":"model_error","reason":"Reads postal population from the country table."}
+{"review_id":"blind-145","verdict":"model_error","reason":"Adds intelligence and course ID to the requested names and courses."}
+{"review_id":"blind-146","verdict":"model_error","reason":"Omits ZIP codes and relies on country in zip_data."}
+{"review_id":"blind-147","verdict":"equivalent","reason":"Matches the stored start-station name and returns that station's city for trip 4069."}
+{"review_id":"blind-148","verdict":"model_error","reason":"Uses a different starting station and adds an unrequested duration filter."}
+{"review_id":"blind-149","verdict":"equivalent","reason":"Correctly follows the district ZIP mapping and returns both labeled coordinates."}
+{"review_id":"blind-150","verdict":"equivalent","reason":"Returns the starting-station city for the identified trip by station ID."}
+{"review_id":"blind-151","verdict":"model_error","reason":"Adds a gender restriction and intersects counts instead of dividing knife and handgun counts."}
+{"review_id":"blind-152","verdict":"equivalent","reason":"Looks up the country ID for Cyprus."}
+{"review_id":"blind-153","verdict":"model_error","reason":"zip_congress is only a ZIP-to-district bridge and has no longitude or latitude."}
+{"review_id":"blind-154","verdict":"equivalent","reason":"Returns distinct end-station names for the specified start-station name."}
+{"review_id":"blind-155","verdict":"model_error","reason":"Returns gender counts instead of the requested ratio and uses White where the race code is W."}
+{"review_id":"blind-156","verdict":"model_error","reason":"The candidate omits the phone submission filter and uses the call log outcome rather than the complaint timely-response field."}
+{"review_id":"blind-157","verdict":"model_error","reason":"Intersects total episode votes with 10-star votes rather than linking the keyword and star rating."}
+{"review_id":"blind-158","verdict":"equivalent","reason":"Joins universities to their country and yearly staff ratios with the requested filters."}
+{"review_id":"blind-159","verdict":"unresolved","reason":"The reference can return sales for multiple products of the same name. Name is not UNIQUE, so the scalar subquery can discard matches. The singular wording leaves its applicability disputed."}
+{"review_id":"blind-160","verdict":"equivalent","reason":"Returns paper titles joined to the conference URL."}
+{"review_id":"blind-161","verdict":"model_error","reason":"When listing quantities for Blade the query repeats each historical quantity value per sale; the reference reports distinct quantity values."}
+{"review_id":"blind-162","verdict":"model_error","reason":"Adds an arbitrary time range and replaces the exact station name."}
+{"review_id":"blind-163","verdict":"equivalent","reason":"Looks up the requested description by essay title."}
+{"review_id":"blind-164","verdict":"model_error","reason":"Returns airport codes rather than destination cities."}
+{"review_id":"blind-165","verdict":"equivalent","reason":"Counts subscriber trip records from the requested starting station."}
+{"review_id":"blind-166","verdict":"equivalent","reason":"Counts universities associated with Turkey."}
+{"review_id":"blind-167","verdict":"reference_error","reason":"The candidate tests the destination's city and state. The reference tests customer headquarters state, which is independent of the shipment destination."}
+{"review_id":"blind-168","verdict":"equivalent","reason":"Counts papers joined to the full conference name and publication year."}
+{"review_id":"blind-169","verdict":"equivalent","reason":"Returns paper titles joined to the conference URL."}
+{"review_id":"blind-170","verdict":"equivalent","reason":"Returns first and last names and registered course names under both student filters."}
+{"review_id":"blind-171","verdict":"model_error","reason":"Undergraduate degree is stored as UG; the bachelor literal misses those students."}
+{"review_id":"blind-172","verdict":"model_error","reason":"Intersects a count with student IDs and does not constrain by intelligence."}
+{"review_id":"blind-173","verdict":"unresolved","reason":"Applies the threshold per employee total; the prompt may refer to a single transaction."}
+{"review_id":"blind-174","verdict":"equivalent","reason":"Selects the yearly student count for the specified university and year."}
+{"review_id":"blind-175","verdict":"model_error","reason":"Returns student IDs instead of names and courses."}
+{"review_id":"blind-176","verdict":"model_error","reason":"FL_DATE stores the unpadded slash date. The ISO literal drops the target day."}
+{"review_id":"blind-177","verdict":"model_error","reason":"Returns a station name and orders by trip ID rather than duration."}
+{"review_id":"blind-178","verdict":"model_error","reason":"Searches artist rather than the named release."}
+{"review_id":"blind-179","verdict":"model_error","reason":"Returns release type and tests the release name instead of the tag."}
+{"review_id":"blind-180","verdict":"equivalent","reason":"Returns paper titles joined to the conference URL."}
+{"review_id":"blind-181","verdict":"equivalent","reason":"Counts papers joined to the full conference name and publication year."}
+{"review_id":"blind-182","verdict":"equivalent","reason":"Returns the stored 10-star vote count for the episode matched by keyword."}
+{"review_id":"blind-183","verdict":"model_error","reason":"Undergraduate degree is stored as UG; the bachelors literal misses those students."}
+{"review_id":"blind-184","verdict":"model_error","reason":"Requires both release types on a single field using AND."}
+{"review_id":"blind-185","verdict":"equivalent","reason":"Returns yearly student staff ratios for the requested university."}
