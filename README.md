@@ -1,82 +1,89 @@
-# Text-to-SQL · 7B 模型后训练与评测
+# Text-to-SQL · 7B 语言模型后训练
 
-在单卡上完成 Qwen2.5-Coder-7B-Instruct 的混合数据 QLoRA SFT 和执行奖励 GRPO。统一使用 Spider 开发集 1,032 题和 BIRD Train 内部开发集 512 题评测。SFT 使用 6,573 条样本，标准 GRPO 使用独立题池中的 256 道题。
+基于 Qwen2.5-Coder-7B-Instruct 构建可执行 SQL 生成系统，覆盖多源训练数据构建、单卡 QLoRA 监督微调、基于 SQL 执行结果的 GRPO 强化学习，以及统一的模型评测与误差分析。
 
-| 同卡主 EX 变化 | Spider | BIRD Train 内部开发集 |
-| --- | ---: | ---: |
-| 混合 SFT 相对原始底座 · RTX 4090 | +1.55 个百分点 | +2.54 个百分点 |
-| 标准 GRPO 相对 SFT · RTX A5000 | +0.10 个百分点 | +1.37 个百分点 |
-| 分层惩罚与动态补采样相对标准 GRPO · RTX A5000 | −0.39 个百分点 | −1.17 个百分点 |
+**Python · PyTorch · Transformers · PEFT · TRL · SQLite · SwanLab**
 
-标准 GRPO 的主 EX 为 Spider **78.97%（815/1,032）**、BIRD 内部开发集 **41.41%（212/512）**。分层惩罚与动态补采样提高了单位训练时间的有效组数，两集主 EX 均下降。[完整评测报告与复算命令](docs/experiments/m4-evaluation.md) · [逐题归档与核验记录](evaluation/baselines/m4/)
+## 实验结果
 
-## 仓库结构
+在冻结的 Spider 开发集（1,032 题）和 BIRD Train 内部开发集（512 题）上，标准 GRPO 模型的执行准确率（EX）达到 **78.97%** 和 **41.41%**。
 
-| 目录 | 内容 |
-| --- | --- |
-| `posttrain/` | 7B 基线评测、混合数据构建、QLoRA SFT、GRPO 与报告入口 |
-| `runtime/` | Schema 检索、SQL 校验与只读 SQLite 执行器 |
-| `evaluation/` | 结果比较、指标汇总与逐题归档 |
-| `tests/` | CPU 单元测试 |
+| 模型 | 评测 GPU | Spider EX | BIRD 内部开发 EX |
+| --- | --- | ---: | ---: |
+| E0 · 原始 7B Instruct | RTX 4090 | 76.84% | 38.48% |
+| E1 · 混合数据 QLoRA SFT | RTX 4090 | 78.39% | 41.02% |
+| E1 · 同一 SFT 适配器 | RTX A5000 | 78.88% | 40.04% |
+| E2 · 标准 GRPO | RTX A5000 | **78.97%** | **41.41%** |
+| E3 · 分层惩罚 + 动态补采样 | RTX A5000 | 78.59% | 40.23% |
 
-实现使用 Python 3.12、PyTorch、Transformers、PEFT、bitsandbytes、TRL、SQLite 与 SwanLab。完整实验配置和结果见 [M4 评测报告](docs/experiments/m4-evaluation.md)，逐题预测及评分归档位于 `evaluation/baselines/`，可在 CPU 上复算。
+- 混合 SFT 相对原始底座分别提升 **1.55、2.54 个百分点**（RTX 4090）。
+- 标准 GRPO 相对同卡 SFT 分别提升 **0.10、1.37 个百分点**（RTX A5000）；BIRD 复算受执行超时边界影响，增益为 1.17 个百分点。
+- E3 每 GPU 小时有效组数由 72.79 增至 82.66，但两集 EX 下降，记录了采样效率与准确率之间的实际权衡。
 
-## 历史实验 · 3B 模型的执行奖励与跨库泛化
+所有模型采用同一冻结题单、提示模板、单次贪心解码及执行评分；BIRD 数据来自 Train 按库划分的内部开发集，成绩采用项目主 EX 口径。
 
-**在一张 24 GB RTX A5000 上微调 Qwen2.5-Coder-3B-Instruct，Spider 开发集单次执行准确率从 51.55% 提升到 74.32%。** 第二个训练种子为 73.64%。所有组在相同的 1,032 题上使用同一 CUDA/BF16 推理后端、冻结提示和单次贪心解码。
+[完整评测报告](docs/experiments/m4-evaluation.md) · [原始评分与复算归档](evaluation/baselines/m4/) · [冻结评测协议](evaluation/baselines/m1-1/README.md)
 
-[双种子训练报告](docs/experiments/sft-training.md) · [SwanLab 看板说明](docs/experiments/sft-training.md#swanlab-展示) · [数据与复现](docs/experiments/posttraining.md) · [版本与许可](docs/README.md#版本与许可)
+## 方法与实现
 
-### 3B 实验结果
+```mermaid
+flowchart TD
+    A[Spider / BIRD Train / SynSQL] --> B[分库、去重与参考 SQL 回放]
+    B --> C[6,573 条 SFT 样本]
+    B --> D[1,508 道独立 GRPO 预留题]
+    C --> E[QLoRA SFT]
+    E --> F[GRPO]
+    D -->|正式训练选取 256 题| F
+    F --> G[每题采样 4 条 SQL]
+    G --> H[SQL 校验与只读执行]
+    H --> I[二值奖励、过滤与组内优势]
+    I --> F
+    E --> J[冻结开发集评测]
+    F --> J
+    J --> K[EX、逐题得失与资源统计]
+```
 
-从 5,370 道候选中构建[5,352 条监督样本](docs/experiments/sft-data.md)，覆盖 112 个训练库。开发集来自另外 20 个库。报告采用项目单实例执行口径，保留集尚未验收。
+| 模块 | 实现要点 | 代码 |
+| --- | --- | --- |
+| 数据工程 | 三来源混合、分库隔离、题单互斥检查、SQL 执行回放与数据哈希 | [m2_data.py](posttrain/m2_data.py) |
+| Schema 检索 | 基于 BM25 的数据库 Schema 检索，构造问题与 Schema 提示 | [schema_retrieval.py](runtime/schema_retrieval.py) · [protocol.py](posttrain/protocol.py) |
+| 监督微调 | NF4 量化、LoRA、SQL 目标 token 掩码，支持长样本训练和适配器重载 | [m2_e1.py](posttrain/m2_e1.py) |
+| 强化学习 | 每题 4 个候选，结果匹配二值奖励，过滤争议组及全同奖励组，记录有效更新 | [m3_grpo.py](posttrain/m3_grpo.py) |
+| 执行安全与评分 | SQL 结构校验、只读 SQLite、超时和结果行数上限、结果比较 | [sql_execution.py](runtime/sql_execution.py) · [result_comparison.py](evaluation/result_comparison.py) |
+| 评测与复算 | 按题目 ID 对齐评测记录，汇总 EX、可执行率、错误类别和资源成本 | [m4_report.py](posttrain/m4_report.py) |
 
-| 模型 | 原始 EX | 仅去围栏 EX | 469 对不同问法都答对 |
-|---|---:|---:|---:|
-| Base | 532/1,032 | 670/1,032 | 189 |
-| SFT-42 | 767/1,032 | 767/1,032 | 323 |
-| SFT-43 | 760/1,032 | 760/1,032 | 315 |
+正式 SFT 训练峰值保留显存为 19.01 GiB，训练命令耗时 45.76 分钟。标准 GRPO 使用 256 道独立训练题、49 次有效更新，在 RTX A5000 上累计训练循环耗时 62.64 分钟。训练期间通过 SwanLab 与原始日志追踪配置及逐步指标。
 
-原始增益有一部分来自格式改善。去除完整 SQL 围栏后，两个种子仍分别提高 9.40 和 8.72 个百分点。[逐题与按库比较](evaluation/baselines/pt2-3/comparison.json)列出改对、改错及按库重采样区间。[历史 MLX 基线](docs/experiments/base.md)保留用于复现。
+## 快速复算
 
-[CPU 反例试验](docs/experiments/pilot.md)在 8 个留出训练库确认 23 个反例。覆盖优先选择两个实例检出 17 个，随机选择两个的期望为 17.71 个。样本少且只覆盖聚合错误，暂停多实例奖励训练。
-
-Spider 预检中，单模型盲审在 50 条正奖励候选中判定 5 条模型错误。按库留出的 64 题上，执行感知与固定组每万生成 token 分别产生 21.96 和 23.94 个混合组。两个门槛均未通过。[原实验与归档](docs/experiments/research.md#自适应采样预检)
-
-[BIRD 留出审计](evaluation/baselines/r1-6/README.md)有 28/128 道混合题，其中 8 道含有问题或未决的正优势，超过预设上限 1 道。本轮停止 GRPO。[512 题 Gold 续训](evaluation/baselines/r2-1/README.md)使 BIRD 内部开发 EX 从 25.00% 变为 25.78%，按库配对区间含零。
-
-[R2-2 奖励投机回放](evaluation/baselines/r2-2/README.md)中，基础库单实例奖励误奖 22/28 条人工反例，3 个全错组出现正优势。加入人工构造的区分证据后误奖和全错组正优势均为零，14 条正确对照全部获奖。
-
-[R2-3 可靠性筛选](evaluation/baselines/r2-3/README.md)屏蔽这 22 条误奖候选，同时屏蔽 7 条正确改写。旧留出数据在全部参考假定可靠时仅剩 13 条正奖、3 道混合题、2 库，低于 R1-6 门槛。新 BIRD 独立留出库不足，因此停止本轮 GRPO。
-
-### Spider 分区
-
-| 分区 | 问题数 | 数据库数 | 用途 |
-|---|---:|---:|---|
-| `sft` | 5,370 | 112 | 首轮监督微调候选，筛选后 5,352 条 |
-| `feedback` | 1,550 | 28 | 筛选后 128 题预检，另封存 512 题供选做的 Spider Gold 使用 |
-| `dev` | 1,032 | 20 | 开发、选型和错误分析 |
-| `reserve` | 1,447 | 40 | 冻结方案后一次性评估 |
-
-## 本地复现数据审计
-
-使用 Python 3.12。按[数据准备说明](docs/experiments/posttraining.md#数据准备)解压 Spider 1.0 后，在仓库根目录运行。已有匹配的 `data/processed/spider.jsonl` 可跳过转换。
+安装 [uv](https://docs.astral.sh/uv/) 和 Python 3.12，在仓库根目录执行以下命令。归档汇总复算只需 CPU、Python 环境和仓库内的冻结输入及逐题评分。
 
 ```sh
 uv sync --locked --python 3.12
-.venv/bin/python -m data.convert_datasets spider
-.venv/bin/python -m posttrain.spider
-.venv/bin/python -m unittest discover -s tests
+archive=evaluation/baselines/m4
+mkdir -p evaluation/results
+work=$(mktemp -d evaluation/results/m4-replay.XXXXXX)
+mkdir "$work/inputs"
+tar -xzf "$archive/m1-inputs.tar.gz" -C "$work/inputs"
+.venv/bin/python -m posttrain.m4_report "$work/inputs" \
+  evaluation/baselines/m1-2 evaluation/baselines/m2-3 "$archive/e1-a5000" \
+  "$archive/e2" "$work/rebuilt" --e3 "$archive/e3"
+cmp "$archive/summary.json" "$work/rebuilt/summary.json"
 ```
 
-校验仅需 CPU、Spider 标注与 SQLite 文件。入口会检查样本来源、数据库哈希、分区交集和成员清单。新流程只通过 [posttrain.spider](posttrain/spider.py) 读取冻结分区。
+复算已覆盖 12,352 条归档评分记录。重新执行 SQL、构建训练样本或训练模型，需要另外准备对应数据集、SQLite 快照及模型权重。
 
-准备好本地分词器后，执行 `HF_HUB_OFFLINE=1 .venv/bin/python -m posttrain.check_protocol` 可复核输入和开发集参考结果。[评测清单](posttrain/protocol.lock.json)
+[数据准备](docs/experiments/posttraining.md#数据准备) · [混合数据构建](docs/experiments/m2-data.md) · [QLoRA 训练](docs/experiments/m2-e1.md) · [GRPO 训练](docs/experiments/m3-e2.md)
 
-执行 `HF_HUB_OFFLINE=1 .venv/bin/python -m posttrain.base_report` 可从归档的生成 token 重新评分，无需加载权重。
+## 仓库导航
 
-## 为什么重做对照
+| 目录 | 内容 |
+| --- | --- |
+| [`data/`](data/) | 数据转换、采样来源与格式定义 |
+| [`runtime/`](runtime/) | Schema 检索、SQL 校验、SQLite 执行 |
+| [`posttrain/`](posttrain/) | 数据构建、SFT、GRPO 与实验复现入口 |
+| [`evaluation/`](evaluation/) | 执行结果比较、评测报告和实验归档 |
+| [`tests/`](tests/) | 单元测试与奖励反例回归 |
+| [`docs/`](docs/) | 实验设计、训练报告与复现说明 |
 
-在[旧固定评测](docs/experiments/posttraining.md#旧实验为什么值得重做)的 360 道 Spider 题上，基座加 BM25 答对 261 道，混合 SFT 答对 278 道。继续 DPO 后答对 255 道，继续 GRPO 后答对 275 道。旧 GRPO 的 800 个题组中有 647 组全对，只有 123 组同时出现正确和错误答案。这批训练题曾用于 SFT。
-
-新实验把第二阶段的数据库从首轮 SFT 中留出，单独测量新数据与优化方法各自的收益。旧固定评测覆盖了全部 40 个测试库，保留集只承诺与本轮训练、开发分库，并排除旧题及可识别的重复题。所有成绩均按项目口径报告。
+完整文档见[文档索引](docs/README.md)。此前 3B 的双种子 SFT、跨库泛化及奖励投机反例见 [3B 历史实验](docs/experiments/3b-overview.md)。模型和数据版本及许可见[版本与许可](docs/README.md#版本与许可)。

@@ -1,18 +1,0 @@
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.00it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.15s/it]
-sampled 8/128
-sampled 16/128
-sampled 24/128
-sampled 32/128
-sampled 40/128
-sampled 48/128
-sampled 56/128
-sampled 64/128
-sampled 72/128
-sampled 80/128
-sampled 88/128
-sampled 96/128
-sampled 104/128
-sampled 112/128
-sampled 120/128
-sampled 128/128
-{"version": 1, "model": "Qwen2.5-Coder-3B-Instruct", "group": "sft-42", "adapter_sha256": "53de91f8dfe546c8c2dd08152b9d3efddb9be86a2f0aa9b8276571fcd80969f5", "plan_sha256": "f90d72faf50db59f94fc95dfa009fa49ed528c5089f68d813af01c266d9f662d", "protocol_sha256": "0240e341b4e808a3799ca6f870ff6bef1e4e721169a9073905a60d209a5f709b", "selection_seed": 42, "questions": 128, "candidates_per_question": 6, "batch_size": 8, "generation": {"do_sample": true, "num_beams": 1, "num_return_sequences": 6, "max_new_tokens": 256, "repetition_penalty": 1.0, "eos_token_id": [151645, 151643], "pad_token_id": 151643, "temperature": 1.0, "top_p": 1.0, "top_k": 0}, "dtype": "bfloat16", "device": "NVIDIA GeForce RTX 4090", "cuda": "12.6", "inputs_sha256": "425eeb10079cf72755f5a01be7f1008938d1793c36d99357d0283ecb76aff38b", "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5", "weights_sha256": {"config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae", "model-00001-of-00002.safetensors": "5b684409377e037e5ed75d680a070126e841dab17e8cb9a818868deadf01ab39", "model-00002-of-00002.safetensors": "8bc5227aae6174eaf0b589fd4fbeb0de046a1fc951a67f2d2538acad811e1068"}, "worker_sha256": "0b2b5097ade1cf27389eb36a958fd9f190522e847392a61721c800da16b838f6", "packages": {"torch": "2.7.1", "transformers": "4.53.3", "peft": "0.16.0"}, "candidate_sha256": "2fceca3a4f3b02b82c009f8b2331acd94f45eed553a0486d7b346665386e47ab", "seconds": 118.622776579, "peak_allocated": 12853801984}
