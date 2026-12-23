@@ -1,0 +1,39 @@
+{
+  "checked_sft_rows": 12388,
+  "frozen_rebuild": {
+    "byte_identical": true,
+    "first_attempt": "reference_timeout",
+    "matched_files": [
+      "manifest.json",
+      "members.jsonl",
+      "sft.jsonl"
+    ],
+    "replayed_additions": 5815,
+    "retried_reference_ids": [
+      "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:00005",
+      "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:01183"
+    ],
+    "successful_replay_grouping": "database_path"
+  },
+  "labels_prompt_hash_eos_verified": 12388,
+  "membership_sha256": "1613b6f4988038a283de16a74d5abc371a293a6737eb599676f9820a3dfdb418",
+  "overlap": {
+    "question": 0,
+    "same_snapshot_sql": 0,
+    "sample_id": 0
+  },
+  "reserved_grpo_rows": 1508,
+  "sequence_tokens": 9510644,
+  "sft_sha256": "5945682bbd6e16b7b5b16c559bafe22b8188d41ec219718e09ad486e25cc4b23",
+  "supervised_tokens": 736483,
+  "training_loader_check": {
+    "all_base_files_verified": true,
+    "base_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "rows": 12388
+  },
+  "unchanged_original_rows": 6573,
+  "unit_tests": {
+    "failed": 0,
+    "passed": 80
+  }
+}

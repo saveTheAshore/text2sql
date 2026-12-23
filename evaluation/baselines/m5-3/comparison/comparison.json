@@ -1,0 +1,332 @@
+{
+  "checkpoint": {
+    "adapter_config_sha256": "54690afb6d0bccd348184aba4602b60da901c14ae23316ae5dd64f3f67f5aec5",
+    "adapter_sha256": "4428ff1667ae7435348d58ba7d4b0e7d0b9af25d4052cb09e1362a7546306c77",
+    "batch": 377,
+    "checkpoint": "checkpoint-0377",
+    "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+    "effective_updates": 268,
+    "generated_tokens": 294550,
+    "groups": {
+      "active": 402,
+      "all_correct": 560,
+      "all_wrong": 377,
+      "disputed_candidate": 156,
+      "reference_unavailable": 12
+    },
+    "questions": 1507,
+    "state_sha256": "9310f64075facc1af81a942ff320e1be1c28c641135c9c11841a22a50c7f2792",
+    "training_loop_seconds": 14774.175419385
+  },
+  "e1_generation_run_sha256": "592f6163e26e2e06ee20e5a48f881b70631e4929d1da33e544ccb5c45559ab0e",
+  "evaluation_scope": "final-only; archived E1 reused by user request",
+  "final_generation_run_sha256": "30ed04e81d3d9f914313f1cda82611b5dff69643ae366b0cfb77e9d27169c159",
+  "freeze_sha256": "b070480d834918c3c18ec4279fa276a4e30cdaf19f12f118c90c07972161a7e1",
+  "score_replay": {
+    "E1_reused": {
+      "bird": {
+        "changed": [],
+        "rescore_bird_correct": 220,
+        "rescore_correct": 210,
+        "rescore_executable": 481
+      },
+      "spider": {
+        "changed": [],
+        "rescore_correct": 809,
+        "rescore_executable": 1000
+      }
+    },
+    "final": {
+      "bird": {
+        "changed": [],
+        "rescore_bird_correct": 229,
+        "rescore_correct": 219,
+        "rescore_executable": 478
+      },
+      "spider": {
+        "changed": [],
+        "rescore_correct": 817,
+        "rescore_executable": 1001
+      }
+    }
+  },
+  "splits": {
+    "bird": {
+      "delta_bird_ex_pp": 1.7578125,
+      "delta_correct": 9,
+      "delta_ex_pp": 1.7578125,
+      "delta_executable_pp": -0.5859375,
+      "e1": {
+        "bird_correct": 220,
+        "correct": 210,
+        "ex": 0.41015625,
+        "executable": 481,
+        "generation": {
+          "generated_tokens": 28082,
+          "input_tokens": 292307,
+          "peak_allocated_bytes": 17685288448,
+          "peak_reserved_bytes": 18884853760,
+          "questions": 512,
+          "seconds": 182.1317437080006,
+          "tokens_sha256": "e536dfbefa95c889f6f2b08c0c357f7a2c67316b2cd59eb4675efb586dcc7b2d"
+        },
+        "predictions_sha256": "0218be817b6a4d6324fa7ac34ac997a3462ffaed4c20d3c1fecd0046e78f16dc",
+        "score_seconds": 32.48466425799961,
+        "status": {
+          "correct": 210,
+          "different_result": 261,
+          "execution_error": 1,
+          "length": 1,
+          "timeout": 2,
+          "truncated": 10,
+          "validation_error": 27
+        },
+        "total": 512,
+        "valid_sql_rate": 0.939453125
+      },
+      "final": {
+        "bird_correct": 229,
+        "correct": 219,
+        "ex": 0.427734375,
+        "executable": 478,
+        "generation": {
+          "generated_tokens": 27586,
+          "input_tokens": 292307,
+          "peak_allocated_bytes": 17685288448,
+          "peak_reserved_bytes": 18884853760,
+          "questions": 512,
+          "seconds": 189.76156700200045,
+          "tokens_sha256": "bc8a52ba5896647aae6055ab66bd2d3cc99325886e3a90fb16f6b2ab56bebdb1"
+        },
+        "predictions_sha256": "f71c28aa667b04a14b2cbd22d04c96be3e9b04e6c11acf8fb0bb81959023259b",
+        "score_seconds": 30.747061383999608,
+        "status": {
+          "correct": 219,
+          "different_result": 251,
+          "execution_error": 1,
+          "timeout": 2,
+          "truncated": 8,
+          "validation_error": 31
+        },
+        "total": 512,
+        "valid_sql_rate": 0.93359375
+      },
+      "paired": {
+        "both_correct": 206,
+        "both_wrong": 289,
+        "improved": 13,
+        "regressed": 4
+      },
+      "pairs_sha256": "8dd00dd177c00d58e16fbe472e023899e1c9632143971bb7998e7ff852b470fd",
+      "total": 512
+    },
+    "spider": {
+      "delta_correct": 8,
+      "delta_ex_pp": 0.7751937984496124,
+      "delta_executable_pp": 0.09689922480620156,
+      "e1": {
+        "correct": 809,
+        "ex": 0.7839147286821705,
+        "executable": 1000,
+        "generation": {
+          "generated_tokens": 29962,
+          "input_tokens": 406288,
+          "peak_allocated_bytes": 16821745664,
+          "peak_reserved_bytes": 17507024896,
+          "questions": 1032,
+          "seconds": 218.7194643620005,
+          "tokens_sha256": "ee3ccd090155abbc11fad9307b8da855f12d0548c2206540d866647660d37ef5"
+        },
+        "predictions_sha256": "ed3e895204564756bb1a76f2188151be44b866b1a6fd6beeda4b2a0849ff2dcc",
+        "score_seconds": 5.744507768000403,
+        "status": {
+          "correct": 809,
+          "different_result": 191,
+          "length": 1,
+          "validation_error": 31
+        },
+        "total": 1032,
+        "valid_sql_rate": 0.9689922480620154
+      },
+      "final": {
+        "correct": 817,
+        "ex": 0.7916666666666666,
+        "executable": 1001,
+        "generation": {
+          "generated_tokens": 29149,
+          "input_tokens": 406288,
+          "peak_allocated_bytes": 16821745664,
+          "peak_reserved_bytes": 17507024896,
+          "questions": 1032,
+          "seconds": 227.3761852560001,
+          "tokens_sha256": "19968e109d4abf0ceae3fd14a28f2d4fa561122d9eca2af322031a46d94df1d6"
+        },
+        "predictions_sha256": "df2fca207612c0c460be43e4f6d1e98f38ae642b8ef5cf5dbcb28e84b9eaa1e7",
+        "score_seconds": 5.29213981599969,
+        "status": {
+          "correct": 817,
+          "different_result": 184,
+          "validation_error": 31
+        },
+        "total": 1032,
+        "valid_sql_rate": 0.9699612403100775
+      },
+      "paired": {
+        "both_correct": 798,
+        "both_wrong": 204,
+        "improved": 19,
+        "regressed": 11
+      },
+      "pairs_sha256": "15da74e1f89c1ff83c058a8e9a6d1f869c59e5150fa442193175d04103c26a5c",
+      "total": 1032
+    }
+  },
+  "training_metrics": {
+    "active_by_source": {
+      "bird": 218,
+      "spider": 129,
+      "synsql": 55
+    },
+    "active_per_10k_tokens": 13.647937531828212,
+    "candidate_status": {
+      "correct": 3510,
+      "different_result": 1635,
+      "execution_error": 36,
+      "length": 32,
+      "timeout": 2,
+      "truncated": 5,
+      "validation_error": 760
+    },
+    "device_migrations": [
+      {
+        "after_batch": 80,
+        "after_effective_updates": 58,
+        "after_elapsed_seconds": 2593.241690616,
+        "after_generated_tokens": 58163,
+        "after_questions": 320,
+        "checkpoint": "checkpoint-0080",
+        "checkpoint_adapter_sha256": "3b07e2d8156df88a3430892c0163334f3d1376c000f8b75bbf4720b105ce9bf5",
+        "checkpoint_state_sha256": "b82033660ed65929a2b055e3d8358d9d44ce2c9dfa7c0cab57f48360fd797f1b",
+        "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+        "from": {
+          "cuda": "12.6",
+          "device": "NVIDIA GeForce RTX 4090",
+          "device_memory_bytes": 25386352640,
+          "packages": {
+            "accelerate": "1.8.1",
+            "bitsandbytes": "0.46.1",
+            "peft": "0.16.0",
+            "swanlab": "0.10.7",
+            "torch": "2.7.1",
+            "transformers": "4.53.3",
+            "trl": "0.20.0"
+          }
+        },
+        "to": {
+          "cuda": "12.6",
+          "device": "NVIDIA GeForce RTX 3090",
+          "device_memory_bytes": 25430786048,
+          "packages": {
+            "accelerate": "1.8.1",
+            "bitsandbytes": "0.46.1",
+            "peft": "0.16.0",
+            "swanlab": "0.10.7",
+            "torch": "2.7.1",
+            "transformers": "4.53.3",
+            "trl": "0.20.0"
+          }
+        }
+      },
+      {
+        "after_batch": 160,
+        "after_effective_updates": 120,
+        "after_elapsed_seconds": 6476.698679654,
+        "after_generated_tokens": 123246,
+        "after_questions": 640,
+        "checkpoint": "checkpoint-0160",
+        "checkpoint_adapter_sha256": "7bfa7494c3b628dac5a5596e476234de788cfbc1de8e9218e2f003b149f0585d",
+        "checkpoint_state_sha256": "55d1410f4f725edca33107b92a85efb3aa04cf45a1715aa106ba3f0fafc4bb08",
+        "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+        "from": {
+          "cuda": "12.6",
+          "device": "NVIDIA GeForce RTX 3090",
+          "device_memory_bytes": 25430786048,
+          "packages": {
+            "accelerate": "1.8.1",
+            "bitsandbytes": "0.46.1",
+            "peft": "0.16.0",
+            "swanlab": "0.10.7",
+            "torch": "2.7.1",
+            "transformers": "4.53.3",
+            "trl": "0.20.0"
+          }
+        },
+        "to": {
+          "cuda": "12.6",
+          "device": "NVIDIA GeForce RTX 4090",
+          "device_memory_bytes": 23785373696,
+          "packages": {
+            "accelerate": "1.8.1",
+            "bitsandbytes": "0.46.1",
+            "peft": "0.16.0",
+            "swanlab": "0.10.7",
+            "torch": "2.7.1",
+            "transformers": "4.53.3",
+            "trl": "0.20.0"
+          }
+        }
+      }
+    ],
+    "effective_updates": 268,
+    "generated": 5980,
+    "generated_tokens": 294550,
+    "generation_peak_reserved": 12878610432,
+    "generation_tokens_per_second": 21.449764707274298,
+    "groups": {
+      "active": 402,
+      "all_correct": 560,
+      "all_wrong": 377,
+      "disputed_candidate": 156,
+      "reference_unavailable": 12
+    },
+    "positive_advantage_per_10k_tokens": 28.450178237990155,
+    "positive_advantage_slots": 838,
+    "positive_slots": 3510,
+    "seconds_per_effective_update": 55.130112467589555,
+    "training_device_segments": [
+      {
+        "device": "NVIDIA GeForce RTX 4090",
+        "effective_updates": 58,
+        "first_batch": 1,
+        "generated_tokens": 58163,
+        "last_batch": 80,
+        "training_seconds": 2593.241690616
+      },
+      {
+        "device": "NVIDIA GeForce RTX 3090",
+        "effective_updates": 62,
+        "first_batch": 81,
+        "generated_tokens": 65083,
+        "last_batch": 160,
+        "training_seconds": 3883.4569890380003
+      },
+      {
+        "device": "NVIDIA GeForce RTX 4090",
+        "effective_updates": 148,
+        "first_batch": 161,
+        "generated_tokens": 171304,
+        "last_batch": 377,
+        "training_seconds": 8298.17146166
+      }
+    ],
+    "update_peak_reserved": 12704546816
+  },
+  "training_report_sha256": "dfe05fb49b787c1848223e3a92a3be67fea761d83f9c6bac91fdbd2d473895d7",
+  "unscored_checkpoints": [
+    "checkpoint-0064",
+    "checkpoint-0128",
+    "checkpoint-0192",
+    "checkpoint-0256",
+    "checkpoint-0320"
+  ]
+}

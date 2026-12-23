@@ -1,0 +1,6 @@
+2026-12-23T11:17:48+08:00
+Final-model-only generation; reuse archived E1
+spider 809 817 {'both_correct': 798, 'both_wrong': 204, 'regressed': 11, 'improved': 19}
+bird 210 219 {'both_correct': 206, 'both_wrong': 289, 'improved': 13, 'regressed': 4}
+2026-12-23T11:27:25+08:00
+2026-12-23T11:27:25+08:00

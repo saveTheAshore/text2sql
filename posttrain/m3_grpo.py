@@ -556,6 +556,8 @@ def main():
     parser.add_argument("--resume", type=Path, help="Resume in the same output from a committed GRPO checkpoint")
     parser.add_argument("--vllm", action="store_true", help="Use vLLM rollouts with recorded behavior log probabilities")
     parser.add_argument("--pause-at-batch", type=int, help="Pause the M5-3 pilot at a committed checkpoint")
+    parser.add_argument("--allow-device-migration", action="store_true",
+                        help="Resume a verified M5-3 4090 checkpoint on an RTX 3090 or 5090")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--e3-short", action="store_true", help="Verify adaptive sampling on a frozen prefix")
     mode.add_argument("--e3", action="store_true", help="Train formal E3 on the full frozen question pool")
@@ -599,6 +601,8 @@ def main():
         or args.pause_at_batch % plan["checkpoint_interval"]
     ):
         parser.error("Pause is available only at an intermediate M5-3 pilot checkpoint")
+    if args.allow_device_migration and (not plan or plan["experiment"] != "M5-3" or not args.resume):
+        parser.error("Device migration requires a paused M5-3 formal run")
     adaptive = None
     if args.e3_short or args.e3:
         from posttrain.m3_e3 import LOOP_LIMIT_SECONDS, MAX_REFILL_ROUNDS, REWARDS, SHORT_QUESTIONS
@@ -669,10 +673,15 @@ def main():
     else:
         config["quotas"] = QUOTAS
     if args.resume:
-        previous = read_json(args.out / "config.json")
-        if config | {"worker_sha256": previous["worker_sha256"]} != previous:
-            raise ValueError("Resume config differs from the original")
-        config["initial_worker_sha256"] = previous["worker_sha256"]
+        if plan and plan["experiment"] == "M5-3":
+            from posttrain.m5_grpo_migration import resume_configuration
+
+            config = resume_configuration(args.out, args.resume, config, args.allow_device_migration)
+        else:
+            previous = read_json(args.out / "config.json")
+            if config | {"worker_sha256": previous["worker_sha256"]} != previous:
+                raise ValueError("Resume config differs from the original")
+            config["initial_worker_sha256"] = previous["worker_sha256"]
     else:
         save_json(args.out / "config.json", config)
     if args.vllm:

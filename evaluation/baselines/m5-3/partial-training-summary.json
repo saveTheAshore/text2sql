@@ -1,0 +1,37 @@
+{
+  "active_groups": 178,
+  "batches": 160,
+  "candidate_status": {
+    "correct": 1502,
+    "different_result": 665,
+    "execution_error": 14,
+    "length": 20,
+    "timeout": 2,
+    "truncated": 3,
+    "validation_error": 330
+  },
+  "checkpoint": "checkpoint-0160",
+  "checkpoint_state_sha256": "55d1410f4f725edca33107b92a85efb3aa04cf45a1715aa106ba3f0fafc4bb08",
+  "effective_updates": 120,
+  "evaluation_complete": false,
+  "generated": 2536,
+  "generated_tokens": 123246,
+  "groups": {
+    "active": 178,
+    "all_correct": 246,
+    "all_wrong": 150,
+    "disputed_candidate": 60,
+    "reference_unavailable": 6
+  },
+  "incorrect_positive_advantage_slots": 0,
+  "local_recovery_backup": "training/runs/m5-3-paused-0160",
+  "positive_advantage_slots": 361,
+  "processed_questions": 640,
+  "remaining_questions": 867,
+  "status": "user-stopped-after-complete-checkpoint",
+  "training_segment_seconds": {
+    "RTX 3090": 3883.4569890380003,
+    "RTX 4090": 2593.241690616
+  },
+  "verified": true
+}

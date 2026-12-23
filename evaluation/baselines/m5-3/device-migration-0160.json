@@ -1,0 +1,39 @@
+{
+  "after_batch": 160,
+  "after_effective_updates": 120,
+  "after_elapsed_seconds": 6476.698679654,
+  "after_generated_tokens": 123246,
+  "after_questions": 640,
+  "checkpoint": "checkpoint-0160",
+  "checkpoint_adapter_sha256": "7bfa7494c3b628dac5a5596e476234de788cfbc1de8e9218e2f003b149f0585d",
+  "checkpoint_state_sha256": "55d1410f4f725edca33107b92a85efb3aa04cf45a1715aa106ba3f0fafc4bb08",
+  "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+  "from": {
+    "cuda": "12.6",
+    "device": "NVIDIA GeForce RTX 3090",
+    "device_memory_bytes": 25430786048,
+    "packages": {
+      "accelerate": "1.8.1",
+      "bitsandbytes": "0.46.1",
+      "peft": "0.16.0",
+      "swanlab": "0.10.7",
+      "torch": "2.7.1",
+      "transformers": "4.53.3",
+      "trl": "0.20.0"
+    }
+  },
+  "to": {
+    "cuda": "12.6",
+    "device": "NVIDIA GeForce RTX 4090",
+    "device_memory_bytes": 23785373696,
+    "packages": {
+      "accelerate": "1.8.1",
+      "bitsandbytes": "0.46.1",
+      "peft": "0.16.0",
+      "swanlab": "0.10.7",
+      "torch": "2.7.1",
+      "transformers": "4.53.3",
+      "trl": "0.20.0"
+    }
+  }
+}

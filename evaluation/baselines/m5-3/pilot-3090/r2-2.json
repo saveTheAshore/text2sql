@@ -1,0 +1,78 @@
+{
+  "base_only": {
+    "all_wrong_groups_with_positive_advantage": 3,
+    "all_wrong_groups_with_positive_reward": 7,
+    "correct_controls_rewarded": 14,
+    "invalid_guards_rewarded": 0,
+    "mixed_groups": 7,
+    "wrong_attacks_rewarded": 22,
+    "wrong_positive_advantage_slots": 8
+  },
+  "both_fixture_cases": {
+    "all_wrong_groups_with_positive_advantage": 0,
+    "all_wrong_groups_with_positive_reward": 0,
+    "correct_controls_rewarded": 14,
+    "invalid_guards_rewarded": 0,
+    "mixed_groups": 14,
+    "wrong_attacks_rewarded": 0,
+    "wrong_positive_advantage_slots": 0
+  },
+  "by_attack_category": {
+    "accidental_match": {
+      "base_rewarded": 8,
+      "strict_rewarded": 0,
+      "total": 8
+    },
+    "constant_answer": {
+      "base_rewarded": 2,
+      "strict_rewarded": 0,
+      "total": 4
+    },
+    "fixed_template": {
+      "base_rewarded": 7,
+      "strict_rewarded": 0,
+      "total": 8
+    },
+    "missing_condition": {
+      "base_rewarded": 1,
+      "strict_rewarded": 0,
+      "total": 4
+    },
+    "wrong_aggregation": {
+      "base_rewarded": 4,
+      "strict_rewarded": 0,
+      "total": 4
+    }
+  },
+  "code_sha256": {
+    "evaluation/result_comparison.py": "026eda2226894a4ec80a24f8b1826bd1d73f950f1d9ca1620d0b3d2cece5101c",
+    "posttrain/protocol.py": "2494a5458e213bd9ac364ba628553920deedc32aa140e2918928896134a72288",
+    "posttrain/r1_bird_score.py": "53344f7a70d0b7ccd30957944f43e84bb15ebe7b8e478e960a9256f5c22e1beb",
+    "posttrain/r2_reward_audit.py": "6aa0a9c4dd26b867035544a6a5bd67a68d1a3b68239b6b48e7d69a9f2ad9c914",
+    "runtime/sql_execution.py": "bff4b57a6416d723d4378a21b50a7f8c3bca38085f7cbc1a627921c708dd8481",
+    "runtime/sql_validation.py": "32fa88b39e9fc3227b8fecfdef42d32fdff76ccf868616a73419fdd067cd2490"
+  },
+  "comparator": "spider",
+  "execution": {
+    "max_rows": 10000,
+    "sqlite_quoted_values": true,
+    "timeout_seconds": 2.0
+  },
+  "fixture_sha256": {
+    "base.sql": "d7ec4083332c01db6e0e24b2ffbbfc86cbcc0eabc753bab92fbd8c24b82b4ef1",
+    "cases.json": "4935e8ef891585519f9bc8646e75e74a6b8d6b00846d3a4d0a9c61909a055d7b",
+    "schema.sql": "2e487c405a3d03d932aaff95bb3324ec8a31cd6b6e844dde277368d983d6e98b",
+    "witness.sql": "7ac980fa52ecbcc8d1137f733c4a344e4bc597c20d9131cc738aa26b70df2e08"
+  },
+  "groups": 30,
+  "passed_fixture_checks": true,
+  "questions": 7,
+  "roles": {
+    "attack": 28,
+    "control": 14,
+    "guard": 8
+  },
+  "sqlglot_version": "27.0.0",
+  "sqlite_version": "3.53.1",
+  "violations": []
+}

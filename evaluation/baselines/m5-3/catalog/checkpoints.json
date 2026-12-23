@@ -1,0 +1,119 @@
+{
+  "checkpoints": [
+    {
+      "adapter_config_sha256": "f4998a3c2b363e1d33baa666b4b68831b2847dc22a92644e707eeddd34e774ad",
+      "adapter_sha256": "4167d5f7fffc6a8e8397cc418c09f0a3bf055bda814644ad850556a5b4ad08aa",
+      "batch": 64,
+      "checkpoint": "checkpoint-0064",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "effective_updates": 46,
+      "generated_tokens": 44955,
+      "groups": {
+        "active": 67,
+        "all_correct": 112,
+        "all_wrong": 59,
+        "disputed_candidate": 16,
+        "reference_unavailable": 2
+      },
+      "questions": 256,
+      "state_sha256": "c44f164a36b8552dfd937ce9cbf6b633191f4791960af26d32d59f687badcb77",
+      "training_loop_seconds": 2006.6238075380002
+    },
+    {
+      "adapter_config_sha256": "c5b1aa20e8b5574e3da5c0898641dc530f0e9c0e901b0eaaf5e12281f13fd888",
+      "adapter_sha256": "2ba1189bcc8ff637dfd996afaf82ef00d2b8af6ae03ca1fa07cee45085830943",
+      "batch": 128,
+      "checkpoint": "checkpoint-0128",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "effective_updates": 96,
+      "generated_tokens": 97914,
+      "groups": {
+        "active": 143,
+        "all_correct": 196,
+        "all_wrong": 118,
+        "disputed_candidate": 50,
+        "reference_unavailable": 5
+      },
+      "questions": 512,
+      "state_sha256": "8c0c6e630bea538e087d915a0007036f8c40ad8a6e0457659bb5bd2d397e2128",
+      "training_loop_seconds": 4966.131559346
+    },
+    {
+      "adapter_config_sha256": "54690afb6d0bccd348184aba4602b60da901c14ae23316ae5dd64f3f67f5aec5",
+      "adapter_sha256": "e037d6873194ee2b374ceb50b1ee362b83945529110f782ec7ebafb319882058",
+      "batch": 192,
+      "checkpoint": "checkpoint-0192",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "effective_updates": 145,
+      "generated_tokens": 148709,
+      "groups": {
+        "active": 211,
+        "all_correct": 291,
+        "all_wrong": 186,
+        "disputed_candidate": 72,
+        "reference_unavailable": 8
+      },
+      "questions": 768,
+      "state_sha256": "33bd567c94c5645f7fb916080c4c10c6c60da91f305403d08f9c5dc106d4fb04",
+      "training_loop_seconds": 7703.3639912359995
+    },
+    {
+      "adapter_config_sha256": "54690afb6d0bccd348184aba4602b60da901c14ae23316ae5dd64f3f67f5aec5",
+      "adapter_sha256": "f18d02e9b14bfbaa160cd862c2f5e1d2b7b52a10039f7702b1dcf42c91c404e2",
+      "batch": 256,
+      "checkpoint": "checkpoint-0256",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "effective_updates": 188,
+      "generated_tokens": 197894,
+      "groups": {
+        "active": 278,
+        "all_correct": 384,
+        "all_wrong": 250,
+        "disputed_candidate": 102,
+        "reference_unavailable": 10
+      },
+      "questions": 1024,
+      "state_sha256": "c97ffbac13c94414d88dc75ea329e04089cb4581a2ede48e30932ef62b609f82",
+      "training_loop_seconds": 10101.951391722
+    },
+    {
+      "adapter_config_sha256": "54690afb6d0bccd348184aba4602b60da901c14ae23316ae5dd64f3f67f5aec5",
+      "adapter_sha256": "b65a7144525d5fca5c2ee73e9c8c55d090abd04c9b547aec972e30fdfccee7a8",
+      "batch": 320,
+      "checkpoint": "checkpoint-0320",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "effective_updates": 235,
+      "generated_tokens": 251284,
+      "groups": {
+        "active": 343,
+        "all_correct": 478,
+        "all_wrong": 313,
+        "disputed_candidate": 134,
+        "reference_unavailable": 12
+      },
+      "questions": 1280,
+      "state_sha256": "5595007edc680c80bb4d535060197c4d830b769ba63047dbb3e5b95a143870a6",
+      "training_loop_seconds": 12720.374038238999
+    },
+    {
+      "adapter_config_sha256": "54690afb6d0bccd348184aba4602b60da901c14ae23316ae5dd64f3f67f5aec5",
+      "adapter_sha256": "4428ff1667ae7435348d58ba7d4b0e7d0b9af25d4052cb09e1362a7546306c77",
+      "batch": 377,
+      "checkpoint": "checkpoint-0377",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "effective_updates": 268,
+      "generated_tokens": 294550,
+      "groups": {
+        "active": 402,
+        "all_correct": 560,
+        "all_wrong": 377,
+        "disputed_candidate": 156,
+        "reference_unavailable": 12
+      },
+      "questions": 1507,
+      "state_sha256": "9310f64075facc1af81a942ff320e1be1c28c641135c9c11841a22a50c7f2792",
+      "training_loop_seconds": 14774.175419385
+    }
+  ],
+  "train_report_sha256": "dfe05fb49b787c1848223e3a92a3be67fea761d83f9c6bac91fdbd2d473895d7"
+}

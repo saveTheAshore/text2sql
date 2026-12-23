@@ -1,0 +1,16 @@
+{
+  "device": "NVIDIA GeForce RTX 4090 24 GB",
+  "e1_padded_tokens": 4188963,
+  "e1_training_seconds": 2643.735127656,
+  "experiment": "M5-2",
+  "longest_sequence": 3055,
+  "manifest_sha256": "195b1fee1d6e9993ce33f9bd44d03d09f98cd6d6090ce591d8eaf0fc1c1f0878",
+  "nonpadding_tokens": 9510644,
+  "projected_padded_tokens": 9513728,
+  "projected_training_seconds": 6004.3,
+  "recommended_reservation_hours": 3,
+  "samples": 12388,
+  "steps": 3097,
+  "supervised_tokens": 736483,
+  "training_hours_estimated": 1.668
+}

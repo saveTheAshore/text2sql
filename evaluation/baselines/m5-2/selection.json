@@ -1,0 +1,39 @@
+{
+  "additional_sft_epoch": "deferred; the one-epoch expansion did not improve the two-set primary EX",
+  "comparison_sha256": "74f8c920c24d38305b165bd4d17274f58b9e68f4a1aea71edb5fa2883f13a1da",
+  "expanded_adapter_local_backup": "training/runs/m5-2/adapter",
+  "expanded_adapter_sha256": "a4683fb7dc5e5f64f5379a52ba8643760907018749705f19e0203c4f98269060",
+  "experiment": "M5-2",
+  "main_ex": {
+    "bird": {
+      "e1": {
+        "correct": 210,
+        "total": 512
+      },
+      "expanded": {
+        "correct": 211,
+        "total": 512
+      }
+    },
+    "spider": {
+      "e1": {
+        "correct": 809,
+        "total": 1032
+      },
+      "expanded": {
+        "correct": 800,
+        "total": 1032
+      }
+    }
+  },
+  "reason": "Expanded SFT loses nine Spider correct answers and gains one BIRD primary correct answer. Both pooled and equal-dataset primary EX decline; BIRD collection EX improves. Preserve expanded SFT as an evaluated alternative; use E1 for the planned standard GRPO scale comparison.",
+  "selected_adapter_config_sha256": "d74963b0105791620be5fb279db6c8a3980179fd7d7665971c6b7a3dafe1afed",
+  "selected_adapter_sha256": "bd526446edf4000742055d5471e1edc930e2dfbbfc3dbc578de3a952ba778ec1",
+  "selected_start": "E1",
+  "selected_training_report_sha256": "41a9e1b4d263639c23cd1f04fa9a8bfa38722f31279e75b3904549dfcde7e317",
+  "total_correct": {
+    "e1": 1019,
+    "expanded": 1011,
+    "total": 1544
+  }
+}

@@ -1,0 +1,42 @@
+2026-12-22T21:10:16+08:00
+swanlab: Tracking run with swanlab version 0.10.7
+swanlab: 💾 Run data saved at 
+/root/text2sql/evaluation/results/m5-3/pilot/swanlab/run-20261222_211103-fmxxr5v
+i
+swanlab: ⚡️ Run `swanlab sync 
+/root/text2sql/evaluation/results/m5-3/pilot/swanlab/run-20261222_211103-fmxxr5v
+i` to sync this run
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:16<00:49, 16.40s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:35<00:35, 17.76s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:52<00:17, 17.44s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:55<00:00, 11.67s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:55<00:00, 13.75s/it]
+No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
+{"batch": 1, "groups": {"disputed_candidate": 1, "all_correct": 2, "active": 1}, "generated_tokens": 734, "rollout_backend": "transformers", "rollout_adapter_sha256": null, "generated_candidates": 16, "positive_candidates": 11, "positive_sql_repeated_slots": 4, "generation_seconds": 29.89949987600005, "reward_seconds": 4.617667541999992, "generation_peak_allocated": 7684059136, "generation_peak_reserved": 9990832128, "loss": -1.4901161193847656e-08, "grad_norm": 1.281342625617981, "update_seconds": 1.7905396769999697, "update_peak_allocated": 7009936896, "update_peak_reserved": 10196353024, "effective_updates": 1, "updated": true, "elapsed": 36.37868528500002}
+{"batch": 2, "groups": {"all_correct": 2, "all_wrong": 1, "disputed_candidate": 1}, "generated_tokens": 625, "rollout_backend": "transformers", "rollout_adapter_sha256": null, "generated_candidates": 16, "positive_candidates": 10, "positive_sql_repeated_slots": 5, "generation_seconds": 23.959346736000043, "reward_seconds": 1.2748568700000646, "generation_peak_allocated": 8752374272, "generation_peak_reserved": 10236198912, "effective_updates": 1, "updated": false, "elapsed": 61.63334812800002}
+M5-3 pilot paused at committed checkpoint 2
+swanlab: ⚡️ Run `swanlab sync 
+/root/text2sql/evaluation/results/m5-3/pilot/swanlab/run-20261222_211103-fmxxr5v
+i` to sync this run
+real 169.57
+user 76.49
+sys 20.05
+2026-12-22T21:13:06+08:00
+swanlab: Tracking run with swanlab version 0.10.7
+swanlab: 💾 Run data saved at 
+/root/text2sql/evaluation/results/m5-3/pilot/swanlab/run-20261222_211356-eusdeji
+h
+swanlab: ⚡️ Run `swanlab sync 
+/root/text2sql/evaluation/results/m5-3/pilot/swanlab/run-20261222_211356-eusdeji
+h` to sync this run
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:16<00:48, 16.27s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:36<00:36, 18.43s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:50<00:16, 16.70s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:53<00:00, 11.29s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:53<00:00, 13.46s/it]
+No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
+{"batch": 3, "groups": {"all_correct": 2, "active": 2}, "generated_tokens": 444, "rollout_backend": "transformers", "rollout_adapter_sha256": null, "generated_candidates": 16, "positive_candidates": 12, "positive_sql_repeated_slots": 7, "generation_seconds": 18.22157243399988, "reward_seconds": 0.16101608799999667, "generation_peak_allocated": 7448885248, "generation_peak_reserved": 10154409984, "loss": -7.450580596923828e-09, "grad_norm": 1.3262624740600586, "update_seconds": 3.956969116000039, "update_peak_allocated": 7591630848, "update_peak_reserved": 10234101760, "effective_updates": 2, "updated": true, "elapsed": 84.00928410400002}
+{"batch": 4, "groups": {"all_wrong": 4}, "generated_tokens": 1595, "rollout_backend": "transformers", "rollout_adapter_sha256": null, "generated_candidates": 16, "positive_candidates": 0, "positive_sql_repeated_slots": 0, "generation_seconds": 93.90477925900018, "reward_seconds": 1.4464626089999797, "generation_peak_allocated": 10954576384, "generation_peak_reserved": 12884901888, "effective_updates": 2, "updated": false, "elapsed": 179.37653745700004}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:16<00:50, 17.00s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:33<00:32, 16.46s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:47<00:15, 15.39s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:50<00:00, 10.50s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:50<00:00, 12.55s/it]
+GRPO verified and reloaded 2 818c741b30df0657265cda952ac8f571739bd1abeb161498a24d43664ca8c1c2
+swanlab: ⚡️ Run `swanlab sync 
+/root/text2sql/evaluation/results/m5-3/pilot/swanlab/run-20261222_211356-eusdeji
+h` to sync this run
+real 310.49
+user 157.92
+sys 38.03
+{'device': 'NVIDIA GeForce RTX 4090', 'questions': 16, 'steps': 4, 'metrics': {'groups': {'disputed_candidate': 2, 'all_correct': 6, 'active': 3, 'all_wrong': 5}, 'active_by_source': {'bird': 1, 'spider': 2}, 'candidate_status': {'correct': 33, 'validation_error': 17, 'timeout': 2, 'different_result': 12}, 'generated': 64, 'generated_tokens': 3398, 'positive_slots': 33, 'positive_advantage_slots': 5, 'active_per_10k_tokens': 8.828722778104767, 'positive_advantage_per_10k_tokens': 14.714537963507945, 'effective_updates': 2, 'seconds_per_effective_update': 90.17680434599998, 'generation_tokens_per_second': 20.471704915254712, 'generation_peak_reserved': 12884901888, 'update_peak_reserved': 10234101760}, 'training_loop_seconds': 180.35360869199997, 'pilot_scaled_full_seconds': 16998.327619220996, 'mean_completion_tokens': 53.09375, 'active_group_fraction': 0.1875, 'training_loop_limit_seconds': 36000, 'report_sha256': '1361d9842a8c89b62092151ce671a5c38f0854c56388a7e7105c1b4660086c12'}
+2026-12-22T21:18:24+08:00
+2026-12-22T21:18:24+08:00

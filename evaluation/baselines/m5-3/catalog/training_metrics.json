@@ -1,0 +1,140 @@
+{
+  "active_by_source": {
+    "bird": 218,
+    "spider": 129,
+    "synsql": 55
+  },
+  "active_per_10k_tokens": 13.647937531828212,
+  "candidate_status": {
+    "correct": 3510,
+    "different_result": 1635,
+    "execution_error": 36,
+    "length": 32,
+    "timeout": 2,
+    "truncated": 5,
+    "validation_error": 760
+  },
+  "device_migrations": [
+    {
+      "after_batch": 80,
+      "after_effective_updates": 58,
+      "after_elapsed_seconds": 2593.241690616,
+      "after_generated_tokens": 58163,
+      "after_questions": 320,
+      "checkpoint": "checkpoint-0080",
+      "checkpoint_adapter_sha256": "3b07e2d8156df88a3430892c0163334f3d1376c000f8b75bbf4720b105ce9bf5",
+      "checkpoint_state_sha256": "b82033660ed65929a2b055e3d8358d9d44ce2c9dfa7c0cab57f48360fd797f1b",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "from": {
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "device_memory_bytes": 25386352640,
+        "packages": {
+          "accelerate": "1.8.1",
+          "bitsandbytes": "0.46.1",
+          "peft": "0.16.0",
+          "swanlab": "0.10.7",
+          "torch": "2.7.1",
+          "transformers": "4.53.3",
+          "trl": "0.20.0"
+        }
+      },
+      "to": {
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 3090",
+        "device_memory_bytes": 25430786048,
+        "packages": {
+          "accelerate": "1.8.1",
+          "bitsandbytes": "0.46.1",
+          "peft": "0.16.0",
+          "swanlab": "0.10.7",
+          "torch": "2.7.1",
+          "transformers": "4.53.3",
+          "trl": "0.20.0"
+        }
+      }
+    },
+    {
+      "after_batch": 160,
+      "after_effective_updates": 120,
+      "after_elapsed_seconds": 6476.698679654,
+      "after_generated_tokens": 123246,
+      "after_questions": 640,
+      "checkpoint": "checkpoint-0160",
+      "checkpoint_adapter_sha256": "7bfa7494c3b628dac5a5596e476234de788cfbc1de8e9218e2f003b149f0585d",
+      "checkpoint_state_sha256": "55d1410f4f725edca33107b92a85efb3aa04cf45a1715aa106ba3f0fafc4bb08",
+      "config_sha256": "ff6530ee1e2d433c1894f66a4e9c9a830cb23b9c90c1553048a4cf334915c159",
+      "from": {
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 3090",
+        "device_memory_bytes": 25430786048,
+        "packages": {
+          "accelerate": "1.8.1",
+          "bitsandbytes": "0.46.1",
+          "peft": "0.16.0",
+          "swanlab": "0.10.7",
+          "torch": "2.7.1",
+          "transformers": "4.53.3",
+          "trl": "0.20.0"
+        }
+      },
+      "to": {
+        "cuda": "12.6",
+        "device": "NVIDIA GeForce RTX 4090",
+        "device_memory_bytes": 23785373696,
+        "packages": {
+          "accelerate": "1.8.1",
+          "bitsandbytes": "0.46.1",
+          "peft": "0.16.0",
+          "swanlab": "0.10.7",
+          "torch": "2.7.1",
+          "transformers": "4.53.3",
+          "trl": "0.20.0"
+        }
+      }
+    }
+  ],
+  "effective_updates": 268,
+  "generated": 5980,
+  "generated_tokens": 294550,
+  "generation_peak_reserved": 12878610432,
+  "generation_tokens_per_second": 21.449764707274298,
+  "groups": {
+    "active": 402,
+    "all_correct": 560,
+    "all_wrong": 377,
+    "disputed_candidate": 156,
+    "reference_unavailable": 12
+  },
+  "positive_advantage_per_10k_tokens": 28.450178237990155,
+  "positive_advantage_slots": 838,
+  "positive_slots": 3510,
+  "seconds_per_effective_update": 55.130112467589555,
+  "training_device_segments": [
+    {
+      "device": "NVIDIA GeForce RTX 4090",
+      "effective_updates": 58,
+      "first_batch": 1,
+      "generated_tokens": 58163,
+      "last_batch": 80,
+      "training_seconds": 2593.241690616
+    },
+    {
+      "device": "NVIDIA GeForce RTX 3090",
+      "effective_updates": 62,
+      "first_batch": 81,
+      "generated_tokens": 65083,
+      "last_batch": 160,
+      "training_seconds": 3883.4569890380003
+    },
+    {
+      "device": "NVIDIA GeForce RTX 4090",
+      "effective_updates": 148,
+      "first_batch": 161,
+      "generated_tokens": 171304,
+      "last_batch": 377,
+      "training_seconds": 8298.17146166
+    }
+  ],
+  "update_peak_reserved": 12704546816
+}

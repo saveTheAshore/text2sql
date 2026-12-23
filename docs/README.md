@@ -16,6 +16,14 @@
 | 评测协议 | [回放与复现](experiments/evaluation.md) · [提示与评分](../posttrain/protocol.py) · [冻结清单](../posttrain/protocol.lock.json) · [配对统计](../evaluation/paired.py) |
 | 评测 | [结果比较](../evaluation/result_comparison.py) · [指标汇总](../evaluation/report.py) · [测试](../tests/) |
 
+## 7B 后训练增强实验
+
+| 模块 | 文件 |
+|---|---|
+| M5-1 · 题单 | [完整题池与预算](experiments/m5-plan.md) · [冻结归档](../evaluation/baselines/m5-1/) |
+| M5-2 · 扩大版 SFT | [同卡评测与 GRPO 起点选型](experiments/m5-sft.md) · [评分归档](../evaluation/baselines/m5-2/) |
+| M5-3 · 完整题池 GRPO | [最终结果、训练成本与复算](experiments/m5-grpo.md) · [逐题评分与训练日志](../evaluation/baselines/m5-3/) |
+
 ## 3B 历史实验与奖励可靠性研究
 
 [历史实验总览](experiments/3b-overview.md)

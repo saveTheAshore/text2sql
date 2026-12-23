@@ -1,0 +1,14 @@
+{
+  "judgments": {
+    "question_supported_bag_difference": 1,
+    "question_supported_null_difference": 1,
+    "semantic_error": 2,
+    "supported": 7,
+    "uncertain_duplicate_weighting": 1
+  },
+  "note": "Sampled semantic review; no reward or training changes applied retrospectively. Follow-up reward analysis deferred to scheduled M5-4/M5-5.",
+  "positive_advantage_sampled": 6,
+  "positive_advantage_semantic_errors": 2,
+  "positive_advantage_uncertain": 1,
+  "sampled": 12
+}

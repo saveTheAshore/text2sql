@@ -1,0 +1,235 @@
+{
+  "batches": 377,
+  "beta": 0.0,
+  "budget": {
+    "candidate_ceiling": 6028,
+    "device": "NVIDIA RTX A5000",
+    "e2_eval_peak_reserved_bytes": 18884853760,
+    "e2_train_peak_reserved_bytes": 12853444608,
+    "estimated_cpu_seconds_per_score": 52.37,
+    "estimated_effective_groups": 447,
+    "estimated_effective_updates": 288,
+    "estimated_eval_load_and_generation_seconds": 3930.74,
+    "estimated_generated_candidates": 5957,
+    "estimated_generated_tokens": 268729,
+    "estimated_seconds_per_eval_load_and_generation": 655.12,
+    "estimated_training_loop_seconds": 22126.08,
+    "eval_and_control_budget_seconds": 7200,
+    "eval_passes": 6,
+    "optional_e1_eval_passes": 1,
+    "pilot_scaled_training_loop_seconds": 32897.15,
+    "questions_per_eval": 1544,
+    "rollout_backend": "transformers",
+    "total_planned_gpu_reservation_seconds": 43200
+  },
+  "candidates": 4,
+  "checkpoint_interval": 8,
+  "checkpoints": [
+    {
+      "batch": 64,
+      "questions": 256,
+      "quotas": {
+        "bird": [
+          24,
+          48,
+          24
+        ],
+        "spider": [
+          32,
+          48,
+          32
+        ],
+        "synsql": [
+          12,
+          16,
+          20
+        ]
+      }
+    },
+    {
+      "batch": 128,
+      "questions": 512,
+      "quotas": {
+        "bird": [
+          39,
+          104,
+          57
+        ],
+        "spider": [
+          58,
+          95,
+          58
+        ],
+        "synsql": [
+          18,
+          22,
+          61
+        ]
+      }
+    },
+    {
+      "batch": 192,
+      "questions": 768,
+      "quotas": {
+        "bird": [
+          54,
+          159,
+          90
+        ],
+        "spider": [
+          84,
+          143,
+          84
+        ],
+        "synsql": [
+          23,
+          28,
+          103
+        ]
+      }
+    },
+    {
+      "batch": 256,
+      "questions": 1024,
+      "quotas": {
+        "bird": [
+          68,
+          215,
+          122
+        ],
+        "spider": [
+          111,
+          190,
+          111
+        ],
+        "synsql": [
+          29,
+          34,
+          144
+        ]
+      }
+    },
+    {
+      "batch": 320,
+      "questions": 1280,
+      "quotas": {
+        "bird": [
+          83,
+          270,
+          155
+        ],
+        "spider": [
+          137,
+          238,
+          137
+        ],
+        "synsql": [
+          35,
+          40,
+          185
+        ]
+      }
+    },
+    {
+      "batch": 377,
+      "questions": 1507,
+      "quotas": {
+        "bird": [
+          96,
+          320,
+          184
+        ],
+        "spider": [
+          160,
+          280,
+          160
+        ],
+        "synsql": [
+          40,
+          45,
+          222
+        ]
+      }
+    }
+  ],
+  "completion_microbatch": 2,
+  "difficulty_order": [
+    "basic",
+    "intermediate",
+    "complex"
+  ],
+  "e2_prefix_sha256": "e7dc8975b172136bbefc67e5ba46024df41c4555b58d76650d65d348d578db8b",
+  "epsilon": 0.2,
+  "excluded_reference_ids": [
+    "synsql/cca2c84cc3b41afa6b51534762a6a3a4a420baca/train/json_index:8903"
+  ],
+  "excluded_references": {
+    "synsql/cca2c84cc3b41afa6b51534762a6a3a4a420baca/train/json_index:8903": "reference omits one user with no access logs"
+  },
+  "experiment": "M5-3",
+  "last_batch_questions": 3,
+  "lr": 5e-06,
+  "m3_1_audit_sha256": "deae879bd21ba9b5eb0935ac500eecce572454db69ecc22ed800d8415abe0cc8",
+  "max_completion_length": 256,
+  "max_generated_tokens": 1543168,
+  "members_sha256": "659a55c008234f5d688b490eea3eb65448aa299d51bf30a0dc65802f81d73ba1",
+  "questions": 1507,
+  "questions_per_update": 4,
+  "quotas": {
+    "bird": [
+      96,
+      320,
+      184
+    ],
+    "spider": [
+      160,
+      280,
+      160
+    ],
+    "synsql": [
+      40,
+      45,
+      222
+    ]
+  },
+  "seed": 43,
+  "sources": {
+    "e1_adapter_config_sha256": "d74963b0105791620be5fb279db6c8a3980179fd7d7665971c6b7a3dafe1afed",
+    "e1_adapter_sha256": "bd526446edf4000742055d5471e1edc930e2dfbbfc3dbc578de3a952ba778ec1",
+    "e1_report_sha256": "41a9e1b4d263639c23cd1f04fa9a8bfa38722f31279e75b3904549dfcde7e317",
+    "e2_generation_run_sha256": "ad4755f2a7236c981ac6bce0be269aeb3ea2f36d05bb49cc72e31567e49aa885",
+    "e2_plan_sha256": "65178f360bc3c69af96839b64e58c70d7fba6c1b917403004f7f57eacd0d089a",
+    "e2_report_sha256": "d5a331cc2313d343123a562e478ea50405006a62475db8a946b49dea84e63e73",
+    "e2_score_report_sha256": "c5427f04d52c0702f957a675cba747432006b0bb643e0e3fe563b5952b3072aa",
+    "m1_freeze_sha256": "b070480d834918c3c18ec4279fa276a4e30cdaf19f12f118c90c07972161a7e1",
+    "m2_grpo_sha256": "461b1a557ff1dddf430c29b5e584893cecc5eef51a4941588b9d8e01f930fba9",
+    "m2_manifest_sha256": "73ec06501ad56061ab1cfc4bd2471f973cf942edb6870bf4d402a518b8d7b402",
+    "m2_members_sha256": "f33f74178e60d4ad434453efb23435de39ff057d0b5cb8d5612057ba259df9f3",
+    "m2_sft_sha256": "e617f6370457a46cd36d8b719b0229877a6525d4cf2d1714a349b2fe3bf96d4a"
+  },
+  "starting_point": {
+    "m5_1_plan_sha256": "3d2963486a488b2148043f1037eb7f251b8a06e66cc96a772b8c46ef324f4902",
+    "m5_2_selection_sha256": "15a98aaba56152f6205581d50e1f5e3f39a7aa39da90614e6bc85df6b161b395",
+    "selected_adapter_config_sha256": "d74963b0105791620be5fb279db6c8a3980179fd7d7665971c6b7a3dafe1afed",
+    "selected_adapter_sha256": "bd526446edf4000742055d5471e1edc930e2dfbbfc3dbc578de3a952ba778ec1",
+    "selected_training_report_sha256": "41a9e1b4d263639c23cd1f04fa9a8bfa38722f31279e75b3904549dfcde7e317"
+  },
+  "suffix_order": "seeded within-stratum shuffle; merge by fractional midpoint, ties by source and difficulty",
+  "temperature": 1.0,
+  "training_loop_limit_seconds": 36000,
+  "verification": {
+    "development_database_overlap": 0,
+    "e2_prefix_questions": 256,
+    "m2_grpo_rows": 1508,
+    "m2_sft_rows": 6573,
+    "max_prompt_tokens": 2912,
+    "overlap_with_sft": {
+      "question": 0,
+      "same_snapshot_sql": 0,
+      "sample_id": 0
+    },
+    "prompt_tokens": 939566,
+    "suffix_questions": 1251,
+    "verified_training_snapshots": 72
+  }
+}

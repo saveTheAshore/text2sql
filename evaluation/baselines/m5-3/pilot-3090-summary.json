@@ -1,0 +1,41 @@
+{
+  "active_group_fraction": 0.25,
+  "device": "NVIDIA GeForce RTX 3090",
+  "mean_completion_tokens": 48.609375,
+  "metrics": {
+    "active_by_source": {
+      "bird": 1,
+      "spider": 2,
+      "synsql": 1
+    },
+    "active_per_10k_tokens": 12.85760205721633,
+    "candidate_status": {
+      "correct": 30,
+      "different_result": 15,
+      "timeout": 1,
+      "validation_error": 18
+    },
+    "effective_updates": 2,
+    "generated": 64,
+    "generated_tokens": 3111,
+    "generation_peak_reserved": 12884901888,
+    "generation_tokens_per_second": 15.44148294131288,
+    "groups": {
+      "active": 4,
+      "all_correct": 4,
+      "all_wrong": 6,
+      "disputed_candidate": 2
+    },
+    "positive_advantage_per_10k_tokens": 32.14400514304082,
+    "positive_advantage_slots": 10,
+    "positive_slots": 30,
+    "seconds_per_effective_update": 112.57397045449994,
+    "update_peak_reserved": 10234101760
+  },
+  "pilot_scaled_full_seconds": 21220.19343067324,
+  "questions": 16,
+  "report_sha256": "d65d58442f51c0b858b608c05045d4372f8c223b89ca58860f132009513aebcc",
+  "steps": 4,
+  "training_loop_limit_seconds": 36000,
+  "training_loop_seconds": 225.14794090899989
+}

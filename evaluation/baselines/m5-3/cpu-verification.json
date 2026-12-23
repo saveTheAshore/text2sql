@@ -1,0 +1,22 @@
+{
+  "batches": 377,
+  "cpu_fixed_checkpoint_prefix_tested": [
+    376,
+    377
+  ],
+  "full_members_sha256": "659a55c008234f5d688b490eea3eb65448aa299d51bf30a0dc65802f81d73ba1",
+  "full_plan_sha256": "d49445aed20daaaf82c84c35de8fc876e6b9a5182aa66aed3e5ab35d23a204c4",
+  "full_questions": 1507,
+  "historical_e2_recomputed_effective_updates": 49,
+  "historical_e2_recomputed_tokens": 45650,
+  "invalid_last_batch_rejected": true,
+  "invalid_order_rejected": true,
+  "last_batch_questions": 3,
+  "pilot_members_sha256": "7dc7adff350f4a30b27f1707ad8a37807d8f9f8b6564e1a9dca3a8e3ef6abab6",
+  "pilot_plan_sha256": "6ad42c2c0888f8b2df9b7cf32cffeb2a2d5e06312dc0060afac92fff40ffc915",
+  "pilot_questions": 16,
+  "reference_issues": 0,
+  "selected_start": "E1",
+  "training_sqlite_snapshots": 72,
+  "unit_tests_passed": 83
+}
