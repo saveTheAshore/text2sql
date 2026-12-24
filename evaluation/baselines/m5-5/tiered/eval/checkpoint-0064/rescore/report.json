@@ -1,0 +1,56 @@
+{
+  "smoke": false,
+  "splits": {
+    "bird": {
+      "bird_correct": 218,
+      "correct": 208,
+      "ex": 0.40625,
+      "executable": 468,
+      "generation": {
+        "generated_tokens": 27436,
+        "input_tokens": 292307,
+        "peak_allocated_bytes": 17685288448,
+        "peak_reserved_bytes": 18884853760,
+        "questions": 512,
+        "seconds": 255.14873024100052,
+        "tokens_sha256": "8f329e4375ce80a734a37158d477fc17cdb9c37b80fed1af81d6ba5419b2b780"
+      },
+      "predictions_sha256": "6a493f68cae74d04a22a9760a23adeef79ccdfcc366a874847f454d9b8024b59",
+      "score_seconds": 45.46283383300033,
+      "status": {
+        "correct": 208,
+        "different_result": 251,
+        "execution_error": 1,
+        "timeout": 10,
+        "truncated": 9,
+        "validation_error": 33
+      },
+      "total": 512,
+      "valid_sql_rate": 0.9140625
+    },
+    "spider": {
+      "correct": 816,
+      "ex": 0.7906976744186046,
+      "executable": 1001,
+      "generation": {
+        "generated_tokens": 29310,
+        "input_tokens": 406288,
+        "peak_allocated_bytes": 16821745664,
+        "peak_reserved_bytes": 17507024896,
+        "questions": 1032,
+        "seconds": 306.4298231619996,
+        "tokens_sha256": "985ae26c7b5b14f93b82bf1a0a76bb3d3625e2e46a564ff0b92b74da456012ec"
+      },
+      "predictions_sha256": "0a63669299001bfcae65952915e1d63aca9174c6c47ccf240231949cfeb1cc11",
+      "score_seconds": 6.6010610070006805,
+      "status": {
+        "correct": 816,
+        "different_result": 185,
+        "length": 1,
+        "validation_error": 30
+      },
+      "total": 1032,
+      "valid_sql_rate": 0.9699612403100775
+    }
+  }
+}

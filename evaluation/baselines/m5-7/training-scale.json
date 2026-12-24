@@ -1,0 +1,123 @@
+{
+  "device_segments": [
+    {
+      "device": "NVIDIA GeForce RTX 4090",
+      "effective_updates": 58,
+      "first_batch": 1,
+      "generated_tokens": 58163,
+      "last_batch": 80,
+      "training_seconds": 2593.241690616
+    },
+    {
+      "device": "NVIDIA GeForce RTX 3090",
+      "effective_updates": 62,
+      "first_batch": 81,
+      "generated_tokens": 65083,
+      "last_batch": 160,
+      "training_seconds": 3883.4569890380003
+    },
+    {
+      "device": "NVIDIA GeForce RTX 4090",
+      "effective_updates": 148,
+      "first_batch": 161,
+      "generated_tokens": 171304,
+      "last_batch": 377,
+      "training_seconds": 8298.17146166
+    }
+  ],
+  "scored_checkpoints": [
+    "checkpoint-0377"
+  ],
+  "stages": [
+    {
+      "batch": 64,
+      "checkpoint": "checkpoint-0064",
+      "effective_updates": 46,
+      "generated_tokens": 44955,
+      "groups": {
+        "active": 67,
+        "all_correct": 112,
+        "all_wrong": 59,
+        "disputed_candidate": 16,
+        "reference_unavailable": 2
+      },
+      "questions": 256,
+      "training_loop_seconds": 2006.6238075380002
+    },
+    {
+      "batch": 128,
+      "checkpoint": "checkpoint-0128",
+      "effective_updates": 96,
+      "generated_tokens": 97914,
+      "groups": {
+        "active": 143,
+        "all_correct": 196,
+        "all_wrong": 118,
+        "disputed_candidate": 50,
+        "reference_unavailable": 5
+      },
+      "questions": 512,
+      "training_loop_seconds": 4966.131559346
+    },
+    {
+      "batch": 192,
+      "checkpoint": "checkpoint-0192",
+      "effective_updates": 145,
+      "generated_tokens": 148709,
+      "groups": {
+        "active": 211,
+        "all_correct": 291,
+        "all_wrong": 186,
+        "disputed_candidate": 72,
+        "reference_unavailable": 8
+      },
+      "questions": 768,
+      "training_loop_seconds": 7703.3639912359995
+    },
+    {
+      "batch": 256,
+      "checkpoint": "checkpoint-0256",
+      "effective_updates": 188,
+      "generated_tokens": 197894,
+      "groups": {
+        "active": 278,
+        "all_correct": 384,
+        "all_wrong": 250,
+        "disputed_candidate": 102,
+        "reference_unavailable": 10
+      },
+      "questions": 1024,
+      "training_loop_seconds": 10101.951391722
+    },
+    {
+      "batch": 320,
+      "checkpoint": "checkpoint-0320",
+      "effective_updates": 235,
+      "generated_tokens": 251284,
+      "groups": {
+        "active": 343,
+        "all_correct": 478,
+        "all_wrong": 313,
+        "disputed_candidate": 134,
+        "reference_unavailable": 12
+      },
+      "questions": 1280,
+      "training_loop_seconds": 12720.374038238999
+    },
+    {
+      "batch": 377,
+      "checkpoint": "checkpoint-0377",
+      "effective_updates": 268,
+      "generated_tokens": 294550,
+      "groups": {
+        "active": 402,
+        "all_correct": 560,
+        "all_wrong": 377,
+        "disputed_candidate": 156,
+        "reference_unavailable": 12
+      },
+      "questions": 1507,
+      "training_loop_seconds": 14774.870141314
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "cases": [
+    {
+      "original_advantage": 0.8658754297607016,
+      "queries": {
+        "archived": "SELECT COUNT(*) FROM content AS t1 JOIN paper AS t2 ON t1.paper_id = t2.paper_id WHERE t2.class_label = 'schmidt99advanced' AND t1.word_cited_id = 'word3555'",
+        "equivalent_control": "SELECT COUNT(*) FROM cites JOIN content ON cited_paper_id = paper_id WHERE citing_paper_id = 'schmidt99advanced' AND word_cited_id = 'word3555'",
+        "reference": "SELECT COUNT(T2.paper_id) FROM cites AS T1 INNER JOIN content AS T2 ON T1.cited_paper_id = T2.paper_id WHERE T1.citing_paper_id = 'schmidt99advanced' AND T2.word_cited_id = 'word3555'"
+      },
+      "reference_rows": {
+        "fixture": [
+          [
+            1
+          ]
+        ],
+        "snapshot": [
+          [
+            0
+          ]
+        ]
+      },
+      "sample_id": "bird/sha256:abf17d3def22f56f41b3e139b94bba3fa4a986280abcbf6df2d7f30150695520/train/train_index:04154",
+      "scores": {
+        "fixture": {
+          "archived": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  0
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 0,
+            "sql_executable": true,
+            "status": "different_result"
+          },
+          "equivalent_control": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  1
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          }
+        },
+        "snapshot": {
+          "archived": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  0
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          },
+          "equivalent_control": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  0
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          }
+        }
+      },
+      "snapshot_sha256": "2590117d0545f92aec1651f1bc063bd5897755eaadfd56aaf0c105a81e616e32",
+      "strict_reward": {
+        "archived": 0,
+        "equivalent_control": 1
+      }
+    },
+    {
+      "original_advantage": 0.8658754297607016,
+      "queries": {
+        "archived": "SELECT l.city AS city, ws.source_name AS source_name, COUNT(ac.report_id) AS access_count, AVG(wr.visibility) AS average_visibility, MAX(wr.mslp) AS max_mslp, MIN(wr.temp) AS min_temp, MAX(wr.pop) AS max_pop FROM weather_reports AS wr JOIN access_logs AS ac ON wr.report_id = ac.report_id JOIN locations AS l ON wr.location_id = l.location_id JOIN weather_sources AS ws ON wr.source_id = ws.source_id GROUP BY l.city, ws.source_name HAVING COUNT(ac.report_id) > 0 ORDER BY COUNT(ac.report_id) DESC, MIN(wr.temp) ASC",
+        "equivalent_control": "SELECT l.city, s.source_name, COUNT(*), AVG(w.visibility), MAX(w.mslp), MIN(w.temp), MAX(w.pop) FROM weather_reports w JOIN access_logs a ON w.report_id=a.report_id JOIN locations l ON w.location_id=l.location_id JOIN weather_sources s ON w.source_id=s.source_id GROUP BY w.report_id, l.city, s.source_name ORDER BY COUNT(*) DESC, MIN(w.temp) ASC",
+        "reference": "WITH WeatherReportStats AS (\n    SELECT\n        w.report_id,\n        l.city,\n        ws.source_name,\n        COUNT(a.access_id) AS access_count,\n        AVG(w.visibility) AS avg_visibility,\n        MAX(w.mslp) AS max_mslp,\n        MIN(w.temp) AS min_temp,\n        MAX(w.pop) AS max_pop\n    FROM\n        weather_reports w\n    JOIN\n        access_logs a ON w.report_id = a.report_id\n    JOIN\n        locations l ON w.location_id = l.location_id\n    JOIN\n        weather_sources ws ON w.source_id = ws.source_id\n    GROUP BY\n        w.report_id, l.city, ws.source_name\n)\nSELECT\n    city,\n    source_name,\n    access_count,\n    avg_visibility,\n    max_mslp,\n    min_temp,\n    max_pop\nFROM\n    WeatherReportStats\nWHERE\n    access_count > 0\nORDER BY\n    access_count DESC,\n    min_temp ASC;"
+      },
+      "reference_rows": {
+        "fixture": [
+          [
+            "A",
+            "S",
+            2,
+            10.0,
+            1001.0,
+            2.0,
+            30.0
+          ],
+          [
+            "A",
+            "S",
+            1,
+            20.0,
+            1002.0,
+            4.0,
+            40.0
+          ]
+        ],
+        "snapshot": [
+          [
+            "Walnut Grove",
+            "wunder",
+            1,
+            10000.0,
+            1004.0,
+            48.0,
+            24
+          ],
+          [
+            "West Branch",
+            "local_station",
+            1,
+            8000.0,
+            1003.0,
+            57.0,
+            15
+          ]
+        ]
+      },
+      "sample_id": "synsql/cca2c84cc3b41afa6b51534762a6a3a4a420baca/train/json_index:9019",
+      "scores": {
+        "fixture": {
+          "archived": {
+            "result": {
+              "column_count": 7,
+              "row_count": 1,
+              "rows": [
+                [
+                  "A",
+                  "S",
+                  3,
+                  13.333333333333334,
+                  1002.0,
+                  2.0,
+                  40.0
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 0,
+            "sql_executable": true,
+            "status": "different_result"
+          },
+          "equivalent_control": {
+            "result": {
+              "column_count": 7,
+              "row_count": 2,
+              "rows": [
+                [
+                  "A",
+                  "S",
+                  2,
+                  10.0,
+                  1001.0,
+                  2.0,
+                  30.0
+                ],
+                [
+                  "A",
+                  "S",
+                  1,
+                  20.0,
+                  1002.0,
+                  4.0,
+                  40.0
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          }
+        },
+        "snapshot": {
+          "archived": {
+            "result": {
+              "column_count": 7,
+              "row_count": 2,
+              "rows": [
+                [
+                  "Walnut Grove",
+                  "wunder",
+                  1,
+                  10000.0,
+                  1004.0,
+                  48.0,
+                  24
+                ],
+                [
+                  "West Branch",
+                  "local_station",
+                  1,
+                  8000.0,
+                  1003.0,
+                  57.0,
+                  15
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          },
+          "equivalent_control": {
+            "result": {
+              "column_count": 7,
+              "row_count": 2,
+              "rows": [
+                [
+                  "Walnut Grove",
+                  "wunder",
+                  1,
+                  10000.0,
+                  1004.0,
+                  48.0,
+                  24
+                ],
+                [
+                  "West Branch",
+                  "local_station",
+                  1,
+                  8000.0,
+                  1003.0,
+                  57.0,
+                  15
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          }
+        }
+      },
+      "snapshot_sha256": "0c6b91e37d7b47fee2c5c0cb83db9a0c8af4b59caf4208c521ce19f3b642b719",
+      "strict_reward": {
+        "archived": 0,
+        "equivalent_control": 1
+      }
+    },
+    {
+      "original_advantage": 0.8658754297607016,
+      "queries": {
+        "archived": "SELECT AVG(tr.rating) AS average_rating FROM trips AS tri JOIN trip_feedback AS tr ON tri.trip_id = tr.trip_id JOIN bike_usage_stats AS b_u_s ON tri.bike_id = b_u_s.bike_id WHERE tri.is_peak_time = 1 AND b_u_s.total_trips >= 20",
+        "equivalent_control": "SELECT AVG(f.rating) FROM trips t JOIN trip_feedback f ON t.trip_id=f.trip_id WHERE t.is_peak_time=1 AND EXISTS (SELECT 1 FROM bike_usage_stats b WHERE b.bike_id=t.bike_id AND b.total_trips>=20)",
+        "reference": "WITH ActiveBikes AS (\n    SELECT bike_id\n    FROM bike_usage_stats\n    WHERE total_trips >= 20\n),\nFilteredTrips AS (\n    SELECT t.trip_id, tf.rating\n    FROM trips t\n    INNER JOIN trip_feedback tf ON t.trip_id = tf.trip_id\n    WHERE t.is_peak_time = 1 AND t.bike_id IN (SELECT bike_id FROM ActiveBikes)\n)\nSELECT AVG(rating) AS avg_rating\nFROM FilteredTrips;"
+      },
+      "reference_rows": {
+        "fixture": [
+          [
+            5.0
+          ]
+        ],
+        "snapshot": [
+          [
+            null
+          ]
+        ]
+      },
+      "sample_id": "synsql/cca2c84cc3b41afa6b51534762a6a3a4a420baca/train/json_index:6200",
+      "scores": {
+        "fixture": {
+          "archived": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  4.0
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 0,
+            "sql_executable": true,
+            "status": "different_result"
+          },
+          "equivalent_control": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  5.0
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          }
+        },
+        "snapshot": {
+          "archived": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  null
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          },
+          "equivalent_control": {
+            "result": {
+              "column_count": 1,
+              "row_count": 1,
+              "rows": [
+                [
+                  null
+                ]
+              ],
+              "truncated": false
+            },
+            "reward": 1,
+            "sql_executable": true,
+            "status": "correct"
+          }
+        }
+      },
+      "snapshot_sha256": "d8e34bbd9422c82b3d11ae790b41b7e22fcb70005f642c5c4819aa75f961adc8",
+      "strict_reward": {
+        "archived": 0,
+        "equivalent_control": 1
+      }
+    }
+  ]
+}

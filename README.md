@@ -17,6 +17,8 @@
 | E3 · 分层惩罚 + 动态补采样 | RTX A5000 | 78.59% | 40.23% |
 | M5-2 · 扩大版 SFT（12,388 条） | RTX 4090 | 77.52% | 41.21% |
 | M5-3 · 完整题池标准 GRPO（1,507 题） | RTX 4090 | **79.17%** | **42.77%** |
+| M5-5 · 仅分层惩罚（256 题） | A30 | 79.07% | 40.62% |
+| M5-5 · 仅动态补采样（256 题） | A30 | 78.97% | 40.62% |
 
 - 混合 SFT 相对原始底座分别提升 **1.55、2.54 个百分点**（RTX 4090）。
 - 256 题标准 GRPO 相对同卡 SFT 分别提升 **0.10、1.37 个百分点**（RTX A5000）；BIRD 复算受执行超时边界影响，增益为 1.17 个百分点。
@@ -27,7 +29,7 @@
 
 所有模型采用同一冻结评测题单、提示模板、单次贪心解码及执行评分；BIRD 数据来自 Train 按库划分的内部开发集，成绩采用项目主 EX 口径。
 
-[完整题池 GRPO 报告](docs/experiments/m5-grpo.md) · [扩大版 SFT 对照](docs/experiments/m5-sft.md) · [E0–E3 历史评测](docs/experiments/m4-evaluation.md) · [冻结评测协议](evaluation/baselines/m1-1/README.md)
+[M5 增强实验总报告与复算](docs/experiments/enhancement-evaluation.md) · [完整题池 GRPO 报告](docs/experiments/m5-grpo.md) · [扩大版 SFT 对照](docs/experiments/m5-sft.md) · [E0–E3 历史评测](docs/experiments/m4-evaluation.md) · [冻结评测协议](evaluation/baselines/m1-1/README.md)
 
 ## 方法与实现
 
@@ -57,7 +59,7 @@ flowchart TD
 | 执行安全与评分 | SQL 结构校验、只读 SQLite、超时和结果行数上限、结果比较 | [sql_execution.py](runtime/sql_execution.py) · [result_comparison.py](evaluation/result_comparison.py) |
 | 评测与复算 | 按题目 ID 对齐评测记录，汇总 EX、可执行率、错误类别和资源成本 | [m4_report.py](posttrain/m4_report.py) · [m5_grpo_report.py](posttrain/m5_grpo_report.py) |
 
-正式 SFT 训练峰值保留显存为 19.01 GiB，训练命令耗时 45.76 分钟。完整题池 GRPO 共处理 1,507 道独立训练题、294,550 个生成 token，取得 402 个有效组，累计训练循环耗时 4.10 小时。奖励抽查发现执行结果偶然匹配仍可能产生错误正优势，后续将通过语义错误分析评估改进方案。训练期间通过 SwanLab 与原始日志追踪配置及逐步指标。
+正式 SFT 训练峰值保留显存为 19.01 GiB，训练命令耗时 45.76 分钟。完整题池 GRPO 共处理 1,507 道独立训练题、294,550 个生成 token，取得 402 个有效组，累计训练循环耗时 4.10 小时。奖励抽查发现执行结果偶然匹配仍可能产生错误正优势，相关案例见[语义错误分析](docs/experiments/sql-semantic-errors.md)。训练期间通过 SwanLab 与原始日志追踪配置及逐步指标。
 
 ## 快速复算
 

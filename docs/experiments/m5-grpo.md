@@ -184,3 +184,15 @@ cmp "$out/comparison/comparison.json" evaluation/baselines/m5-3/comparison/compa
 cmp "$out/comparison/spider_pairs.jsonl" evaluation/baselines/m5-3/comparison/spider_pairs.jsonl
 cmp "$out/comparison/bird_pairs.jsonl" evaluation/baselines/m5-3/comparison/bird_pairs.jsonl
 ```
+
+## M5-6 方案选型与完整训练验证
+
+选定**标准 GRPO**，复用 M5-3 从原 E1 遍历冻结的 1,507 道题所得 `checkpoint-0377`。M5-5 的分层惩罚在 Spider 净增 1 题、BIRD 净减 4 题。动态补采在 Spider 持平、BIRD 净减 4 题，同卡约 54 分钟的训练循环与分层惩罚组相近。组合方案相对同卡历史 E2 在两集均退化。M5-4 中关联键、重复计数和值映射错误的逐题证据用于解释结果。现有消融结果支持复用已完成的标准训练。[语义分析](sql-semantic-errors.md) · [消融结果](grpo-ablation.md#正式结果)
+
+| 检查点 | Spider 主 EX | BIRD 内部开发主 EX | BIRD 集合 EX |
+| --- | ---: | ---: | ---: |
+| 原 E1 起点 | 809/1,032（78.39%） | 210/512（41.02%） | 220/512（42.97%） |
+| 末次 checkpoint-0377 | 817/1,032（79.17%） | 219/512（42.77%） | 229/512（44.73%） |
+| 主 EX 最佳阶段 | 未确定 | 未确定 | 未确定 |
+
+按已确认的末次评测范围，完整训练只有 `checkpoint-0377` 有冻结分数，前五个检查点仅有训练统计。原 E1 和末次模型均在 RTX 4090 上评测，末次分别净增 8 和 9 道正确题。全程 402 个有效组、268 次更新、294,550 个生成 token，训练循环 246.25 分钟。沿用上面的 CPU 命令重建汇总及两份逐题配对，三份文件均与 M5-3 归档逐字节一致。[配对汇总](../../evaluation/baselines/m5-3/comparison/comparison.json)

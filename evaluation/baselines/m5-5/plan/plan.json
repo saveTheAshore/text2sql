@@ -1,0 +1,42 @@
+{
+  "batches": 64,
+  "beta": 0.0,
+  "candidates": 4,
+  "checkpoint_interval": 8,
+  "completion_microbatch": 2,
+  "epsilon": 0.2,
+  "excluded_reference_ids": [
+    "synsql/cca2c84cc3b41afa6b51534762a6a3a4a420baca/train/json_index:8903"
+  ],
+  "experiment": "E2",
+  "lr": 5e-06,
+  "m3_1_audit_sha256": "deae879bd21ba9b5eb0935ac500eecce572454db69ecc22ed800d8415abe0cc8",
+  "max_completion_length": 256,
+  "max_generated_tokens": 262144,
+  "members_sha256": "e7dc8975b172136bbefc67e5ba46024df41c4555b58d76650d65d348d578db8b",
+  "pilot_peak_reserved": 12884901888,
+  "pilot_report_sha256": "b881af1a0d35c5b10944d86cd5a98f9cff9a405e1ddc28b1f8e314e496ae8e20",
+  "pilot_seconds_per_batch": 87.2603397235,
+  "questions": 256,
+  "questions_per_update": 4,
+  "quotas": {
+    "bird": [
+      24,
+      48,
+      24
+    ],
+    "spider": [
+      32,
+      48,
+      32
+    ],
+    "synsql": [
+      12,
+      16,
+      20
+    ]
+  },
+  "seed": 43,
+  "temperature": 1.0,
+  "training_loop_limit_seconds": 9000
+}

@@ -44,6 +44,12 @@ COMPLETION_MICROBATCH = 2
 TEMPERATURE = 1.0
 LR = 5e-6
 MIN_UPDATES = 10
+ABLATIONS = {
+    "standard": (False, False),
+    "tiered": (True, False),
+    "adaptive": (False, True),
+    "combined": (True, True),
+}
 
 
 def select_questions(folder, seed, *, quotas=QUOTAS, excluded=(), members=None):
@@ -243,9 +249,13 @@ def fit(args, rows, config, tracker, tokenizer):
 
     plan = config.get("plan")
     adaptive = config.get("adaptive_sampling")
-    formal_adaptive = config.get("experiment") == "E3"
+    ablation = config.get("ablation")
+    tiered = ablation["tiered_rewards"] if ablation else bool(adaptive)
+    formal_adaptive = adaptive and (config.get("experiment") == "E3" or ablation)
     if adaptive:
-        from posttrain.m3_e3 import sampling_rounds, tiered_advantages
+        from posttrain.m3_e3 import sampling_rounds
+    if tiered:
+        from posttrain.m3_e3 import tiered_advantages
     checkpoint = args.resume
     state = load_checkpoint(args.out, checkpoint) if checkpoint else None
     adapter_source = checkpoint if checkpoint else args.e1
@@ -384,7 +394,7 @@ def fit(args, rows, config, tracker, tokenizer):
                         if rollouts is not None:
                             for candidate, values in zip(candidates, logprobs, strict=True):
                                 candidate["sampling_logprobs"] = values
-                        if adaptive:
+                        if tiered:
                             reason, rewards, advantages = tiered_advantages(candidates)
                             tiered_rewards.extend(rewards)
                             for candidate, reward in zip(candidates, rewards, strict=True):
@@ -427,8 +437,9 @@ def fit(args, rows, config, tracker, tokenizer):
                 if generated_tokens > adaptive["max_generated_tokens"]:
                     raise ValueError("E3 token budget exceeded")
                 entry.update(sampling_rounds=round_metrics, target_met=len(active) >= adaptive["target_groups"],
-                             tiered_reward_mean=sum(tiered_rewards) / max(1, len(tiered_rewards)),
                              refill_tokens=sum(row["generated_tokens"] for row in round_metrics[1:]))
+            if tiered:
+                entry["tiered_reward_mean"] = sum(tiered_rewards) / max(1, len(tiered_rewards))
             entry.update(update_if_active(active, apply_update))
             if active:
                 updates += 1
@@ -443,13 +454,22 @@ def fit(args, rows, config, tracker, tokenizer):
                          "reward/positive_sql_repeat_rate": entry["positive_sql_repeated_slots"] / max(1, sum(batch_rewards)),
                          "time/generation_seconds": generation_seconds, "time/reward_seconds": reward_seconds,
                          "memory/generation_peak_gib": generation_peak_reserved / 2**30} |
-                        ({"reward/tiered_mean": entry["tiered_reward_mean"],
-                          "tokens/refill_generated": entry["refill_tokens"]} if adaptive else {}) |
+                        ({"reward/tiered_mean": entry["tiered_reward_mean"]} if tiered else {}) |
+                        ({"tokens/refill_generated": entry["refill_tokens"]} if adaptive else {}) |
                         ({"train/loss": entry["loss"], "train/grad_norm": entry["grad_norm"],
                           "time/update_seconds": entry["update_seconds"],
                           "memory/update_peak_gib": entry["update_peak_reserved"] / 2**30} if active else {}), step=batch)
             batch_metrics.append(entry)
-            if plan and (batch % plan["checkpoint_interval"] == 0 or batch == plan["batches"]
+            pause_request = getattr(args, "pause_request", None)
+            pause = pause_request is not None and pause_request.exists() and consumed < len(rows)
+            if pause:
+                from posttrain.grpo_ablation_resume import seal_checkpoint
+
+                save_checkpoint(args.out, model, optimizer, batch, perf_counter() - started, groups_log, steps_log)
+                seal_checkpoint(args.out, args.out / f"checkpoint-{batch:04d}")
+                print(f"M5-5 paused at committed checkpoint {batch}", flush=True)
+                return
+            if plan and not adaptive and (batch % plan["checkpoint_interval"] == 0 or batch == plan["batches"]
                          or (plan["experiment"] in ("M5-3", "M5-3-pilot")
                              and perf_counter() - started >= plan["training_loop_limit_seconds"])):
                 save_checkpoint(args.out, model, optimizer, batch, perf_counter() - started, groups_log, steps_log)
@@ -462,7 +482,7 @@ def fit(args, rows, config, tracker, tokenizer):
 
     train_seconds = perf_counter() - started
     if plan and consumed != len(rows):
-        raise ValueError("Fixed training plan did not consume all questions")
+        raise ValueError("Training did not consume the entire frozen question pool")
     if not updates:
         raise ValueError("Training produced no effective optimizer updates")
     changes = parameter_changes(params, initial)
@@ -557,10 +577,12 @@ def main():
     parser.add_argument("--vllm", action="store_true", help="Use vLLM rollouts with recorded behavior log probabilities")
     parser.add_argument("--pause-at-batch", type=int, help="Pause the M5-3 pilot at a committed checkpoint")
     parser.add_argument("--allow-device-migration", action="store_true",
-                        help="Resume a verified M5-3 4090 checkpoint on an RTX 3090 or 5090")
+                        help="Resume a verified checkpoint on a different CUDA device")
+    parser.add_argument("--pause-request", type=Path, help="For M5-5, commit the next batch and pause when this file exists")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--e3-short", action="store_true", help="Verify adaptive sampling on a frozen prefix")
     mode.add_argument("--e3", action="store_true", help="Train formal E3 on the full frozen question pool")
+    mode.add_argument("--ablation", choices=ABLATIONS, help="Run an M5-5 arm on the frozen E2 prefix")
     args = parser.parse_args()
     if (args.e3 or args.e3_short) and (args.plan is None or args.vllm or args.preflight_only):
         parser.error("E3 requires the frozen plan and Transformers rollouts")
@@ -570,6 +592,10 @@ def main():
                         or (args.out / "report.json").exists()):
         raise ValueError("Resume requires the incomplete output, its plan, and a checkpoint inside that output")
     plan = read_json(args.plan / "plan.json") if args.plan else None
+    if args.ablation and (plan is None or plan["experiment"] != "E2" or args.vllm):
+        parser.error("M5-5 requires a frozen E2 prefix plan and Transformers rollouts")
+    if args.pause_request is not None and (args.ablation is None or args.preflight_only):
+        parser.error("Pause requests are only supported for M5-5 training")
     if plan:
         from posttrain.m3_e2 import AUDIT
 
@@ -601,19 +627,24 @@ def main():
         or args.pause_at_batch % plan["checkpoint_interval"]
     ):
         parser.error("Pause is available only at an intermediate M5-3 pilot checkpoint")
-    if args.allow_device_migration and (not plan or plan["experiment"] != "M5-3" or not args.resume):
-        parser.error("Device migration requires a paused M5-3 formal run")
+    if args.allow_device_migration and (not args.resume or (not args.ablation and plan["experiment"] != "M5-3")):
+        parser.error("Device migration requires a paused formal M5-3 or M5-5 run")
+    ablation = None
+    if args.ablation:
+        tiered_reward, adaptive_sampling = ABLATIONS[args.ablation]
+        ablation = {"arm": args.ablation, "tiered_rewards": tiered_reward, "adaptive_sampling": adaptive_sampling}
     adaptive = None
-    if args.e3_short or args.e3:
+    if args.e3_short or args.e3 or (ablation and ablation["adaptive_sampling"]):
         from posttrain.m3_e3 import LOOP_LIMIT_SECONDS, MAX_REFILL_ROUNDS, REWARDS, SHORT_QUESTIONS
 
         if args.e3_short:
             rows, members = rows[:SHORT_QUESTIONS], members[:SHORT_QUESTIONS]
         adaptive = {"target_groups": QUESTIONS_PER_UPDATE, "max_refill_rounds": MAX_REFILL_ROUNDS,
                     "training_loop_limit_seconds": LOOP_LIMIT_SECONDS,
-                    "max_generated_tokens": len(rows) * CANDIDATES * DECODE["max_new_tokens"],
-                    "rewards": REWARDS}
-        if args.e3:
+                    "max_generated_tokens": len(rows) * CANDIDATES * DECODE["max_new_tokens"]}
+        if not ablation or ablation["tiered_rewards"]:
+            adaptive["rewards"] = REWARDS
+        if args.e3 or ablation:
             for key in ("training_loop_limit_seconds", "max_generated_tokens", "checkpoint_interval"):
                 adaptive[key] = plan[key]
     if args.resume:
@@ -626,7 +657,10 @@ def main():
         members_sha256 = save_rows(args.out / "members.jsonl", members)
     if args.preflight_only:
         issues = {row["sample_id"]: reason for row in rows if (reason := reference_check(row)[1])}
-        save_json(args.out / "preflight.json", {"members": len(members), "reference_issues": issues})
+        preflight = {"members": len(members), "reference_issues": issues}
+        if ablation:
+            preflight.update(ablation=ablation, adaptive_sampling=adaptive)
+        save_json(args.out / "preflight.json", preflight)
         print("CPU fixture and reference checks complete", len(members), issues, flush=True)
         return
     if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported(including_emulation=False):
@@ -663,7 +697,15 @@ def main():
         "packages": {name: version(name) for name in ("torch", "transformers", "accelerate", "peft",
                                                      "bitsandbytes", "trl", "swanlab")},
     }
-    if adaptive:
+    if ablation:
+        from posttrain.m3_e3 import REWARDS
+
+        config.update(experiment="M5-5", ablation=ablation, adaptive_sampling=adaptive, plan=plan,
+                      plan_sha256=sha256_file(args.plan / "plan.json"),
+                      e3_worker_sha256=sha256_file(Path(__file__).with_name("m3_e3.py")))
+        if ablation["tiered_rewards"]:
+            config["tiered_rewards"] = REWARDS
+    elif adaptive:
         config.update(experiment="E3" if args.e3 else "E3-short", adaptive_sampling=adaptive,
                       e2_plan_sha256=sha256_file(args.plan / "plan.json"),
                       e3_worker_sha256=sha256_file(Path(__file__).with_name("m3_e3.py")))
@@ -673,7 +715,11 @@ def main():
     else:
         config["quotas"] = QUOTAS
     if args.resume:
-        if plan and plan["experiment"] == "M5-3":
+        if ablation:
+            from posttrain.grpo_ablation_resume import resume_configuration
+
+            config = resume_configuration(args.out, args.resume, config, args.allow_device_migration)
+        elif plan and plan["experiment"] == "M5-3":
             from posttrain.m5_grpo_migration import resume_configuration
 
             config = resume_configuration(args.out, args.resume, config, args.allow_device_migration)
@@ -688,7 +734,9 @@ def main():
         config["vllm_version"] = version("vllm")
     settings = swanlab.Settings(interactive=False, probe=dict(runtime=False, requirements=False, git=False))
     run_name = f"M3-1-grpo-t{args.temperature:.1f}"
-    if adaptive:
+    if ablation:
+        run_name = f"M5-5-{args.ablation}"
+    elif adaptive:
         run_name = "E3-adaptive" if args.e3 else "E3-adaptive-short"
     elif plan:
         run_name = f"{plan['experiment']}-standard-grpo"

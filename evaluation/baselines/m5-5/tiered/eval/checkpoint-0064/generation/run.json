@@ -1,0 +1,40 @@
+{
+  "adapter_application": "safe_merge_bf16",
+  "adapter_config_sha256": "f9e6b8e886bfa5dce6b409884277938c53f230c09f86f380abbd595d9e9cf173",
+  "adapter_sha256": "6c9f5c4b0c868029a0de5f6bd0d7263995d65158850edd87401d7c2c43043899",
+  "backend": "cuda",
+  "cuda": "12.6",
+  "device": "NVIDIA A30",
+  "dtype": "bfloat16",
+  "freeze_sha256": "b070480d834918c3c18ec4279fa276a4e30cdaf19f12f118c90c07972161a7e1",
+  "load_seconds": 22.19457790800152,
+  "memory_bytes": 25217466368,
+  "packages": {
+    "accelerate": "1.8.1",
+    "torch": "2.7.1",
+    "transformers": "4.53.3"
+  },
+  "peft": "0.16.0",
+  "smoke": false,
+  "splits": {
+    "bird": {
+      "generated_tokens": 27436,
+      "input_tokens": 292307,
+      "peak_allocated_bytes": 17685288448,
+      "peak_reserved_bytes": 18884853760,
+      "questions": 512,
+      "seconds": 255.14873024100052,
+      "tokens_sha256": "8f329e4375ce80a734a37158d477fc17cdb9c37b80fed1af81d6ba5419b2b780"
+    },
+    "spider": {
+      "generated_tokens": 29310,
+      "input_tokens": 406288,
+      "peak_allocated_bytes": 16821745664,
+      "peak_reserved_bytes": 17507024896,
+      "questions": 1032,
+      "seconds": 306.4298231619996,
+      "tokens_sha256": "985ae26c7b5b14f93b82bf1a0a76bb3d3625e2e46a564ff0b92b74da456012ec"
+    }
+  },
+  "worker_sha256": "5f053f38eb395d156649f74ea974d75d288142caa829946386182487dff608c7"
+}

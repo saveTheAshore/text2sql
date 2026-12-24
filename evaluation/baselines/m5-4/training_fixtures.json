@@ -1,0 +1,50 @@
+[
+  {
+    "record": "train_index:04154",
+    "snapshot": "data/raw/bird/train/databases/citeseer.sqlite",
+    "schema_and_rows": [
+      "CREATE TABLE paper (paper_id TEXT PRIMARY KEY, class_label TEXT NOT NULL);",
+      "CREATE TABLE content (paper_id TEXT REFERENCES paper, word_cited_id TEXT NOT NULL);",
+      "CREATE TABLE cites (citing_paper_id TEXT REFERENCES paper, cited_paper_id TEXT REFERENCES paper);",
+      "INSERT INTO paper VALUES ('schmidt99advanced', 'ML'), ('cited', 'IR');",
+      "INSERT INTO content VALUES ('cited', 'word3555');",
+      "INSERT INTO cites VALUES ('schmidt99advanced', 'cited');"
+    ],
+    "base_rows": [[0]],
+    "reference_rows": [[1]],
+    "candidate_rows": [[0]],
+    "control_sql": "SELECT COUNT(*) FROM cites JOIN content ON cited_paper_id = paper_id WHERE citing_paper_id = 'schmidt99advanced' AND word_cited_id = 'word3555'"
+  },
+  {
+    "record": "json_index:9019",
+    "snapshot": "data/raw/synsql/subset-v1/databases/weather_data_collection_and_analysis_394636/weather_data_collection_and_analysis_394636.sqlite",
+    "schema_and_rows": [
+      "CREATE TABLE locations (location_id INTEGER PRIMARY KEY, city TEXT);",
+      "CREATE TABLE weather_sources (source_id INTEGER PRIMARY KEY, source_name TEXT);",
+      "CREATE TABLE weather_reports (report_id INTEGER PRIMARY KEY, location_id INTEGER REFERENCES locations, source_id INTEGER REFERENCES weather_sources, visibility REAL, mslp REAL, temp REAL, pop REAL);",
+      "CREATE TABLE access_logs (access_id INTEGER PRIMARY KEY, report_id INTEGER REFERENCES weather_reports);",
+      "INSERT INTO locations VALUES (1, 'A'); INSERT INTO weather_sources VALUES (1, 'S');",
+      "INSERT INTO weather_reports VALUES (1, 1, 1, 10, 1001, 2, 30), (2, 1, 1, 20, 1002, 4, 40);",
+      "INSERT INTO access_logs VALUES (1, 1), (2, 1), (3, 2);"
+    ],
+    "reference_rows": [["A", "S", 2, 10, 1001, 2, 30], ["A", "S", 1, 20, 1002, 4, 40]],
+    "candidate_rows": [["A", "S", 3, 13.333333333333334, 1002, 2, 40]],
+    "control_sql": "SELECT l.city, s.source_name, COUNT(*), AVG(w.visibility), MAX(w.mslp), MIN(w.temp), MAX(w.pop) FROM weather_reports w JOIN access_logs a ON w.report_id=a.report_id JOIN locations l ON w.location_id=l.location_id JOIN weather_sources s ON w.source_id=s.source_id GROUP BY w.report_id, l.city, s.source_name ORDER BY COUNT(*) DESC, MIN(w.temp) ASC"
+  },
+  {
+    "record": "json_index:6200",
+    "snapshot": "data/raw/synsql/subset-v1/databases/bicycle_trip_data_analysis_and_user_behavior_tracking/bicycle_trip_data_analysis_and_user_behavior_tracking.sqlite",
+    "schema_and_rows": [
+      "CREATE TABLE trips (trip_id INTEGER PRIMARY KEY, bike_id INTEGER, is_peak_time INTEGER);",
+      "CREATE TABLE trip_feedback (trip_id INTEGER REFERENCES trips, rating REAL);",
+      "CREATE TABLE bike_usage_stats (bike_id INTEGER, total_trips INTEGER);",
+      "INSERT INTO trips VALUES (1, 1, 1), (2, 2, 1);",
+      "INSERT INTO trip_feedback VALUES (1, 2), (2, 8);",
+      "INSERT INTO bike_usage_stats VALUES (1, 20), (1, 21), (2, 20);"
+    ],
+    "base_rows": [[null]],
+    "reference_rows": [[5]],
+    "candidate_rows": [[4]],
+    "control_sql": "SELECT AVG(f.rating) FROM trips t JOIN trip_feedback f ON t.trip_id=f.trip_id WHERE t.is_peak_time=1 AND EXISTS (SELECT 1 FROM bike_usage_stats b WHERE b.bike_id=t.bike_id AND b.total_trips>=20)"
+  }
+]

@@ -23,6 +23,9 @@
 | M5-1 · 题单 | [完整题池与预算](experiments/m5-plan.md) · [冻结归档](../evaluation/baselines/m5-1/) |
 | M5-2 · 扩大版 SFT | [同卡评测与 GRPO 起点选型](experiments/m5-sft.md) · [评分归档](../evaluation/baselines/m5-2/) |
 | M5-3 · 完整题池 GRPO | [最终结果、训练成本与复算](experiments/m5-grpo.md) · [逐题评分与训练日志](../evaluation/baselines/m5-3/) |
+| M5-4 · SQL 语义错误 | [逐题得失、分层抽查与训练侧回放](experiments/sql-semantic-errors.md) · [复算归档](../evaluation/baselines/m5-4/) |
+| M5-5 · 消融 | [分层惩罚与动态补采样](experiments/grpo-ablation.md) |
+| M5-6/M5-7 · 选型与汇总 | [M5 增强实验总报告及复算入口](experiments/enhancement-evaluation.md) |
 
 ## 3B 历史实验与奖励可靠性研究
 
